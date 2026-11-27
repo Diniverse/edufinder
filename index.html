@@ -42,6 +42,12 @@
     padding: 8px 12px; cursor: pointer; }
   .seg button + button { border-left: 1px solid var(--line); }
   .seg button[aria-pressed=true] { background: var(--accent); color: var(--panel); }
+  .tabs { display: flex; gap: 4px; margin-bottom: 10px; overflow-x: auto; }
+  .tabs button { font: inherit; font-weight: 600; border: 0; background: transparent; color: var(--muted);
+    padding: 8px 14px; border-radius: 8px; cursor: pointer; white-space: nowrap; }
+  .tabs button:hover { color: var(--ink); }
+  .tabs button[aria-selected=true] { background: var(--accent-soft); color: var(--accent); }
+  .tabs .n { font-weight: 400; margin-left: 6px; font-variant-numeric: tabular-nums; }
   label.chk { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); cursor: pointer; }
   .count { color: var(--muted); font-size: 13px; margin-top: 8px; }
 
@@ -80,13 +86,14 @@
 
 <div class="filters">
   <div class="wrap">
+    <div class="tabs" role="tablist" id="tabs">
+      <button role="tab" data-v="mres" aria-selected="true">All MRes<span class="n"></span></button>
+      <button role="tab" data-v="mres-funded" aria-selected="false">Funded MRes<span class="n"></span></button>
+      <button role="tab" data-v="phd" aria-selected="false">PhD<span class="n"></span></button>
+      <button role="tab" data-v="all" aria-selected="false">Everything<span class="n"></span></button>
+    </div>
     <div class="row">
       <input type="search" id="q" placeholder="Search subject, university, department…" aria-label="Search">
-      <div class="seg" role="group" aria-label="Level" id="level">
-        <button data-v="mres" aria-pressed="true">MRes</button>
-        <button data-v="all" aria-pressed="false">MRes + PhD</button>
-        <button data-v="phd" aria-pressed="false">PhD</button>
-      </div>
       <select id="kind" aria-label="Type">
         <option value="">Courses and studentships</option>
         <option value="studentship">Studentships / adverts only</option>
@@ -98,7 +105,6 @@
         <option value="new">Newest first</option>
         <option value="uni">University A–Z</option>
       </select>
-      <label class="chk"><input type="checkbox" id="funded"> Funded only</label>
     </div>
     <div class="count" id="count">Loading…</div>
   </div>
@@ -117,7 +123,13 @@
 
 <script>
 const $ = s => document.querySelector(s);
-const state = { level: "mres", shown: 60 };
+const state = { tab: "mres", shown: 60 };
+const TABS = {
+  "mres": x => x.levels.includes("MRes"),
+  "mres-funded": x => x.levels.includes("MRes") && x.funded === true,
+  "phd": x => x.levels.includes("PhD"),
+  "all": () => true,
+};
 let ALL = [];
 const today = new Date().toISOString().slice(0, 10);
 
@@ -133,13 +145,11 @@ function ago(iso) {
 
 function filtered() {
   const q = $("#q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const kind = $("#kind").value, uni = $("#uni").value, funded = $("#funded").checked;
+  const kind = $("#kind").value, uni = $("#uni").value;
   let out = ALL.filter(x => {
-    if (state.level === "mres" && !x.levels.includes("MRes")) return false;
-    if (state.level === "phd" && !x.levels.includes("PhD")) return false;
+    if (!TABS[state.tab](x)) return false;
     if (kind && x.kind !== kind) return false;
     if (uni && x.university !== uni) return false;
-    if (funded && x.funded !== true) return false;
     if (q.length) {
       const hay = (x.title + " " + x.university + " " + x.department + " " + x.location).toLowerCase();
       if (!q.every(w => hay.includes(w))) return false;
@@ -181,20 +191,19 @@ function render() {
   const rows = filtered();
   $("#count").textContent = `${rows.length.toLocaleString()} result${rows.length === 1 ? "" : "s"}`;
   $("#list").innerHTML = rows.length ? rows.slice(0, state.shown).map(card).join("")
-    : '<div class="empty">Nothing matches these filters. Try “MRes + PhD” or clear the search.</div>';
+    : `<div class="empty">Nothing matches these filters.${state.tab === "mres-funded" ? " Few MRes places advertise funding; try the All MRes tab." : " Try the Everything tab or clear the search."}</div>`;
   $("#more").hidden = rows.length <= state.shown;
   const p = new URLSearchParams();
   if ($("#q").value) p.set("q", $("#q").value);
-  if (state.level !== "mres") p.set("level", state.level);
+  if (state.tab !== "mres") p.set("tab", state.tab);
   if ($("#uni").value) p.set("uni", $("#uni").value);
   if ($("#kind").value) p.set("kind", $("#kind").value);
-  if ($("#funded").checked) p.set("funded", "1");
   history.replaceState(null, "", p.toString() ? "?" + p : location.pathname);
 }
 
-function setLevel(v) {
-  state.level = v;
-  document.querySelectorAll("#level button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === v));
+function setTab(v) {
+  state.tab = TABS[v] ? v : "mres";
+  document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.v === state.tab));
 }
 
 fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d => {
@@ -208,17 +217,17 @@ fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d =
   $("#uni").insertAdjacentHTML("beforeend", unis.map(u => `<option>${esc(u)}</option>`).join(""));
   const p = new URLSearchParams(location.search);
   $("#q").value = p.get("q") || "";
-  setLevel(p.get("level") || "mres");
+  document.querySelectorAll("#tabs button").forEach(b => b.querySelector(".n").textContent = ALL.filter(TABS[b.dataset.v]).length.toLocaleString());
+  setTab(p.get("tab") || "mres");
   $("#uni").value = p.get("uni") || "";
   $("#kind").value = p.get("kind") || "";
-  $("#funded").checked = p.get("funded") === "1";
   render();
 }).catch(() => { $("#count").textContent = "Could not load data/positions.json."; });
 
 const reset = () => { state.shown = 60; render(); };
 $("#q").addEventListener("input", reset);
-["#kind", "#uni", "#sort", "#funded"].forEach(s => $(s).addEventListener("change", reset));
-$("#level").addEventListener("click", e => { if (e.target.dataset.v) { setLevel(e.target.dataset.v); reset(); } });
+["#kind", "#uni", "#sort"].forEach(s => $(s).addEventListener("change", reset));
+$("#tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { setTab(b.dataset.v); reset(); } });
 $("#more").addEventListener("click", () => { state.shown += 60; render(); });
 </script>
 </body>
