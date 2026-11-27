@@ -3,110 +3,163 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UK MRes Finder: MRes and PhD openings at UK universities</title>
-<meta name="description" content="Automatically updated list of MRes (Master's by Research) courses and studentships, plus PhD studentships, across UK universities.">
+<title>EduFinder: MRes, MPhil and PhD openings at UK universities</title>
+<meta name="description" content="Automatically updated list of MRes, MPhil and PhD courses and studentships across UK universities, funded and self-funded.">
 <style>
   :root {
-    --bg: #f7f6f2; --panel: #ffffff; --ink: #1c1d21; --muted: #62646b; --line: #e3e1da;
-    --accent: #1f5f4a; --accent-soft: #e3efe9; --phd: #4b4f8f; --phd-soft: #e8e9f5;
-    --warn: #9a4b12; --warn-soft: #fbeee2; --radius: 10px;
+    --bg: #e7eaf0;
+    --ink: #262a33;
+    --muted: #5d6472;
+    --light: #ffffff;
+    --dark: #c3c8d2;
+    --accent: #2c7a66;
+    --mres: #2c7a66;
+    --mphil: #9a5b13;
+    --phd: #4a4f9c;
+    --warn: #b0451c;
+    --raise: 7px 7px 14px var(--dark), -7px -7px 14px var(--light);
+    --raise-sm: 4px 4px 8px var(--dark), -4px -4px 8px var(--light);
+    --inset: inset 4px 4px 8px var(--dark), inset -4px -4px 8px var(--light);
+    --inset-sm: inset 2px 2px 4px var(--dark), inset -2px -2px 4px var(--light);
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #141517; --panel: #1c1d20; --ink: #ecebe6; --muted: #9c9ea6; --line: #2e3034;
-      --accent: #6cc4a1; --accent-soft: #1d3029; --phd: #a7acf0; --phd-soft: #25263a;
-      --warn: #f0a46a; --warn-soft: #36271b;
+      --bg: #262a31; --ink: #e9ebef; --muted: #a3a9b5; --light: #31363f; --dark: #1b1e23;
+      --accent: #6fd0b4; --mres: #6fd0b4; --mphil: #f0b46c; --phd: #a9aef5; --warn: #f39a72;
     }
   }
   * { box-sizing: border-box; }
+  html { background: var(--bg); }
   body { margin: 0; background: var(--bg); color: var(--ink);
-    font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    font: 15px/1.55 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   a { color: inherit; }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-  header { padding: 36px 0 20px; }
-  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
-  .sub { color: var(--muted); margin: 0; max-width: 680px; }
-  .stats { display: flex; gap: 28px; flex-wrap: wrap; margin-top: 20px; }
-  .stat b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
-  .stat span { color: var(--muted); font-size: 13px; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 0 22px; }
 
-  .filters { position: sticky; top: 0; z-index: 5; background: var(--bg);
-    border-bottom: 1px solid var(--line); padding: 12px 0; }
-  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
-  input[type=search], select { font: inherit; color: var(--ink); background: var(--panel);
-    border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
-  input[type=search] { flex: 1 1 260px; min-width: 200px; }
-  select { max-width: 260px; }
-  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--panel); }
-  .seg button { font: inherit; border: 0; background: transparent; color: var(--muted);
-    padding: 8px 12px; cursor: pointer; }
-  .seg button + button { border-left: 1px solid var(--line); }
-  .seg button[aria-pressed=true] { background: var(--accent); color: var(--panel); }
-  .tabs { display: flex; gap: 4px; margin-bottom: 10px; overflow-x: auto; }
+  /* header */
+  header { padding: 40px 0 8px; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; box-shadow: var(--raise-sm);
+    display: grid; place-items: center; color: var(--accent); flex: none; }
+  h1 { font-size: 28px; line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 14px 0 0; max-width: 700px; }
+  .stats { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 24px; }
+  .stat { box-shadow: var(--raise-sm); border-radius: 16px; padding: 12px 18px; min-width: 112px; }
+  .stat b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; line-height: 1.2; }
+  .stat span { color: var(--muted); font-size: 12.5px; }
+
+  /* controls */
+  .controls { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 20px 0 14px; }
+  .panel { box-shadow: var(--raise); border-radius: 22px; padding: 16px; display: grid; gap: 14px; }
+  .toprow { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+  .tabs { display: inline-flex; gap: 4px; padding: 5px; border-radius: 16px; box-shadow: var(--inset); overflow-x: auto; max-width: 100%; }
   .tabs button { font: inherit; font-weight: 600; border: 0; background: transparent; color: var(--muted);
-    padding: 8px 14px; border-radius: 8px; cursor: pointer; white-space: nowrap; }
+    padding: 8px 14px; border-radius: 12px; cursor: pointer; white-space: nowrap; transition: box-shadow .15s, color .15s; }
   .tabs button:hover { color: var(--ink); }
-  .tabs button[aria-selected=true] { background: var(--accent-soft); color: var(--accent); }
-  .tabs .n { font-weight: 400; margin-left: 6px; font-variant-numeric: tabular-nums; }
-  label.chk { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); cursor: pointer; }
-  .count { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .tabs button[aria-selected=true] { box-shadow: var(--raise-sm); color: var(--accent); background: var(--bg); }
+  .tabs .n { font-weight: 400; margin-left: 6px; font-size: 12.5px; font-variant-numeric: tabular-nums; opacity: .8; }
 
-  main { padding: 16px 0 40px; }
-  .list { display: grid; gap: 10px; }
-  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 14px 16px; display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; }
-  .card h2 { font-size: 16px; margin: 0; line-height: 1.35; font-weight: 600; }
+  .switch { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; user-select: none; font-weight: 600; color: var(--muted); }
+  .switch input { position: absolute; opacity: 0; pointer-events: none; }
+  .track { width: 52px; height: 28px; border-radius: 99px; box-shadow: var(--inset); position: relative; transition: background .2s; flex: none; }
+  .knob { position: absolute; top: 4px; left: 4px; width: 20px; height: 20px; border-radius: 50%;
+    background: var(--bg); box-shadow: 2px 2px 4px var(--dark), -1px -1px 3px var(--light); transition: transform .2s, background .2s; }
+  .switch input:checked + .track .knob { transform: translateX(24px); background: var(--accent); }
+  .switch input:checked ~ .lbl { color: var(--accent); }
+  .switch input:focus-visible + .track { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  .row { display: flex; gap: 12px; flex-wrap: wrap; }
+  .field { box-shadow: var(--inset-sm); border-radius: 12px; display: flex; align-items: center; }
+  .field.grow { flex: 2 1 340px; }
+  .field svg { margin-left: 12px; color: var(--muted); flex: none; }
+  input[type=search], select { font: inherit; color: var(--ink); background: transparent; border: 0; outline: none;
+    padding: 10px 12px; width: 100%; }
+  select { cursor: pointer; max-width: 250px; }
+  select option { background: var(--bg); color: var(--ink); }
+  .field:focus-within { box-shadow: var(--inset-sm), 0 0 0 2px var(--accent); }
+  .count { color: var(--muted); font-size: 13px; padding: 0 6px; }
+
+  /* list */
+  main { padding: 10px 0 48px; }
+  .list { display: grid; gap: 18px; }
+  .card { box-shadow: var(--raise); border-radius: 20px; padding: 18px 20px;
+    display: grid; grid-template-columns: 1fr auto; gap: 6px 20px; transition: transform .15s; }
+  .card:hover { transform: translateY(-2px); }
+  .card h2 { font-size: 16px; margin: 0; line-height: 1.4; font-weight: 650; }
   .card h2 a { text-decoration: none; }
-  .card h2 a:hover { text-decoration: underline; }
+  .card h2 a:hover { color: var(--accent); }
   .meta { color: var(--muted); font-size: 13.5px; }
-  .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
-  .tag { font-size: 12px; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); }
-  .tag.mres { background: var(--accent-soft); color: var(--accent); border-color: transparent; font-weight: 600; }
-  .tag.phd { background: var(--phd-soft); color: var(--phd); border-color: transparent; font-weight: 600; }
-  .tag.new { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
-  .side { text-align: right; font-size: 13px; color: var(--muted); white-space: nowrap; }
+  .tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .tag { font-size: 12px; padding: 3px 10px; border-radius: 99px; box-shadow: var(--inset-sm); color: var(--muted); }
+  .tag.lv { font-weight: 700; }
+  .tag.MRes { color: var(--mres); } .tag.MPhil { color: var(--mphil); } .tag.PhD { color: var(--phd); }
+  .tag.funded { color: var(--accent); font-weight: 600; }
+  .tag.new { color: var(--warn); font-weight: 600; }
+  .side { text-align: right; font-size: 13px; color: var(--muted); white-space: nowrap; display: grid; align-content: start; gap: 2px; }
   .side b { color: var(--ink); font-weight: 600; }
   .soon b { color: var(--warn); }
-  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
-  .more { display: block; margin: 16px auto 0; font: inherit; padding: 8px 16px; border-radius: 8px;
-    border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
-  footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding: 20px 0 40px; }
-  @media (max-width: 640px) {
+  .empty { text-align: center; color: var(--muted); padding: 40px 20px; border-radius: 20px; box-shadow: var(--inset); }
+  .more { display: block; margin: 26px auto 0; font: inherit; font-weight: 600; padding: 11px 22px; border-radius: 14px;
+    border: 0; background: var(--bg); color: var(--accent); box-shadow: var(--raise-sm); cursor: pointer; }
+  .more:active { box-shadow: var(--inset-sm); }
+  footer { color: var(--muted); font-size: 13px; padding: 10px 0 48px; }
+  footer .panel { box-shadow: var(--inset); display: block; }
+  footer p { margin: 0 0 8px; } footer p:last-child { margin: 0; }
+  @media (max-width: 680px) {
     .card { grid-template-columns: 1fr; }
     .side { text-align: left; }
+    select { max-width: none; }
+    .row .field { flex: 1 1 100%; }
   }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
 <body>
 <header class="wrap">
-  <h1>UK MRes Finder</h1>
-  <p class="sub">MRes and Master's by Research courses and funded places at UK universities, with PhD studentships alongside. Updated automatically through the day from jobs.ac.uk and university websites.</p>
+  <div class="brand">
+    <div class="logo" aria-hidden="true">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><path d="M22 10v6"/></svg>
+    </div>
+    <h1>EduFinder</h1>
+  </div>
+  <p class="sub">MRes, MPhil and PhD openings at UK universities, both funded and self-funded. Listings come from jobs.ac.uk and university websites and update automatically through the day.</p>
   <div class="stats" id="stats"></div>
 </header>
 
-<div class="filters">
+<div class="controls">
   <div class="wrap">
-    <div class="tabs" role="tablist" id="tabs">
-      <button role="tab" data-v="mres" aria-selected="true">All MRes<span class="n"></span></button>
-      <button role="tab" data-v="mres-funded" aria-selected="false">Funded MRes<span class="n"></span></button>
-      <button role="tab" data-v="phd" aria-selected="false">PhD<span class="n"></span></button>
-      <button role="tab" data-v="all" aria-selected="false">Everything<span class="n"></span></button>
+    <div class="panel">
+      <div class="toprow">
+        <div class="tabs" role="tablist" id="tabs" aria-label="Degree level">
+          <button role="tab" data-v="MRes" aria-selected="true">MRes<span class="n"></span></button>
+          <button role="tab" data-v="MPhil" aria-selected="false">MPhil<span class="n"></span></button>
+          <button role="tab" data-v="PhD" aria-selected="false">PhD<span class="n"></span></button>
+          <button role="tab" data-v="all" aria-selected="false">Everything<span class="n"></span></button>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="funded">
+          <span class="track"><span class="knob"></span></span>
+          <span class="lbl">Funded only</span>
+        </label>
+      </div>
+      <div class="row">
+        <div class="field grow">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="q" placeholder="Search subject, university, department…" aria-label="Search">
+        </div>
+        <div class="field"><select id="kind" aria-label="Type">
+          <option value="">Courses and studentships</option>
+          <option value="studentship">Studentships / adverts</option>
+          <option value="course">Course pages</option>
+        </select></div>
+        <div class="field"><select id="uni" aria-label="University"><option value="">All universities</option></select></div>
+        <div class="field"><select id="sort" aria-label="Sort">
+          <option value="deadline">Closing soonest</option>
+          <option value="new">Newest first</option>
+          <option value="uni">University A–Z</option>
+        </select></div>
+      </div>
+      <div class="count" id="count">Loading…</div>
     </div>
-    <div class="row">
-      <input type="search" id="q" placeholder="Search subject, university, department…" aria-label="Search">
-      <select id="kind" aria-label="Type">
-        <option value="">Courses and studentships</option>
-        <option value="studentship">Studentships / adverts only</option>
-        <option value="course">Course pages only</option>
-      </select>
-      <select id="uni" aria-label="University"><option value="">All universities</option></select>
-      <select id="sort" aria-label="Sort">
-        <option value="deadline">Closing soonest</option>
-        <option value="new">Newest first</option>
-        <option value="uni">University A–Z</option>
-      </select>
-    </div>
-    <div class="count" id="count">Loading…</div>
   </div>
 </div>
 
@@ -116,38 +169,37 @@
 </main>
 
 <footer class="wrap">
-  <p>Sources: <a href="https://www.jobs.ac.uk/">jobs.ac.uk</a> studentship adverts, plus MRes course pages found in UK university website sitemaps. The crawler follows each site's robots.txt rules and links straight to the original page, so always check details and deadlines there.
-  "Funded" is detected from the advert text and may be wrong. <a href="data/crawl_report.json">Crawl report</a>.</p>
-  <p id="updated"></p>
+  <div class="panel">
+    <p>Sources: <a href="https://www.jobs.ac.uk/">jobs.ac.uk</a> studentship adverts, plus MRes and MPhil course pages found on UK university websites. The crawler follows each site's robots.txt rules. Every listing links to the original page, so always check details and deadlines there.
+    "Funded" is detected from the advert text and may be wrong. Course pages usually don't state funding, so they only appear when "Funded only" is off. <a href="data/crawl_report.json">Crawl report</a>.</p>
+    <p id="updated"></p>
+  </div>
 </footer>
 
 <script>
 const $ = s => document.querySelector(s);
-const state = { tab: "mres", shown: 60 };
-const TABS = {
-  "mres": x => x.levels.includes("MRes"),
-  "mres-funded": x => x.levels.includes("MRes") && x.funded === true,
-  "phd": x => x.levels.includes("PhD"),
-  "all": () => true,
-};
+const state = { tab: "MRes", shown: 60 };
+const LEVELS = ["MRes", "MPhil", "PhD"];
 let ALL = [];
 const today = new Date().toISOString().slice(0, 10);
 
-function esc(s) { return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
-function fmtDate(d) { return d ? new Date(d + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : ""; }
-function daysTo(d) { return Math.round((new Date(d + "T00:00:00") - new Date(today + "T00:00:00")) / 864e5); }
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fmtDate = d => d ? new Date(d + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : "";
+const daysTo = d => Math.round((new Date(d + "T00:00:00") - new Date(today + "T00:00:00")) / 864e5);
 function ago(iso) {
   const m = Math.round((Date.now() - new Date(iso)) / 6e4);
   if (m < 60) return `${m} min ago`;
   if (m < 48 * 60) return `${Math.round(m / 60)} h ago`;
   return `${Math.round(m / 1440)} days ago`;
 }
+const inTab = (x, tab) => tab === "all" || x.levels.includes(tab);
+const fundedOk = x => !$("#funded").checked || x.funded === true;
 
 function filtered() {
   const q = $("#q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const kind = $("#kind").value, uni = $("#uni").value;
-  let out = ALL.filter(x => {
-    if (!TABS[state.tab](x)) return false;
+  const out = ALL.filter(x => {
+    if (!inTab(x, state.tab) || !fundedOk(x)) return false;
     if (kind && x.kind !== kind) return false;
     if (uni && x.university !== uni) return false;
     if (q.length) {
@@ -165,15 +217,14 @@ function filtered() {
 }
 
 function card(x) {
-  const tags = [];
-  if (x.levels.includes("MRes")) tags.push('<span class="tag mres">MRes</span>');
-  if (x.levels.includes("PhD")) tags.push('<span class="tag phd">PhD</span>');
+  const tags = LEVELS.filter(l => x.levels.includes(l)).map(l => `<span class="tag lv ${l}">${l}</span>`);
   tags.push(`<span class="tag">${x.kind === "course" ? "Course page" : "Studentship"}</span>`);
-  if (x.funded === true) tags.push(`<span class="tag">Funded${x.stipend ? " · " + esc(x.stipend) : ""}</span>`);
+  if (x.funded === true) tags.push(`<span class="tag funded">Funded${x.stipend ? " · " + esc(x.stipend) : ""}</span>`);
+  else if (x.funded === false) tags.push('<span class="tag">Self-funded</span>');
   if (daysTo(x.first_seen) >= -3) tags.push('<span class="tag new">New</span>');
   const left = x.deadline ? daysTo(x.deadline) : null;
   const side = [
-    x.deadline ? `<div class="${left <= 14 ? "soon" : ""}">Closes <b>${fmtDate(x.deadline)}</b>${left <= 14 ? ` · ${left} d` : ""}</div>` : "",
+    x.deadline ? `<div class="${left <= 14 ? "soon" : ""}">Closes <b>${fmtDate(x.deadline)}</b>${left <= 14 ? ` · ${left === 0 ? "today" : left + " d"}` : ""}</div>` : "",
     x.posted ? `<div>Posted ${fmtDate(x.posted)}</div>` : "",
     `<div>${esc(x.source)}</div>`,
   ].join("");
@@ -187,38 +238,49 @@ function card(x) {
   </article>`;
 }
 
+function updateTabCounts() {
+  document.querySelectorAll("#tabs button").forEach(b =>
+    b.querySelector(".n").textContent = ALL.filter(x => inTab(x, b.dataset.v) && fundedOk(x)).length.toLocaleString());
+}
+
 function render() {
+  updateTabCounts();
   const rows = filtered();
   $("#count").textContent = `${rows.length.toLocaleString()} result${rows.length === 1 ? "" : "s"}`;
+  const hint = $("#funded").checked && state.tab !== "PhD"
+    ? " Most MRes and MPhil course pages don't state funding. Turn off “Funded only” to see them." : " Try “Everything” or clear the search.";
   $("#list").innerHTML = rows.length ? rows.slice(0, state.shown).map(card).join("")
-    : `<div class="empty">Nothing matches these filters.${state.tab === "mres-funded" ? " Few MRes places advertise funding; try the All MRes tab." : " Try the Everything tab or clear the search."}</div>`;
+    : `<div class="empty">Nothing matches these filters.${hint}</div>`;
   $("#more").hidden = rows.length <= state.shown;
   const p = new URLSearchParams();
   if ($("#q").value) p.set("q", $("#q").value);
-  if (state.tab !== "mres") p.set("tab", state.tab);
+  if (state.tab !== "MRes") p.set("tab", state.tab);
+  if ($("#funded").checked) p.set("funded", "1");
   if ($("#uni").value) p.set("uni", $("#uni").value);
   if ($("#kind").value) p.set("kind", $("#kind").value);
   history.replaceState(null, "", p.toString() ? "?" + p : location.pathname);
 }
 
 function setTab(v) {
-  state.tab = TABS[v] ? v : "mres";
+  state.tab = [...LEVELS, "all"].includes(v) ? v : "MRes";
   document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.v === state.tab));
 }
 
 fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d => {
-  ALL = d.items || [];
-  const c = d.counts || {};
+  ALL = (d.items || []).map(x => ({ ...x, levels: x.levels || [] }));
+  const n = f => ALL.filter(f).length;
   $("#stats").innerHTML = [
-    [c.mres, "MRes listings"], [c.phd, "PhD listings"], [c.universities, "universities"], [c.new_today, "new today"],
-  ].map(([n, l]) => `<div class="stat"><b>${(n ?? 0).toLocaleString()}</b><span>${l}</span></div>`).join("");
+    [n(x => x.levels.includes("MRes")), "MRes"], [n(x => x.levels.includes("MPhil")), "MPhil"],
+    [n(x => x.levels.includes("PhD")), "PhD"], [n(x => x.funded === true), "funded"],
+    [new Set(ALL.map(x => x.university)).size, "universities"],
+  ].map(([v, l]) => `<div class="stat"><b>${v.toLocaleString()}</b><span>${l}</span></div>`).join("");
   $("#updated").textContent = `Last updated ${ago(d.generated_at)} (${new Date(d.generated_at).toLocaleString("en-GB")}).`;
   const unis = [...new Set(ALL.map(x => x.university))].sort();
   $("#uni").insertAdjacentHTML("beforeend", unis.map(u => `<option>${esc(u)}</option>`).join(""));
   const p = new URLSearchParams(location.search);
   $("#q").value = p.get("q") || "";
-  document.querySelectorAll("#tabs button").forEach(b => b.querySelector(".n").textContent = ALL.filter(TABS[b.dataset.v]).length.toLocaleString());
-  setTab(p.get("tab") || "mres");
+  setTab(p.get("tab") || "MRes");
+  $("#funded").checked = p.get("funded") === "1";
   $("#uni").value = p.get("uni") || "";
   $("#kind").value = p.get("kind") || "";
   render();
@@ -226,7 +288,7 @@ fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d =
 
 const reset = () => { state.shown = 60; render(); };
 $("#q").addEventListener("input", reset);
-["#kind", "#uni", "#sort"].forEach(s => $(s).addEventListener("change", reset));
+["#kind", "#uni", "#sort", "#funded"].forEach(s => $(s).addEventListener("change", reset));
 $("#tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { setTab(b.dataset.v); reset(); } });
 $("#more").addEventListener("click", () => { state.shown += 60; render(); });
 </script>

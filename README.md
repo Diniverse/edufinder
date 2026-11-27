@@ -1,12 +1,12 @@
-# UK MRes Finder
+# EduFinder: UK MRes, MPhil & PhD finder
 
-A GitHub Pages site listing **MRes / Master's by Research** courses and funded places at UK universities, with **PhD** studentships labelled alongside. A GitHub Actions job crawls the web every 2 hours, all day, and commits fresh data, so nothing has to run on your own computer.
+A GitHub Pages site listing **MRes**, **MPhil** and **PhD** courses and studentships at UK universities, funded and self-funded. A GitHub Actions job crawls the web every 2 hours, all day, and commits fresh data, so nothing has to run on your own computer.
 
 ## How it works
 
 | Part | File | What it does |
 |---|---|---|
-| Web page | `index.html` | Search and filter by level (MRes, MRes + PhD, PhD), type, university and funding. Sort by deadline or newest. |
+| Web page | `index.html` | Tabs for MRes, MPhil, PhD and Everything, a "Funded only" switch that works on every tab, plus search, university and type filters. Sort by deadline or newest. |
 | Data | `data/positions.json` | Written by the crawler and read by the page. |
 | Crawler | `crawler/crawl.py` | Fetches the listings (see Sources). |
 | University list | `crawler/universities.py` | About 130 UK universities. Add or fix hosts here. |

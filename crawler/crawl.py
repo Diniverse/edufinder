@@ -57,8 +57,10 @@ TODAY = NOW.date().isoformat()
 
 # ---------------------------------------------------------------- patterns
 MRES_RE = re.compile(
-    r"\bM\.?\s?Res\b|master'?s? (?:degree )?by research|\bM(?:Sc|A|Phil)? by research\b|"
+    r"\bM\.?\s?Res\b|master'?s? (?:degree )?by research|\bM(?:Sc|A)? by research\b|"
     r"\bresearch master'?s\b|\b1\s*\+\s*3\b", re.I)
+MPHIL_RE = re.compile(r"\bM\.?\s?Phil\b", re.I)
+ANY_MASTERS_RE = re.compile(MRES_RE.pattern + r"|" + MPHIL_RE.pattern, re.I)
 MRES_COMBO_RE = re.compile(
     r"\b1\s*\+\s*3\b|MRes\s*(?:/|\+|and|followed by|then|leading to)\s*(?:a\s)?PhD|"
     r"integrated MRes|MRes year|(?:four|4)[- ]year (?:integrated )?MRes", re.I)
@@ -68,16 +70,16 @@ NOT_STUDENT_RE = re.compile(
     r"\bdirector\b|\bhead of\b|\badvis[eo]r\b|supervisor|\bchair\b", re.I)
 STUDENT_TITLE_RE = re.compile(
     r"studentship|ph\.?\s?d (?:student|position|place|project|opportunit|candidate|scholarship|programme)|"
-    r"doctoral (?:scholarship|studentship|training|candidate|programme|position)|\bM\.?\s?Res\b|by research|"
+    r"doctoral (?:scholarship|studentship|training|candidate|programme|position)|\bM\.?\s?Res\b|\bM\.?\s?Phil\b|by research|"
     r"funded ph\.?\s?d|ph\.?\s?d (?:in|on)\b|^ph\.?\s?d\b", re.I)
 NON_UK_REGION_RE = re.compile(r"europe|asia|america|africa|australasia|middle east|overseas|"
                               r"^(?:republic of )?ireland$|china|hong kong|worldwide|international", re.I)
 PHD_RE = re.compile(r"\bPh\.?\s?D\b|\bDPhil\b|\bEngD\b|\bdoctora(?:l|te)\b|\bstudentship\b", re.I)
 RESEARCH_DEGREE_TITLE_RE = re.compile(
-    r"\bPh\.?\s?D\b|studentship|doctoral|doctorate|\bDPhil\b|\bM\.?\s?Res\b|by research|"
+    r"\bPh\.?\s?D\b|studentship|doctoral|doctorate|\bDPhil\b|\bM\.?\s?Res\b|\bM\.?\s?Phil\b|by research|"
     r"research degree|\bEngD\b|\bCDT\b|\bDTP\b|\b1\s*\+\s*3\b|research master", re.I)
 JOB_SLUG_RE = re.compile(
-    r"phd|studentship|doctoral|doctorate|dphil|mres|m-res|research-master|by-research|"
+    r"phd|studentship|doctoral|doctorate|dphil|mres|m-res|mphil|research-master|by-research|"
     r"engd|cdt|dtp|1-3|scholarship|research-degree|funded", re.I)
 FUNDED_RE = re.compile(
     r"fully[- ]funded|funded (?:phd|studentship|place|position)|\bstipend\b|tax[- ]free|"
@@ -87,7 +89,7 @@ SELF_FUNDED_RE = re.compile(r"self[- ]funded|no funding (?:is )?(?:available|att
 
 # University course URLs: MRes / research master's in the path
 MRES_URL_RE = re.compile(
-    r"(?:^|[/_\-.])m-?res(?:[/_\-.]|$)|masters?-by-research|msc-by-research|ma-by-research|"
+    r"(?:^|[/_\-.])m-?(?:res|phil)(?:[/_\-.]|$)|masters?-by-research|msc-by-research|ma-by-research|"
     r"mphil-by-research|research-masters?(?:[/_\-.]|$)|masters?-research(?:[/_\-.]|$)", re.I)
 BAD_URL_RE = re.compile(
     r"/(?:news|events?|blogs?|stories|staff|people|profiles?|alumni|press|media|"
@@ -276,7 +278,9 @@ def parse_job(url: str, page: str):
     levels = []
     if MRES_RE.search(title) or MRES_COMBO_RE.search(desc):
         levels.append("MRes")
-    if PHD_RE.search(title) or (PHD_RE.search(desc) and "MRes" not in levels) or MRES_COMBO_RE.search(title + " " + desc):
+    if MPHIL_RE.search(title):
+        levels.append("MPhil")
+    if PHD_RE.search(title) or (PHD_RE.search(desc) and not levels) or MRES_COMBO_RE.search(title + " " + desc):
         levels.append("PhD")
     if not levels:
         return {"skip": True}
@@ -374,7 +378,7 @@ def page_title(page: str, hint: str = ""):
     cands = [clean(h.get_text(" ")) for h in soup.find_all("h1")[:3]]
     cands += [clean(og.get("content")) if og else "", re.split(r"\s[|–—]\s", full)[0], clean(hint), full]
     cands = [c for c in cands if 4 <= len(c) <= 160 and not GENERIC_TITLE_RE.search(c)]
-    title = next((c for c in cands if MRES_RE.search(c)), cands[0] if cands else full)
+    title = next((c for c in cands if ANY_MASTERS_RE.search(c)), cands[0] if cands else full)
     return title, full, soup
 
 
@@ -383,7 +387,7 @@ def guess_department(full_title: str, course: str, uni: str) -> str:
     skip = re.compile(r"universit|postgraduate|study|course|degree|programme|home|prospectus|"
                       r"research degrees?|^\d{4}", re.I)
     for p in parts:
-        if p.lower() == course.lower() or p.lower() in uni.lower() or skip.search(p) or MRES_RE.search(p):
+        if p.lower() == course.lower() or p.lower() in uni.lower() or skip.search(p) or ANY_MASTERS_RE.search(p):
             continue
         if re.search(r"school|department|faculty|institute|centre|college", p, re.I) and len(p) < 90:
             return p
@@ -427,7 +431,7 @@ def discover_links(f: Fetcher, hosts: list[str], deadline_ts: float, max_pages=2
             text = clean(a.get_text(" "))
             if BAD_URL_RE.search(p.path):
                 continue
-            if MRES_URL_RE.search(p.path) or (MRES_RE.search(text) and len(text) < 160):
+            if MRES_URL_RE.search(p.path) or (ANY_MASTERS_RE.search(text) and len(text) < 160):
                 if len(text) > len(found.get(href, "")):
                     found[href] = text
             elif NAV_TEXT_RE.search(text) and len(text) < 60 and href not in seen and len(queue) < 80:
@@ -482,10 +486,11 @@ def crawl_university(f: Fetcher, name: str, hosts_str: str, cache: dict, deadlin
             hint = matched[url] if isinstance(matched[url], str) else ""
             title, full, soup = page_title(r.text, hint)
             text = clean(soup.get_text(" "))[:20000]
-            if not (MRES_RE.search(title) or MRES_RE.search(full) or MRES_RE.search(text[:3000])):
+            if not (ANY_MASTERS_RE.search(title) or ANY_MASTERS_RE.search(full) or ANY_MASTERS_RE.search(text[:3000])):
                 rec = {"skip": True, "_checked": TODAY}
             else:
-                levels = ["MRes"]
+                src = title if ANY_MASTERS_RE.search(title) else (full if ANY_MASTERS_RE.search(full) else text[:3000])
+                levels = [lv for lv, rx in (("MRes", MRES_RE), ("MPhil", MPHIL_RE)) if rx.search(src)] or ["MRes"]
                 if re.search(r"\bPh\.?D\b|\bDPhil\b", title):
                     levels.append("PhD")
                 funded = True if re.search(r"studentship|fully[- ]funded|stipend", title, re.I) else None
@@ -581,11 +586,13 @@ def main():
         it["last_seen"] = TODAY
         items[it["id"]] = it
     out = sorted(items.values(), key=lambda x: (
-        "MRes" not in x["levels"], x["deadline"] or "9999", x["university"]))
+        not ({"MRes", "MPhil"} & set(x["levels"])), x["deadline"] or "9999", x["university"]))
     counts = {
         "total": len(out),
         "mres": sum("MRes" in x["levels"] for x in out),
+        "mphil": sum("MPhil" in x["levels"] for x in out),
         "phd": sum("PhD" in x["levels"] for x in out),
+        "funded": sum(x.get("funded") is True for x in out),
         "universities": len({x["university"] for x in out}),
         "new_today": sum(x["first_seen"] == TODAY for x in out),
     }
