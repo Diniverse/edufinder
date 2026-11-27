@@ -1,0 +1,46 @@
+name: Crawl MRes / PhD listings
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # every 2 hours, all day
+  workflow_dispatch:          # "Run workflow" button for a manual refresh
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: crawler/requirements.txt
+
+      - run: pip install -r crawler/requirements.txt
+
+      - name: Crawl
+        env:
+          CRAWLER_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: python crawler/crawl.py --uni-budget 40
+
+      - name: Commit updated data
+        run: |
+          git config user.name "mres-finder-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data state
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update listings $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase --autostash
+            git push
+          fi
