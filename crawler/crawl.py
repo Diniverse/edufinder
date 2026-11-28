@@ -356,6 +356,46 @@ def find_dependants(text: str, levels: list, url: str = "", title: str = "") -> 
     return ""
 
 
+# Tuition fees: UK pages list a Home (UK) and an International fee, usually per year full-time.
+MONEY_RE = re.compile(r"£\s?(\d{1,3}(?:,\d{3})+|\d{4,6})(?:\.\d{2})?")
+FEE_HOME_RE = re.compile(r"\bhome\b|\bUK\b|\brUK\b|\bdomestic\b|\bScottish\b|\bEngland\b|\bWales\b", re.I)
+FEE_INTL_RE = re.compile(r"international|overseas|non[- ]EU|\bEU\b|\bOS\b", re.I)
+FEE_SKIP_RE = re.compile(r"part[- ]time|deposit|re-?assessment|thesis|resubmi|application fee|bench|"
+                         r"registration|exam only|accommodation|living|stipend|salary|scholarship|bursary|"
+                         r"discount|award|per (?:module|credit|month|week)", re.I)
+
+
+def find_fees(text: str):
+    """(home_fee, international_fee) in GBP, full-time, or None where not found."""
+    home = intl = None
+    prev_end = 0
+    for m in MONEY_RE.finditer(text):
+        seg = text[max(prev_end, m.start() - 90): m.start()]
+        prev_end = m.end()
+        after = text[m.end(): m.end() + 25]
+        amount = int(m.group(1).replace(",", ""))
+        if not (1500 <= amount <= 80000) or FEE_SKIP_RE.search(seg) or re.match(r"\s*(?:per|a|an)\s+(?:module|credit|month|week)", after, re.I):
+            continue
+        if not re.search(r"fee|tuition|full[- ]time|per year|a year|total", seg + " " + after, re.I) and not re.search(r"fees", text[max(0, m.start() - 400): m.start()], re.I):
+            continue
+        last_home = max((x.end() for x in FEE_HOME_RE.finditer(seg)), default=-1)
+        last_intl = max((x.end() for x in FEE_INTL_RE.finditer(seg)), default=-1)
+        if last_home < 0 and last_intl < 0:
+            continue
+        if last_intl > last_home:
+            intl = intl or amount
+        else:
+            home = home or amount
+        if home and intl:
+            break
+    return home, intl
+
+
+FEES_COVERED_RE = re.compile(r"fees? (?:are |will be |is )?(?:covered|paid|waived|included)|fee (?:waiver|scholarship)|"
+                             r"(?:covers?|cover|including|includes|plus|and) (?:the )?(?:full )?(?:UK |home |tuition )*fees|"
+                             r"tuition fees? (?:at|for) (?:the )?(?:home|UK)", re.I)
+
+
 # ---------------------------------------------------------------- jobs.ac.uk
 def split_org(name: str):
     """'Warwick Business School, The University of Warwick' -> (uni, dept)."""
@@ -445,6 +485,8 @@ def parse_job(url: str, page: str):
         "deadline": (m.get("validThrough") or "")[:10] or find_deadline(desc),
         "posted": (m.get("datePosted") or "")[:10],
         "start": find_start(desc), "dependants": find_dependants(desc, levels, url, title),
+        "fee_home": find_fees(desc)[0], "fee_intl": find_fees(desc)[1],
+        "fees_covered": bool(funded and FEES_COVERED_RE.search(desc)),
         "location": region, "source": "jobs.ac.uk",
     }
 
@@ -629,6 +671,8 @@ def crawl_university(f: Fetcher, name: str, hosts_str: str, cache: dict, deadlin
                     "kind": "studentship" if re.search(r"studentship", title, re.I) else "course",
                     "funded": funded, "stipend": "", "deadline": find_deadline(text), "posted": "",
                     "start": find_start(text), "dependants": find_dependants(text, levels, url, title),
+                    "fee_home": find_fees(text)[0], "fee_intl": find_fees(text)[1],
+                    "fees_covered": bool(funded and FEES_COVERED_RE.search(text)),
                     "location": "", "source": "University website", "_checked": TODAY, "_v": UNI_VERSION,
                 }
         cache[url] = rec

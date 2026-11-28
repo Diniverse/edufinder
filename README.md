@@ -23,6 +23,8 @@ The crawler obeys robots.txt, waits 1 second between requests to the same site a
 - Some universities only load their course lists with JavaScript (for example Manchester and Edinburgh), so the crawler can't see them. Their studentships still come in through jobs.ac.uk. `data/crawl_report.json` shows what was found for each university.
 - "Funded" and the MRes/PhD labels come from keywords in the text. Always check the original page.
 - **Dates**: jobs.ac.uk gives closing dates. For university course pages, the crawler reads a closing date or start month only when the page writes one after words like "application deadline" or "start date".
+- **Tuition fees**: read from course pages that state a Home (UK) and/or International full-time fee, e.g. "Home: full-time £12,500 … Overseas: full-time £25,500". Some universities load fees separately (for example Warwick and Newcastle), so those courses have no fee. Funded studentships that say they cover fees are marked "Fees covered".
+- **Start terms**: start months are grouped into UK terms: Autumn (Sep–Dec), Spring (Jan–Apr), Summer (May–Aug).
 - **Dependants** (UK Student visa): since January 2024, international students can only bring dependants on a PhD or other doctorate, or on a research-based master's where research is the larger part of the course. Each listing is labelled *stated yes* or *stated no* when the page says so, otherwise *likely* (doctorate, MSc/MA by Research, or listed as a research degree) or *unlikely* (listed as a taught course, or research is 50% or less). These labels are estimates, so people should confirm with the university. See https://www.gov.uk/student-visa/family-members.
 
 ## Set up (once)
