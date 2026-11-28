@@ -231,8 +231,7 @@
           <option value="deadline">Closing soonest</option>
           <option value="new">Newest first</option>
           <option value="start">Earliest intake</option>
-          <option value="feehome">Lowest home fee</option>
-          <option value="feeintl">Lowest international fee</option>
+          <option value="fee">Lowest international fee</option>
           <option value="uni">University A–Z</option>
         </select></div>
       </div>
@@ -249,22 +248,16 @@
             <option value="183">Within 6 months</option>
           </select></span>
         </label>
-        <label class="cap">Tuition fee per year
-          <span class="feerow">
-            <span class="field"><select id="feefor" aria-label="Fee type">
-              <option value="home">Home (UK) fee</option>
-              <option value="intl">International fee</option>
-            </select></span>
-            <span class="field"><select id="feemax" aria-label="Maximum fee">
-              <option value="">Any amount</option>
-              <option value="5000">Up to £5,000</option>
-              <option value="10000">Up to £10,000</option>
-              <option value="15000">Up to £15,000</option>
-              <option value="20000">Up to £20,000</option>
-              <option value="25000">Up to £25,000</option>
-              <option value="30000">Up to £30,000</option>
-            </select></span>
-          </span>
+        <label class="cap">International tuition fee per year
+          <span class="field"><select id="feemax" aria-label="Maximum international fee">
+            <option value="">Any amount</option>
+            <option value="15000">Up to £15,000</option>
+            <option value="20000">Up to £20,000</option>
+            <option value="25000">Up to £25,000</option>
+            <option value="30000">Up to £30,000</option>
+            <option value="35000">Up to £35,000</option>
+            <option value="40000">Up to £40,000</option>
+          </select></span>
         </label>
         <label class="cap">Can bring dependants (Student visa)
           <span class="field"><select id="deps">
@@ -274,7 +267,7 @@
           </select></span>
         </label>
         <button class="linkbtn" id="clearx" type="button">Clear these filters</button>
-        <p class="note" style="grid-column: 1 / -1; margin: 0">Intake, closing and fee filters hide listings that don't state that information (funded places that cover fees count as £0). Intakes: September (Aug–Dec starts), January (Jan–Mar) and May (Apr–Jul). Dependants labels follow the UK Student visa rule (only doctorates and research-based master's degrees qualify) and are worked out from each page, so confirm with the university. <a href="https://www.gov.uk/student-visa/family-members" target="_blank" rel="noopener">GOV.UK rules</a></p>
+        <p class="note" style="grid-column: 1 / -1; margin: 0">Intake, closing and fee filters hide listings that don't state that information (fees shown are the international full-time fee per year). Intakes: September (Aug–Dec starts), January (Jan–Mar) and May (Apr–Jul). Dependants labels follow the UK Student visa rule (only doctorates and research-based master's degrees qualify) and are worked out from each page, so confirm with the university. <a href="https://www.gov.uk/student-visa/family-members" target="_blank" rel="noopener">GOV.UK rules</a></p>
       </div>
       <div class="countrow">
         <div class="count"><span id="count">Loading…</span> <button class="linkbtn" id="resetall" type="button" hidden>Reset filters</button></div>
@@ -327,7 +320,7 @@ const intakeOf = ym => {
 const INTAKE_NAMES = { "01": "January", "05": "May", "09": "September" };
 const fmtIntake = t => t ? `${INTAKE_NAMES[t.slice(5)]} ${t.slice(0, 4)}` : "";
 const isoIn = days => { const d = new Date(); d.setDate(d.getDate() + days); return d.toISOString().slice(0, 10); };
-const fee = (x, kind) => kind === "home" ? (x.fees_covered ? 0 : x.fee_home) : x.fee_intl;
+const fee = x => x.fee_intl;  // international full-time fee per year
 const gbp = n => "£" + n.toLocaleString("en-GB");
 const DEPS = {
   yes: ["dep-yes", "Dependants: yes (stated)"],
@@ -340,7 +333,7 @@ function extraOk(x) {
   if (cl && (!x.deadline || x.deadline < today || x.deadline > isoIn(+cl))) return false;
   if (st && intakeOf(x.start) !== st) return false;
   const fmax = $("#feemax").value;
-  if (fmax) { const v = fee(x, $("#feefor").value); if (v == null || v > +fmax) return false; }
+  if (fmax) { const v = fee(x); if (v == null || v > +fmax) return false; }
   if (dp === "ok" && !["yes", "likely"].includes(x.dependants)) return false;
   if (dp === "not" && !["no", "unlikely"].includes(x.dependants)) return false;
   return true;
@@ -365,7 +358,7 @@ function filtered() {
     s === "new" ? (b.first_seen + b.posted).localeCompare(a.first_seen + a.posted) :
     s === "uni" ? a.university.localeCompare(b.university) || a.title.localeCompare(b.title) :
     s === "start" ? (a.start || "9999").localeCompare(b.start || "9999") || (a.deadline || "9999").localeCompare(b.deadline || "9999") :
-    s === "feehome" || s === "feeintl" ? ((fee(a, s.slice(3)) ?? 1e9) - (fee(b, s.slice(3)) ?? 1e9)) :
+    s === "fee" ? ((fee(a) ?? 1e9) - (fee(b) ?? 1e9)) :
     (a.deadline || "9999").localeCompare(b.deadline || "9999") || (b.posted || "").localeCompare(a.posted || ""));
   return out;
 }
@@ -374,7 +367,6 @@ function card(x) {
   const tags = LEVELS.filter(l => x.levels.includes(l)).map(l => `<span class="tag lv ${l}">${l}</span>`);
   tags.push(`<span class="tag">${x.kind === "course" ? "Course page" : "Studentship"}</span>`);
   if (x.funded === true) tags.push(`<span class="tag funded">Funded${x.stipend ? " · " + esc(x.stipend) : ""}</span>`);
-  if (x.fees_covered) tags.push('<span class="tag covered">Fees covered</span>');
   else if (x.funded === false) tags.push('<span class="tag">Self-funded</span>');
   if (DEPS[x.dependants]) tags.push(`<span class="tag ${DEPS[x.dependants][0]}">${DEPS[x.dependants][1]}</span>`);
   if (daysTo(x.first_seen) >= -3) tags.push('<span class="tag new">New</span>');
@@ -382,7 +374,7 @@ function card(x) {
   const side = [
     x.deadline ? `<div class="${left <= 14 ? "soon" : ""}">Closes <b>${fmtDate(x.deadline)}</b>${left <= 14 ? ` · ${left === 0 ? "today" : left + " d"}` : ""}</div>` : "",
     x.start ? `<div>Intake <b>${fmtIntake(intakeOf(x.start))}</b></div>` : "",
-    (x.fee_home || x.fee_intl) ? `<div class="fees">${[x.fee_home ? `Home <b>${gbp(x.fee_home)}</b>` : "", x.fee_intl ? `Int'l <b>${gbp(x.fee_intl)}</b>` : ""].filter(Boolean).join(" · ")}</div>` : "",
+    x.fee_intl ? `<div class="fees">International fee <b>${gbp(x.fee_intl)}</b>/yr</div>` : "",
     x.posted ? `<div>Posted ${fmtDate(x.posted)}</div>` : "",
     `<div>${esc(x.source)}</div>`,
   ].join("");
@@ -432,7 +424,6 @@ function anyFilter() {
 function resetAll() {
   ["#q", "#uni", "#kind", "#closing", "#start", "#deps", "#feemax"].forEach(s => $(s).value = "");
   $("#funded").checked = false;
-  $("#feefor").value = "home";
   state.shown = 60;
   render();
   window.scrollTo({ top: 0, behavior: "smooth" });
@@ -456,7 +447,6 @@ function render() {
   if ($("#uni").value) p.set("uni", $("#uni").value);
   if ($("#kind").value) p.set("kind", $("#kind").value);
   for (const k of ["closing", "start", "deps", "feemax"]) if ($("#" + k).value) p.set(k, $("#" + k).value);
-  if ($("#feemax").value) p.set("feefor", $("#feefor").value);
   history.replaceState(null, "", p.toString() ? "?" + p : location.pathname);
 }
 
@@ -491,14 +481,13 @@ fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d =
   for (const k of ["closing", "start", "deps", "feemax"]) $("#" + k).value = p.get(k) || "";
   if (p.get("deps") === "yes") $("#deps").value = "ok";            // old links used the removed "stated yes" option
   for (const k of ["closing", "start", "deps", "feemax"]) if ($("#" + k).selectedIndex < 0) $("#" + k).value = "";  // unknown saved value
-  $("#feefor").value = p.get("feefor") === "intl" ? "intl" : "home";
   if (extraCount()) toggleExtra(true);
   render();
 }).catch(() => { $("#count").textContent = "Could not load data/positions.json."; });
 
 const reset = () => { state.shown = 60; render(); };
 $("#q").addEventListener("input", reset);
-["#kind", "#uni", "#sort", "#funded", "#closing", "#start", "#deps", "#feemax", "#feefor"].forEach(s => $(s).addEventListener("change", reset));
+["#kind", "#uni", "#sort", "#funded", "#closing", "#start", "#deps", "#feemax"].forEach(s => $(s).addEventListener("change", reset));
 function toggleExtra(open) {
   $("#extra").hidden = !open;
   $("#morefilters").setAttribute("aria-expanded", open);
