@@ -388,6 +388,20 @@ function card(x) {
   </article>`;
 }
 
+// Same rules as is_course_page() in crawler/crawl.py: hide webinars, FAQs, fees pages, blogs, overview pages.
+const NOT_COURSE_TITLE = new RegExp("webinar|open (?:days?|evenings?|events?|sessions?)|\\btaster\\b|^why\\b|\\?\\s*$|frequently asked|\\bFAQs?\\b|^apply\\b|^applying\\b|how to apply|\\bcareers?\\b|career destinations|student stor|\\bblog\\b|\\bprofiles?\\b|\\balumni\\b|testimonial|podcast|\\bvideos?\\b|\\bfees (?:for|and funding)\\b|^fees\\b|\\bfunding (?:for|opportunities|options)\\b|^(?:external )?funding\\b|student finance|\\bscholarships?\\b|entry requirements|offer holders?|next steps|\\bguidance\\b|^(?:about|explore|discover|our)\\b|study patterns?|^a ?(?:to|-) ?z\\b|^research degrees\\b|^postgraduate research degrees\\b", "i");
+const NOT_COURSE_URL = new RegExp("/cy/|/(?:fees(?:-and-funding)?|funding|faqs?|careers|apply|how-to-apply|blogs?|stories|student-stories|events?|webinars?|open-days?|study-patterns)(?:/|$)", "i");
+const GENERIC_WORDS = new Set(["a", "an", "and", "at", "by", "course", "courses", "degree", "degrees", "dphil", "entry", "for", "funded", "in", "intercalated", "level", "ma", "master", "master's", "masters", "masters'", "mlitt", "mphil", "mres", "msc", "msc-r", "of", "options", "or", "our", "pg", "pgr", "phd", "position", "positions", "postgraduate", "program", "programme", "programmes", "programs", "project", "projects", "researc", "research", "self-funded", "studentship", "studentships", "taught", "the", "to", "type", "types"]);
+function isCoursePage(x) {
+  if (x.source === "jobs.ac.uk") return true;
+  if (NOT_COURSE_TITLE.test(x.title) || NOT_COURSE_URL.test(x.url || "")) return false;
+  let t = x.title.toLowerCase();
+  const u = (x.university || "").toLowerCase();
+  for (const name of new Set([u, u.replace(/^(?:the )?university of /, "")])) if (name.length > 3) t = t.split(name).join(" ");
+  const words = (t.match(/[a-z][a-z'\-]*/g) || []).filter(w => !GENERIC_WORDS.has(w) && w !== "university" && w !== "uni");
+  return words.some(w => w.length >= 3);
+}
+
 // Used only for listings the crawler hasn't labelled yet (same rules as crawler/crawl.py, minus the page text).
 function guessDependants(x) {
   let path = "";
@@ -456,7 +470,7 @@ function setTab(v) {
 }
 
 fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d => {
-  ALL = (d.items || []).map(x => {
+  ALL = (d.items || []).filter(isCoursePage).map(x => {
     x = { ...x, levels: x.levels || [] };
     if (x.dependants === undefined) x.dependants = guessDependants(x);
     return x;

@@ -607,6 +607,44 @@ def discover_links(f: Fetcher, hosts: list[str], deadline_ts: float, max_pages=2
     return found
 
 
+# ---------------------------------------------------------------- course-page quality filter
+# University sitemaps also contain webinars, FAQs, fees/funding pages, student blogs, Welsh-language
+# copies and overview pages whose address mentions an MRes. Keep only pages about one programme.
+NOT_COURSE_TITLE_RE = re.compile(
+    r"webinar|open (?:days?|evenings?|events?|sessions?)|\btaster\b|"
+    r"^why\b|\?\s*$|frequently asked|\bFAQs?\b|"
+    r"^apply\b|^applying\b|how to apply|"
+    r"\bcareers?\b|career destinations|"
+    r"student stor|\bblog\b|\bprofiles?\b|\balumni\b|testimonial|podcast|\bvideos?\b|"
+    r"\bfees (?:for|and funding)\b|^fees\b|\bfunding (?:for|opportunities|options)\b|^(?:external )?funding\b|"
+    r"student finance|\bscholarships?\b|"
+    r"entry requirements|offer holders?|next steps|\bguidance\b|"
+    r"^(?:about|explore|discover|our)\b|study patterns?|^a ?(?:to|-) ?z\b|"
+    r"^research degrees\b|^postgraduate research degrees\b", re.I)
+
+NOT_COURSE_URL_RE = re.compile(
+    r"/cy/|/(?:fees(?:-and-funding)?|funding|faqs?|careers|apply|how-to-apply|blogs?|stories|student-stories|"
+    r"events?|webinars?|open-days?|study-patterns)(?:/|$)", re.I)
+
+GENERIC_WORDS = set("""
+mres mphil phd dphil msc ma mlitt msc-r by research researc master masters master's masters' degree degrees
+programme programmes program programs postgraduate pg pgr course courses and or the of in for our funded
+self-funded studentship studentships intercalated a an to at position positions project projects
+types type entry options taught level""".split())
+
+
+def is_course_page(title: str, url: str = "", university: str = "") -> bool:
+    if NOT_COURSE_TITLE_RE.search(title) or (url and NOT_COURSE_URL_RE.search(url)):
+        return False
+    t = title.lower()
+    for name in {university.lower(), re.sub(r"^(?:the )?university of ", "", university.lower())}:
+        if len(name) > 3:
+            t = t.replace(name, " ")  # drop the university's own name, not words that happen to be in it
+    words = [w for w in re.findall(r"[a-z][a-z'\-]*", t)
+             if w not in GENERIC_WORDS and w not in {"university", "uni"}]
+    return any(len(w) >= 3 for w in words)  # a subject name (even "Art", "Law") must remain
+
+
 def crawl_university(f: Fetcher, name: str, hosts_str: str, cache: dict, deadline_ts: float):
     hosts = hosts_str.split()
     status = {"ok": False, "sitemaps": 0, "urls": 0, "matched": 0, "links_found": 0}
@@ -656,7 +694,8 @@ def crawl_university(f: Fetcher, name: str, hosts_str: str, cache: dict, deadlin
             for junk in soup(["script", "style", "nav", "footer", "header"]):
                 junk.decompose()
             text = clean(soup.get_text(" "))[:60000]
-            if not (ANY_MASTERS_RE.search(title) or ANY_MASTERS_RE.search(full) or ANY_MASTERS_RE.search(text[:3000])):
+            if not is_course_page(title, url, name) or not (
+                    ANY_MASTERS_RE.search(title) or ANY_MASTERS_RE.search(full) or ANY_MASTERS_RE.search(text[:3000])):
                 rec = {"skip": True, "_checked": TODAY, "_v": UNI_VERSION}
             else:
                 src = title if ANY_MASTERS_RE.search(title) else (full if ANY_MASTERS_RE.search(full) else text[:3000])
@@ -753,6 +792,7 @@ def main():
         unis = [it for it in prev.values() if it.get("source") != "jobs.ac.uk"]
 
     items = {}
+    unis = [it for it in unis if is_course_page(it["title"], it["url"], it["university"])]
     for it in jobs + unis:
         it = dict(it)
         it["id"] = uid(it["url"])
