@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-28T16:21:49.141135+00:00",
+ "generated_at": "2026-11-28T16:55:47.998788+00:00",
  "counts": {
-  "total": 1730,
-  "mres": 648,
+  "total": 1736,
+  "mres": 654,
   "mphil": 579,
   "phd": 1052,
   "funded": 479,
   "universities": 98,
-  "new_today": 109
+  "new_today": 115
  },
  "items": [
   {
@@ -22987,6 +22987,150 @@
    "source": "University website",
    "id": "e7265464e1cd",
    "first_seen": "2026-11-27",
+   "last_seen": "2026-11-28"
+  },
+  {
+   "title": "Master’s by Research in Physics (MSc (Res))",
+   "url": "https://www.uea.ac.uk/course/phd-doctorate/masters-and-phd-masters-by-research-in-physics-msc-res",
+   "university": "University of East Anglia",
+   "department": "",
+   "levels": [
+    "MRes"
+   ],
+   "kind": "course",
+   "funded": null,
+   "stipend": "",
+   "deadline": "",
+   "posted": "",
+   "start": "",
+   "dependants": "likely",
+   "fee_home": null,
+   "fee_intl": null,
+   "fees_covered": false,
+   "location": "",
+   "source": "University website",
+   "id": "c56dc0251f5d",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28"
+  },
+  {
+   "title": "Master’s by Research in Engineering (MSc (Res))",
+   "url": "https://www.uea.ac.uk/course/phd-doctorate/masters-and-phd-masters-by-research-in-engineering-msc-res",
+   "university": "University of East Anglia",
+   "department": "",
+   "levels": [
+    "MRes"
+   ],
+   "kind": "course",
+   "funded": null,
+   "stipend": "",
+   "deadline": "",
+   "posted": "",
+   "start": "",
+   "dependants": "likely",
+   "fee_home": null,
+   "fee_intl": null,
+   "fees_covered": false,
+   "location": "",
+   "source": "University website",
+   "id": "783984b26cda",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28"
+  },
+  {
+   "title": "Master's by Research in Mathematics (MSc (Res))",
+   "url": "https://www.uea.ac.uk/course/phd-doctorate/masters-by-research-in-mathematics",
+   "university": "University of East Anglia",
+   "department": "",
+   "levels": [
+    "MRes"
+   ],
+   "kind": "course",
+   "funded": null,
+   "stipend": "",
+   "deadline": "",
+   "posted": "",
+   "start": "",
+   "dependants": "likely",
+   "fee_home": null,
+   "fee_intl": null,
+   "fees_covered": false,
+   "location": "",
+   "source": "University website",
+   "id": "b13ee539ea7f",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28"
+  },
+  {
+   "title": "MRes Clinical Science",
+   "url": "https://www.uea.ac.uk/course/postgraduate/mres-clinical-science",
+   "university": "University of East Anglia",
+   "department": "",
+   "levels": [
+    "MRes"
+   ],
+   "kind": "course",
+   "funded": null,
+   "stipend": "",
+   "deadline": "",
+   "posted": "",
+   "start": "2027-09",
+   "dependants": "",
+   "fee_home": 11750,
+   "fee_intl": 25000,
+   "fees_covered": false,
+   "location": "",
+   "source": "University website",
+   "id": "883c2ce85955",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28"
+  },
+  {
+   "title": "MRes Philosophy",
+   "url": "https://www.uea.ac.uk/course/postgraduate/mres-philosophy",
+   "university": "University of East Anglia",
+   "department": "",
+   "levels": [
+    "MRes"
+   ],
+   "kind": "course",
+   "funded": null,
+   "stipend": "",
+   "deadline": "",
+   "posted": "",
+   "start": "2027-09",
+   "dependants": "",
+   "fee_home": 11750,
+   "fee_intl": 25000,
+   "fees_covered": false,
+   "location": "",
+   "source": "University website",
+   "id": "6d13b7e89dca",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28"
+  },
+  {
+   "title": "MRes Social Science Research Methods",
+   "url": "https://www.uea.ac.uk/course/postgraduate/mres-social-science-research-methods",
+   "university": "University of East Anglia",
+   "department": "",
+   "levels": [
+    "MRes"
+   ],
+   "kind": "course",
+   "funded": null,
+   "stipend": "",
+   "deadline": "",
+   "posted": "",
+   "start": "",
+   "dependants": "",
+   "fee_home": 8825,
+   "fee_intl": 22700,
+   "fees_covered": false,
+   "location": "",
+   "source": "University website",
+   "id": "5be9002ec3fa",
+   "first_seen": "2026-11-28",
    "last_seen": "2026-11-28"
   },
   {

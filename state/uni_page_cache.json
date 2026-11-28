@@ -33306,5 +33306,148 @@
   "source": "University website",
   "_checked": "2026-11-28",
   "_v": 2
+ },
+ "https://www.uea.ac.uk/course/phd-doctorate/masters-and-phd-masters-by-research-in-physics-msc-res": {
+  "title": "Master’s by Research in Physics (MSc (Res))",
+  "url": "https://www.uea.ac.uk/course/phd-doctorate/masters-and-phd-masters-by-research-in-physics-msc-res",
+  "university": "University of East Anglia",
+  "department": "",
+  "levels": [
+   "MRes"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "",
+  "dependants": "likely",
+  "fee_home": null,
+  "fee_intl": null,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-11-28",
+  "_v": 2
+ },
+ "https://www.uea.ac.uk/course/phd-doctorate/masters-and-phd-masters-by-research-in-engineering-msc-res": {
+  "title": "Master’s by Research in Engineering (MSc (Res))",
+  "url": "https://www.uea.ac.uk/course/phd-doctorate/masters-and-phd-masters-by-research-in-engineering-msc-res",
+  "university": "University of East Anglia",
+  "department": "",
+  "levels": [
+   "MRes"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "",
+  "dependants": "likely",
+  "fee_home": null,
+  "fee_intl": null,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-11-28",
+  "_v": 2
+ },
+ "https://www.uea.ac.uk/course/phd-doctorate/masters-by-research-in-mathematics": {
+  "title": "Master's by Research in Mathematics (MSc (Res))",
+  "url": "https://www.uea.ac.uk/course/phd-doctorate/masters-by-research-in-mathematics",
+  "university": "University of East Anglia",
+  "department": "",
+  "levels": [
+   "MRes"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "",
+  "dependants": "likely",
+  "fee_home": null,
+  "fee_intl": null,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-11-28",
+  "_v": 2
+ },
+ "https://www.uea.ac.uk/course/postgraduate/mres-clinical-science": {
+  "title": "MRes Clinical Science",
+  "url": "https://www.uea.ac.uk/course/postgraduate/mres-clinical-science",
+  "university": "University of East Anglia",
+  "department": "",
+  "levels": [
+   "MRes"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "2027-09",
+  "dependants": "",
+  "fee_home": 11750,
+  "fee_intl": 25000,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-11-28",
+  "_v": 2
+ },
+ "https://www.uea.ac.uk/course/postgraduate/mres-philosophy": {
+  "title": "MRes Philosophy",
+  "url": "https://www.uea.ac.uk/course/postgraduate/mres-philosophy",
+  "university": "University of East Anglia",
+  "department": "",
+  "levels": [
+   "MRes"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "2027-09",
+  "dependants": "",
+  "fee_home": 11750,
+  "fee_intl": 25000,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-11-28",
+  "_v": 2
+ },
+ "https://www.uea.ac.uk/course/postgraduate/mres-social-science-research-methods": {
+  "title": "MRes Social Science Research Methods",
+  "url": "https://www.uea.ac.uk/course/postgraduate/mres-social-science-research-methods",
+  "university": "University of East Anglia",
+  "department": "",
+  "levels": [
+   "MRes"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "",
+  "dependants": "",
+  "fee_home": 8825,
+  "fee_intl": 22700,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-11-28",
+  "_v": 2
+ },
+ "https://www.uea.ac.uk/research/research-with-us/postgraduate-research/postgraduate-qualifications-explained/masters-by-research": {
+  "skip": true,
+  "_checked": "2026-11-28",
+  "_v": 2
  }
 }
