@@ -74,7 +74,8 @@ STUDENT_TITLE_RE = re.compile(
     r"funded ph\.?\s?d|ph\.?\s?d (?:in|on)\b|^ph\.?\s?d\b", re.I)
 STAFF_RE = re.compile(r"professor|lecturer|\bdirector\b|manager|administrator|coordinator|technician|"
                       r"\bofficer\b|\bhead of\b|post[- ]?doc|research (?:assistant|associate|fellow)", re.I)
-PARSER_VERSION = 3  # bump to make every cached advert be re-read with new rules
+PARSER_VERSION = 4
+UNI_VERSION = 2  # bump to re-read every university page (and make every university due now)  # bump to make every cached advert be re-read with new rules
 NON_UK_REGION_RE = re.compile(r"europe|asia|america|africa|australasia|middle east|overseas|"
                               r"^(?:republic of )?ireland$|china|hong kong|worldwide|international", re.I)
 PHD_RE = re.compile(r"\bPh\.?\s?D\b|\bDPhil\b|\bEngD\b|\bdoctora(?:l|te)\b|\bstudentship\b", re.I)
@@ -238,6 +239,123 @@ def parse_sitemap(content: bytes):
     return kids, urls
 
 
+# ---------------------------------------------------------------- dates & dependants
+MONTHS = {m: i + 1 for i, m in enumerate(
+    ["january", "february", "march", "april", "may", "june", "july", "august",
+     "september", "october", "november", "december"])}
+MONTHS.update({m[:3]: v for m, v in list(MONTHS.items())})
+MON = r"(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)"
+DMY_RE = re.compile(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:of\s+)?" + MON + r",?\s+(20\d\d)\b", re.I)
+MDY_RE = re.compile(r"\b" + MON + r"\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d\d)\b", re.I)
+MY_RE = re.compile(r"\b" + MON + r"\s+(20\d\d)\b", re.I)
+DEADLINE_CUE_RE = re.compile(r"application deadline|deadline for applications|closing date|applications? close|"
+                             r"apply (?:by|before)|deadline\s*:|submit (?:your )?application by", re.I)
+START_CUE_RE = re.compile(r"start date|start(?:ing|s)? (?:in|on|from|date)|programme starts|course starts|"
+                          r"commenc(?:e|es|ing)|entry (?:date|point)s?|intake", re.I)
+
+
+def _mon(s):
+    return MONTHS.get(s.lower()[:3]) if s else None
+
+
+def find_deadline(text: str) -> str:
+    """First explicit closing date written after a deadline cue, as YYYY-MM-DD."""
+    for cue in DEADLINE_CUE_RE.finditer(text):
+        window = text[cue.end(): cue.end() + 160]
+        for rx, order in ((DMY_RE, "dmy"), (MDY_RE, "mdy")):
+            m = rx.search(window)
+            if not m:
+                continue
+            if order == "dmy":
+                d, mo, y = int(m.group(1)), _mon(m.group(2)), int(m.group(3))
+            else:
+                mo, d, y = _mon(m.group(1)), int(m.group(2)), int(m.group(3))
+            try:
+                iso = datetime(y, mo, d).date().isoformat()
+            except (TypeError, ValueError):
+                continue
+            if TODAY <= iso <= (NOW + timedelta(days=730)).date().isoformat():
+                return iso
+    return ""
+
+
+def find_start(text: str) -> str:
+    """Programme start month written after a start cue, as YYYY-MM."""
+    lo = NOW.strftime("%Y-%m")
+    hi = (NOW + timedelta(days=3 * 365)).strftime("%Y-%m")
+    for cue in START_CUE_RE.finditer(text):
+        m = MY_RE.search(text[cue.end(): cue.end() + 90])
+        if m:
+            ym = f"{int(m.group(2))}-{_mon(m.group(1)):02d}"
+            if lo <= ym <= hi:
+                return ym
+    return ""
+
+
+# UK Student visa: since Jan 2024 dependants are only allowed on PhD / other doctoral or
+# research-based higher degrees (or government-funded scholarships). Pages are read
+# sentence by sentence and generic policy sentences ("taught master's students can't
+# bring dependants unless ...") are ignored, so only statements about the course count.
+DEP_WORD = r"(?:dependan?ts?|dependents?|family members?)"
+DEP_YES_RE = re.compile(
+    r"(?:you|students?|applicants?)\s+(?:can|may|are able to|will be able to|are eligible to|is eligible to)\s+"
+    r"(?:also\s+)?bring\s+(?:your\s+|their\s+)?(?:partner\s+and\s+children|" + DEP_WORD + r")|"
+    r"(?:this|the)\s+(?:course|programme|program|degree)\s+(?:is\s+eligible|qualifies|allows|permits)\b[^.]{0,40}" + DEP_WORD + r"|"
+    + DEP_WORD + r"\s+(?:are|is)\s+(?:permitted|allowed|eligible)", re.I)
+DEP_NO_RE = re.compile(
+    r"(?:cannot|can't|can not|not be able to|unable to|not eligible to|won't be able to|will not be able to)\s+"
+    r"bring\s+(?:your\s+|any\s+)?" + DEP_WORD + r"|"
+    r"(?:this|the)\s+(?:course|programme|program|degree)\s+(?:is\s+not\s+eligible|does\s+not\s+(?:qualify|allow|permit))\b[^.]{0,40}" + DEP_WORD + r"|"
+    + DEP_WORD + r"\s+(?:are|is)\s+not\s+(?:permitted|allowed|eligible)", re.I)
+GENERIC_DEP_RE = re.compile(r"\bunless\b|\bonly\b|\bexcept\b|\bif (?:you|your)\b|taught|from january 2024|"
+                            r"government[- ]funded|new rules|changes? to", re.I)
+
+
+BY_RESEARCH_TITLE_RE = re.compile(r"\bby research\b|\bresearch master|master'?s? \(?research\)?|\(research\)", re.I)
+TAUGHT_URL_RE = re.compile(r"(?:^|/)(?:postgraduate[-_]?)?taught(?:[-_]?(?:courses?|degrees?|programmes?|masters?))?(?:/|$)|/pgt/|"
+                           r"postgraduate-taught|taught-degrees|taught-masters", re.I)
+RESEARCH_URL_RE = re.compile(r"(?:^|/)(?:postgraduate[-_]?)?research(?:[-_]?(?:degrees?|programmes?|courses?|opportunities))?(?:/|$)|"
+                             r"/pgr/|postgraduate-research|research-degrees", re.I)
+RESEARCH_SHARE_RE = re.compile(
+    r"(\d{2,3})\s?%\s+(?:of\s+(?:your|the)\s+(?:time|course|programme|degree|credits|study)\s+)?"
+    r"(?:\w+\s+){0,6}?(?:research|project|dissertation|thesis)", re.I)
+
+
+def find_dependants(text: str, levels: list, url: str = "", title: str = "") -> str:
+    """Can an international Student-visa holder bring dependants on this programme?
+
+    UK rule (since Jan 2024): only on a PhD / other doctorate, or a "research-based higher
+    degree" (research is the larger part of the course), or with some government-funded
+    scholarships. Returns:
+      'yes'      - the page itself says dependants can come
+      'no'       - the page itself says they can't
+      'likely'   - doctoral, master's by research, or listed as a research degree / >50% research
+      'unlikely' - listed as a taught course, or research is stated as 50% or less
+      ''         - not enough to tell
+    """
+    yes = no = False
+    for sent in re.split(r"(?<=[.!?])\s+", text):
+        if len(sent) > 400 or not re.search(DEP_WORD, sent, re.I) or GENERIC_DEP_RE.search(sent):
+            continue
+        yes = yes or bool(DEP_YES_RE.search(sent))
+        no = no or bool(DEP_NO_RE.search(sent))
+    if no and not yes:
+        return "no"
+    if yes and not no:
+        return "yes"
+    if "PhD" in levels or BY_RESEARCH_TITLE_RE.search(title):
+        return "likely"
+    path = urlparse(url).path if url else ""
+    if TAUGHT_URL_RE.search(path):
+        return "unlikely"
+    m = RESEARCH_SHARE_RE.search(text)
+    if m and 10 <= int(m.group(1)) <= 100:
+        return "likely" if int(m.group(1)) > 50 else "unlikely"
+    if RESEARCH_URL_RE.search(path):
+        return "likely"
+    return ""
+
+
 # ---------------------------------------------------------------- jobs.ac.uk
 def split_org(name: str):
     """'Warwick Business School, The University of Warwick' -> (uni, dept)."""
@@ -324,7 +442,9 @@ def parse_job(url: str, page: str):
     return {
         "title": title, "url": url, "university": uni, "department": dept,
         "levels": levels, "kind": "studentship", "funded": funded, "stipend": stipend,
-        "deadline": (m.get("validThrough") or "")[:10], "posted": (m.get("datePosted") or "")[:10],
+        "deadline": (m.get("validThrough") or "")[:10] or find_deadline(desc),
+        "posted": (m.get("datePosted") or "")[:10],
+        "start": find_start(desc), "dependants": find_dependants(desc, levels, url, title),
         "location": region, "source": "jobs.ac.uk",
     }
 
@@ -483,7 +603,7 @@ def crawl_university(f: Fetcher, name: str, hosts_str: str, cache: dict, deadlin
         if time.time() > deadline_ts:
             break
         c = cache.get(url)
-        if c and c.get("_checked", "") >= (NOW - timedelta(days=14)).date().isoformat():
+        if c and c.get("_v") == UNI_VERSION and c.get("_checked", "") >= (NOW - timedelta(days=14)).date().isoformat():
             rec = c
         else:
             r = f.get(url)
@@ -491,9 +611,11 @@ def crawl_university(f: Fetcher, name: str, hosts_str: str, cache: dict, deadlin
                 continue
             hint = matched[url] if isinstance(matched[url], str) else ""
             title, full, soup = page_title(r.text, hint)
-            text = clean(soup.get_text(" "))[:20000]
+            for junk in soup(["script", "style", "nav", "footer", "header"]):
+                junk.decompose()
+            text = clean(soup.get_text(" "))[:60000]
             if not (ANY_MASTERS_RE.search(title) or ANY_MASTERS_RE.search(full) or ANY_MASTERS_RE.search(text[:3000])):
-                rec = {"skip": True, "_checked": TODAY}
+                rec = {"skip": True, "_checked": TODAY, "_v": UNI_VERSION}
             else:
                 src = title if ANY_MASTERS_RE.search(title) else (full if ANY_MASTERS_RE.search(full) else text[:3000])
                 levels = [lv for lv, rx in (("MRes", MRES_RE), ("MPhil", MPHIL_RE)) if rx.search(src)] or ["MRes"]
@@ -505,8 +627,9 @@ def crawl_university(f: Fetcher, name: str, hosts_str: str, cache: dict, deadlin
                     "department": guess_department(full, title, name),
                     "levels": levels,
                     "kind": "studentship" if re.search(r"studentship", title, re.I) else "course",
-                    "funded": funded, "stipend": "", "deadline": "", "posted": "",
-                    "location": "", "source": "University website", "_checked": TODAY,
+                    "funded": funded, "stipend": "", "deadline": find_deadline(text), "posted": "",
+                    "start": find_start(text), "dependants": find_dependants(text, levels, url, title),
+                    "location": "", "source": "University website", "_checked": TODAY, "_v": UNI_VERSION,
                 }
         cache[url] = rec
         if not rec.get("skip"):
@@ -526,7 +649,8 @@ def crawl_universities(f: Fetcher, report: dict, budget_min: float, only: str | 
     cache = load_json(STATE / "uni_page_cache.json", {})  # url -> record
     unis = [(n, h) for n, h in UNIVERSITIES if not only or only.lower() in (n + h).lower()]
     fresh_cut = (NOW - timedelta(hours=20)).isoformat()
-    due = [(n, h) for n, h in unis if state.get(h, {}).get("last_crawl", "") < fresh_cut or only]
+    due = [(n, h) for n, h in unis
+           if state.get(h, {}).get("last_crawl", "") < fresh_cut or state.get(h, {}).get("v") != UNI_VERSION or only]
     due.sort(key=lambda nh: state.get(nh[1], {}).get("last_crawl", ""))
     deadline_ts = time.time() + budget_min * 60
     log(f"universities: {len(due)} of {len(unis)} due, budget {budget_min:.0f} min")
@@ -544,7 +668,8 @@ def crawl_universities(f: Fetcher, report: dict, budget_min: float, only: str | 
         with lock:
             prev = state.get(host, {})
             if status.get("ok"):
-                state[host] = {"name": name, "last_crawl": NOW.isoformat(), "items": items, "status": status}
+                state[host] = {"name": name, "last_crawl": NOW.isoformat(), "items": items, "status": status,
+                               "v": UNI_VERSION if time.time() < per_host_deadline else None}
             else:  # keep previous results if the site failed this time
                 state[host] = {**prev, "name": name, "last_crawl": NOW.isoformat(), "status": status}
         log(f"  {name}: {status}")

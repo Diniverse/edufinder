@@ -77,6 +77,21 @@
   select option { background: var(--bg); color: var(--ink); }
   .field:focus-within { box-shadow: var(--inset-sm), 0 0 0 2px var(--accent); }
   .count { color: var(--muted); font-size: 13px; padding: 0 6px; }
+  .countrow { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .morefilters { font: inherit; font-weight: 600; font-size: 13.5px; border: 0; background: var(--bg); color: var(--muted);
+    padding: 7px 14px; border-radius: 12px; box-shadow: var(--raise-sm); cursor: pointer; }
+  .morefilters[aria-expanded=true] { box-shadow: var(--inset-sm); color: var(--accent); }
+  .morefilters .badge { display: inline-block; min-width: 18px; margin-left: 6px; padding: 0 6px; border-radius: 99px;
+    background: var(--accent); color: var(--bg); font-size: 12px; }
+  .extra { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px 16px; }
+  .extra[hidden] { display: none; }
+  .extra label.cap { display: grid; gap: 6px; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+  .daterange { display: flex; align-items: center; gap: 6px; }
+  .daterange .field { flex: 1; min-width: 0; }
+  input[type=date] { font: inherit; color: var(--ink); background: transparent; border: 0; outline: none; padding: 9px 10px; width: 100%; }
+  @media (prefers-color-scheme: dark) { input[type=date] { color-scheme: dark; } }
+  .linkbtn { font: inherit; font-size: 12.5px; border: 0; background: none; color: var(--accent); cursor: pointer; padding: 0; justify-self: start; }
+  .note { font-size: 12.5px; color: var(--muted); }
 
   /* list */
   main { padding: 10px 0 48px; }
@@ -94,6 +109,9 @@
   .tag.MRes { color: var(--mres); } .tag.MPhil { color: var(--mphil); } .tag.PhD { color: var(--phd); }
   .tag.funded { color: var(--accent); font-weight: 600; }
   .tag.new { color: var(--warn); font-weight: 600; }
+  .tag.dep-yes, .tag.dep-likely { color: var(--accent); }
+  .tag.dep-yes { font-weight: 600; }
+  .tag.dep-no, .tag.dep-unlikely { color: var(--warn); }
   .side { text-align: right; font-size: 13px; color: var(--muted); white-space: nowrap; display: grid; align-content: start; gap: 2px; }
   .side b { color: var(--ink); font-weight: 600; }
   .soon b { color: var(--warn); }
@@ -156,10 +174,36 @@
         <div class="field"><select id="sort" aria-label="Sort">
           <option value="deadline">Closing soonest</option>
           <option value="new">Newest first</option>
+          <option value="start">Starting soonest</option>
           <option value="uni">University A–Z</option>
         </select></div>
       </div>
-      <div class="count" id="count">Loading…</div>
+      <div class="extra" id="extra" hidden>
+        <label class="cap">Closing date between
+          <span class="daterange">
+            <span class="field"><input type="date" id="dfrom" aria-label="Closes on or after"></span>
+            <span aria-hidden="true">–</span>
+            <span class="field"><input type="date" id="dto" aria-label="Closes on or before"></span>
+          </span>
+        </label>
+        <label class="cap">Starts
+          <span class="field"><select id="start"><option value="">Any start date</option></select></span>
+        </label>
+        <label class="cap">Can bring dependants (Student visa)
+          <span class="field"><select id="deps">
+            <option value="">Don't filter</option>
+            <option value="ok">Yes or likely</option>
+            <option value="yes">Stated yes on the page</option>
+            <option value="not">Unlikely or no</option>
+          </select></span>
+        </label>
+        <button class="linkbtn" id="clearx" type="button">Clear these filters</button>
+        <p class="note" style="grid-column: 1 / -1; margin: 0">Date filters hide listings that don't give that date. Dependants labels follow the UK Student visa rule (only doctorates and research-based master's degrees qualify) and are worked out from each page, so confirm with the university. <a href="https://www.gov.uk/student-visa/family-members" target="_blank" rel="noopener">GOV.UK rules</a></p>
+      </div>
+      <div class="countrow">
+        <div class="count" id="count">Loading…</div>
+        <button class="morefilters" id="morefilters" type="button" aria-expanded="false" aria-controls="extra">Dates &amp; dependants<span class="badge" id="xbadge" hidden></span></button>
+      </div>
     </div>
   </div>
 </div>
@@ -196,12 +240,32 @@ function ago(iso) {
 // MRes and MPhil tabs show standalone programmes only; combined "MRes/PhD" or "MPhil/PhD" routes are PhDs and live on the PhD tab.
 const inTab = (x, tab) => tab === "all" || (x.levels.includes(tab) && (tab === "PhD" || !x.levels.includes("PhD")));
 const fundedOk = x => !$("#funded").checked || x.funded === true;
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const fmtMonth = ym => ym ? `${MON[+ym.slice(5, 7) - 1]} ${ym.slice(0, 4)}` : "";
+const DEPS = {
+  yes: ["dep-yes", "Dependants: yes (stated)"],
+  likely: ["dep-likely", "Dependants likely"],
+  unlikely: ["dep-unlikely", "Dependants unlikely"],
+  no: ["dep-no", "No dependants (stated)"],
+};
+function extraOk(x) {
+  const from = $("#dfrom").value, to = $("#dto").value, st = $("#start").value, dp = $("#deps").value;
+  if ((from || to) && !x.deadline) return false;
+  if (from && x.deadline < from) return false;
+  if (to && x.deadline > to) return false;
+  if (st && x.start !== st) return false;
+  if (dp === "ok" && !["yes", "likely"].includes(x.dependants)) return false;
+  if (dp === "yes" && x.dependants !== "yes") return false;
+  if (dp === "not" && !["no", "unlikely"].includes(x.dependants)) return false;
+  return true;
+}
+function extraCount() { return ["#dfrom", "#dto", "#start", "#deps"].filter(s => $(s).value).length; }
 
 function filtered() {
   const q = $("#q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const kind = $("#kind").value, uni = $("#uni").value;
   const out = ALL.filter(x => {
-    if (!inTab(x, state.tab) || !fundedOk(x)) return false;
+    if (!inTab(x, state.tab) || !fundedOk(x) || !extraOk(x)) return false;
     if (kind && x.kind !== kind) return false;
     if (uni && x.university !== uni) return false;
     if (q.length) {
@@ -214,6 +278,7 @@ function filtered() {
   out.sort((a, b) =>
     s === "new" ? (b.first_seen + b.posted).localeCompare(a.first_seen + a.posted) :
     s === "uni" ? a.university.localeCompare(b.university) || a.title.localeCompare(b.title) :
+    s === "start" ? (a.start || "9999").localeCompare(b.start || "9999") || (a.deadline || "9999").localeCompare(b.deadline || "9999") :
     (a.deadline || "9999").localeCompare(b.deadline || "9999") || (b.posted || "").localeCompare(a.posted || ""));
   return out;
 }
@@ -223,10 +288,12 @@ function card(x) {
   tags.push(`<span class="tag">${x.kind === "course" ? "Course page" : "Studentship"}</span>`);
   if (x.funded === true) tags.push(`<span class="tag funded">Funded${x.stipend ? " · " + esc(x.stipend) : ""}</span>`);
   else if (x.funded === false) tags.push('<span class="tag">Self-funded</span>');
+  if (DEPS[x.dependants]) tags.push(`<span class="tag ${DEPS[x.dependants][0]}">${DEPS[x.dependants][1]}</span>`);
   if (daysTo(x.first_seen) >= -3) tags.push('<span class="tag new">New</span>');
   const left = x.deadline ? daysTo(x.deadline) : null;
   const side = [
     x.deadline ? `<div class="${left <= 14 ? "soon" : ""}">Closes <b>${fmtDate(x.deadline)}</b>${left <= 14 ? ` · ${left === 0 ? "today" : left + " d"}` : ""}</div>` : "",
+    x.start ? `<div>Starts <b>${fmtMonth(x.start)}</b></div>` : "",
     x.posted ? `<div>Posted ${fmtDate(x.posted)}</div>` : "",
     `<div>${esc(x.source)}</div>`,
   ].join("");
@@ -242,7 +309,10 @@ function card(x) {
 
 function updateTabCounts() {
   document.querySelectorAll("#tabs button").forEach(b =>
-    b.querySelector(".n").textContent = ALL.filter(x => inTab(x, b.dataset.v) && fundedOk(x)).length.toLocaleString());
+    b.querySelector(".n").textContent = ALL.filter(x => inTab(x, b.dataset.v) && fundedOk(x) && extraOk(x)).length.toLocaleString());
+  const n = extraCount();
+  $("#xbadge").hidden = !n;
+  $("#xbadge").textContent = n;
 }
 
 function render() {
@@ -260,6 +330,7 @@ function render() {
   if ($("#funded").checked) p.set("funded", "1");
   if ($("#uni").value) p.set("uni", $("#uni").value);
   if ($("#kind").value) p.set("kind", $("#kind").value);
+  for (const k of ["dfrom", "dto", "start", "deps"]) if ($("#" + k).value) p.set(k, $("#" + k).value);
   history.replaceState(null, "", p.toString() ? "?" + p : location.pathname);
 }
 
@@ -277,6 +348,8 @@ fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d =
     [new Set(ALL.map(x => x.university)).size, "universities"],
   ].map(([v, l]) => `<div class="stat"><b>${v.toLocaleString()}</b><span>${l}</span></div>`).join("");
   $("#updated").textContent = `Last updated ${ago(d.generated_at)} (${new Date(d.generated_at).toLocaleString("en-GB")}).`;
+  const starts = [...new Set(ALL.map(x => x.start).filter(Boolean))].sort();
+  $("#start").insertAdjacentHTML("beforeend", starts.map(m => `<option value="${m}">${fmtMonth(m)}</option>`).join(""));
   const unis = [...new Set(ALL.map(x => x.university))].sort();
   $("#uni").insertAdjacentHTML("beforeend", unis.map(u => `<option>${esc(u)}</option>`).join(""));
   const p = new URLSearchParams(location.search);
@@ -285,12 +358,20 @@ fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d =
   $("#funded").checked = p.get("funded") === "1";
   $("#uni").value = p.get("uni") || "";
   $("#kind").value = p.get("kind") || "";
+  for (const k of ["dfrom", "dto", "start", "deps"]) $("#" + k).value = p.get(k) || "";
+  if (extraCount()) toggleExtra(true);
   render();
 }).catch(() => { $("#count").textContent = "Could not load data/positions.json."; });
 
 const reset = () => { state.shown = 60; render(); };
 $("#q").addEventListener("input", reset);
-["#kind", "#uni", "#sort", "#funded"].forEach(s => $(s).addEventListener("change", reset));
+["#kind", "#uni", "#sort", "#funded", "#dfrom", "#dto", "#start", "#deps"].forEach(s => $(s).addEventListener("change", reset));
+function toggleExtra(open) {
+  $("#extra").hidden = !open;
+  $("#morefilters").setAttribute("aria-expanded", open);
+}
+$("#morefilters").addEventListener("click", () => toggleExtra($("#extra").hidden));
+$("#clearx").addEventListener("click", () => { ["#dfrom", "#dto", "#start", "#deps"].forEach(s => $(s).value = ""); reset(); });
 $("#tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { setTab(b.dataset.v); reset(); } });
 $("#more").addEventListener("click", () => { state.shown += 60; render(); });
 </script>
