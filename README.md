@@ -10,7 +10,7 @@ A GitHub Pages site listing **MRes**, **MPhil** and **PhD** courses and students
 | Data | `data/positions.json` | Written by the crawler and read by the page. |
 | Crawler | `crawler/crawl.py` | Fetches the listings (see Sources). |
 | University list | `crawler/universities.py` | About 130 UK universities. Add or fix hosts here. |
-| Schedule | `.github/workflows/crawl.yml` | Runs at 17 minutes past every second hour, plus a manual **Run workflow** button. |
+| Schedule | `.github/workflows/crawl.yml` | Runs about every 2 hours in two ways: GitHub's schedule (17 minutes past every second hour), and a backup chain where each run started with **Run workflow** waits about 90 minutes, then starts the next one. |
 | Memory between runs | `state/` | Caches, so each run only fetches new pages. |
 
 ### Sources
@@ -40,7 +40,7 @@ The crawler obeys robots.txt, waits 1 second between requests to the same site a
 
 The site will be at https://diniverse.github.io/edufinder/.
 
-Notes: GitHub may delay scheduled runs at busy times, and it pauses schedules after 60 days with no repository activity. The bot's commits count as activity, but if the schedule ever stops, click **Enable workflow** on the Actions tab.
+Notes: GitHub's schedule is best effort. It can be late, skipped, or slow to start on a new repository, which is why the backup chain exists. If updates ever stop, go to **Actions → Crawl MRes / PhD listings → Run workflow** once to restart the chain. To stop all crawling, open that workflow, click **…** and choose **Disable workflow**.
 
 ## Run locally
 ```
