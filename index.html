@@ -354,6 +354,16 @@ const intakeOf = ym => {
 };
 const INTAKE_NAMES = { "01": "January", "05": "May", "09": "September" };
 const fmtIntake = t => t ? `${INTAKE_NAMES[t.slice(5)]} ${t.slice(0, 4)}` : "";
+// Always offer the next six UK intakes (Jan / May / Sep), plus any later ones found in the data.
+function upcomingIntakes() {
+  const d = new Date(), out = new Set();
+  let y = d.getFullYear(), m = d.getMonth() + 1;
+  const months = [1, 5, 9];
+  let i = months.findIndex(x => x >= m); if (i < 0) { i = 0; y++; }
+  while (out.size < 6) { out.add(`${y}-${String(months[i]).padStart(2, "0")}`); i++; if (i === 3) { i = 0; y++; } }
+  for (const x of ALL) { const t = intakeOf(x.start); if (t) out.add(t); }
+  return [...out].sort();
+}
 const isoIn = days => { const d = new Date(); d.setDate(d.getDate() + days); return d.toISOString().slice(0, 10); };
 const fee = x => x.fee_intl;  // international full-time fee per year
 const gbp = n => "£" + n.toLocaleString("en-GB");
@@ -471,6 +481,9 @@ function updateCounts() {
     if (x.dependants === "no" || x.dependants === "unlikely") n.not++;
   }
   document.querySelectorAll("#deps option[data-label]").forEach(o => o.textContent = `${o.dataset.label} (${n[o.value].toLocaleString()})`);
+  const per = {};
+  for (const x of base) { const t = intakeOf(x.start); if (t) per[t] = (per[t] || 0) + 1; }
+  document.querySelectorAll("#start option[data-label]").forEach(o => o.textContent = `${o.dataset.label} (${(per[o.value] || 0).toLocaleString()})`);
 }
 
 const TAB_NOUN = { MRes: "MRes", MPhil: "MPhil", PhD: "PhD", all: "research degree" };
@@ -523,8 +536,7 @@ fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d =
   const unis = [...new Set(ALL.map(x => x.university))].sort();
   $("#updated").innerHTML = `<span class="dot" aria-hidden="true"></span><span>Updated ${ago(d.generated_at)}<span class="long"> · ${unis.length} universities</span></span>`;
   $("#lede").textContent = `${ALL.length.toLocaleString()} courses and studentships at ${unis.length} UK universities, collected from jobs.ac.uk and university websites and kept up to date automatically.`;
-  const intakes = [...new Set(ALL.map(x => intakeOf(x.start)).filter(Boolean))].sort();
-  $("#start").insertAdjacentHTML("beforeend", intakes.map(t => `<option value="${t}">${fmtIntake(t)}</option>`).join(""));
+  $("#start").insertAdjacentHTML("beforeend", upcomingIntakes().map(t => `<option value="${t}" data-label="${fmtIntake(t)}">${fmtIntake(t)}</option>`).join(""));
   $("#uni").insertAdjacentHTML("beforeend", unis.map(u => `<option>${esc(u)}</option>`).join(""));
   const p = new URLSearchParams(location.search);
   $("#q").value = p.get("q") || "";
