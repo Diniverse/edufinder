@@ -1,11 +1,11 @@
 {
- "started": "2026-11-27T23:41:08.354660+00:00",
+ "started": "2026-11-28T06:31:07.775193+00:00",
  "jobs.ac.uk": {
   "ok": true,
-  "adverts": 1951,
-  "candidates": 874,
-  "fetched": 874,
-  "kept": 554
+  "adverts": 1857,
+  "candidates": 844,
+  "fetched": 844,
+  "kept": 545
  },
  "universities": {
   "www.beds.ac.uk": {
@@ -1319,14 +1319,14 @@
    "last_crawl": "2026-11-27T23:41:08.354660+00:00"
   }
  },
- "finished": "2026-11-28T00:08:29.374805+00:00",
+ "finished": "2026-11-28T06:45:13.052367+00:00",
  "counts": {
-  "total": 1810,
+  "total": 1801,
   "mres": 694,
-  "mphil": 618,
-  "phd": 1128,
-  "funded": 491,
-  "universities": 105,
-  "new_today": 1810
+  "mphil": 617,
+  "phd": 1120,
+  "funded": 483,
+  "universities": 104,
+  "new_today": 0
  }
 }
