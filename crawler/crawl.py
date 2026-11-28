@@ -72,6 +72,9 @@ STUDENT_TITLE_RE = re.compile(
     r"studentship|ph\.?\s?d (?:student|position|place|project|opportunit|candidate|scholarship|programme)|"
     r"doctoral (?:scholarship|studentship|training|candidate|programme|position)|\bM\.?\s?Res\b|\bM\.?\s?Phil\b|by research|"
     r"funded ph\.?\s?d|ph\.?\s?d (?:in|on)\b|^ph\.?\s?d\b", re.I)
+STAFF_RE = re.compile(r"professor|lecturer|\bdirector\b|manager|administrator|coordinator|technician|"
+                      r"\bofficer\b|\bhead of\b|post[- ]?doc|research (?:assistant|associate|fellow)", re.I)
+PARSER_VERSION = 2  # bump to make every cached advert be re-read with new rules
 NON_UK_REGION_RE = re.compile(r"europe|asia|america|africa|australasia|middle east|overseas|"
                               r"^(?:republic of )?ireland$|china|hong kong|worldwide|international", re.I)
 PHD_RE = re.compile(r"\bPh\.?\s?D\b|\bDPhil\b|\bEngD\b|\bdoctora(?:l|te)\b|\bstudentship\b", re.I)
@@ -273,6 +276,8 @@ def parse_job(url: str, page: str):
     desc = clean(BeautifulSoup(m.get("description") or "", "lxml").get_text(" "))[:8000]
     if not RESEARCH_DEGREE_TITLE_RE.search(title):
         return {"skip": True}
+    if STAFF_RE.search(title) and not re.search(r"studentship", title, re.I):
+        return {"skip": True}  # staff job about a degree programme, e.g. "Course Director, MPhil in X"
     if NOT_STUDENT_RE.search(title) and not STUDENT_TITLE_RE.search(title):
         return {"skip": True}  # postdoc / staff job that merely mentions a PhD
     levels = []
@@ -342,7 +347,7 @@ def crawl_jobs(f: Fetcher, report: dict) -> list[dict]:
     for u, lm in cands:
         key = u.split("/job/")[1].split("/")[0]
         hit = cache.get(key)
-        if hit is not None and hit.get("_lastmod") == lm:
+        if hit is not None and hit.get("_lastmod") == lm and hit.get("_v") == PARSER_VERSION:
             rec = hit
         else:
             rr = f.get(u)
@@ -354,6 +359,7 @@ def crawl_jobs(f: Fetcher, report: dict) -> list[dict]:
             else:
                 rec = parse_job(u, rr.text) or {"skip": True}
                 rec["_lastmod"] = lm
+                rec["_v"] = PARSER_VERSION
         new_cache[key] = rec
         if not rec.get("skip"):
             if rec.get("deadline") and rec["deadline"] < TODAY:
@@ -581,6 +587,12 @@ def main():
     for it in jobs + unis:
         it = dict(it)
         it["id"] = uid(it["url"])
+        # "Aberystwyth University - Accounting MPhil" -> "Accounting MPhil"
+        for pre in {it["university"], re.sub(r"^University of ", "", it["university"])}:
+            if pre and it["title"].lower().startswith(pre.lower()):
+                rest = re.sub(r"^\s*[-–—:|,]\s*", "", it["title"][len(pre):])
+                if len(rest) > 5 and rest != it["title"][len(pre):]:
+                    it["title"] = rest
         old = prev.get(it["id"], {})
         it["first_seen"] = old.get("first_seen") or TODAY
         it["last_seen"] = TODAY
