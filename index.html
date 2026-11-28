@@ -192,9 +192,9 @@
         <label class="cap">Can bring dependants (Student visa)
           <span class="field"><select id="deps">
             <option value="">Don't filter</option>
-            <option value="ok">Yes or likely</option>
-            <option value="yes">Stated yes on the page</option>
-            <option value="not">Unlikely or no</option>
+            <option value="ok" data-label="Yes or likely">Yes or likely</option>
+            <option value="yes" data-label="Stated yes on the page">Stated yes on the page</option>
+            <option value="not" data-label="Unlikely or no">Unlikely or no</option>
           </select></span>
         </label>
         <button class="linkbtn" id="clearx" type="button">Clear these filters</button>
@@ -307,7 +307,29 @@ function card(x) {
   </article>`;
 }
 
+// Used only for listings the crawler hasn't labelled yet (same rules as crawler/crawl.py, minus the page text).
+function guessDependants(x) {
+  let path = "";
+  try { path = new URL(x.url).pathname; } catch (e) {}
+  if (x.levels.includes("PhD") || /\bby research\b|\bresearch master|\(research\)/i.test(x.title)) return "likely";
+  if (/(^|\/)(postgraduate[-_]?)?taught([-_]?(courses?|degrees?|programmes?|masters?))?(\/|$)|\/pgt\/|postgraduate-taught|taught-degrees|taught-masters/i.test(path)) return "unlikely";
+  if (/(^|\/)(postgraduate[-_]?)?research([-_]?(degrees?|programmes?|courses?|opportunities))?(\/|$)|\/pgr\/|postgraduate-research|research-degrees/i.test(path)) return "likely";
+  return "";
+}
+
+function updateDepsCounts() {
+  const base = ALL.filter(x => inTab(x, state.tab) && fundedOk(x));
+  const n = { ok: 0, yes: 0, not: 0 };
+  for (const x of base) {
+    if (x.dependants === "yes" || x.dependants === "likely") n.ok++;
+    if (x.dependants === "yes") n.yes++;
+    if (x.dependants === "no" || x.dependants === "unlikely") n.not++;
+  }
+  document.querySelectorAll("#deps option[data-label]").forEach(o => o.textContent = `${o.dataset.label} (${n[o.value].toLocaleString()})`);
+}
+
 function updateTabCounts() {
+  updateDepsCounts();
   document.querySelectorAll("#tabs button").forEach(b =>
     b.querySelector(".n").textContent = ALL.filter(x => inTab(x, b.dataset.v) && fundedOk(x) && extraOk(x)).length.toLocaleString());
   const n = extraCount();
@@ -340,7 +362,11 @@ function setTab(v) {
 }
 
 fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d => {
-  ALL = (d.items || []).map(x => ({ ...x, levels: x.levels || [] }));
+  ALL = (d.items || []).map(x => {
+    x = { ...x, levels: x.levels || [] };
+    if (x.dependants === undefined) x.dependants = guessDependants(x);
+    return x;
+  });
   const n = f => ALL.filter(f).length;
   $("#stats").innerHTML = [
     [n(x => inTab(x, "MRes")), "MRes"], [n(x => inTab(x, "MPhil")), "MPhil"],
