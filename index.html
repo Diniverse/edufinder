@@ -273,7 +273,6 @@
           <span class="field"><select id="deps">
             <option value="">Don't filter</option>
             <option value="ok" data-label="Yes or likely">Yes or likely</option>
-            <option value="yes" data-label="Stated yes on the page">Stated yes on the page</option>
             <option value="not" data-label="Unlikely or no">Unlikely or no</option>
           </select></span>
         </label>
@@ -281,7 +280,7 @@
         <p class="note" style="grid-column: 1 / -1; margin: 0">Date and fee filters hide listings that don't give that information (funded places that cover fees count as £0). Terms: Autumn = Sep–Dec, Spring = Jan–Apr, Summer = May–Aug. Dependants labels follow the UK Student visa rule (only doctorates and research-based master's degrees qualify) and are worked out from each page, so confirm with the university. <a href="https://www.gov.uk/student-visa/family-members" target="_blank" rel="noopener">GOV.UK rules</a></p>
       </div>
       <div class="countrow">
-        <div class="count" id="count">Loading…</div>
+        <div class="count"><span id="count">Loading…</span> <button class="linkbtn" id="resetall" type="button" hidden>Reset filters</button></div>
         <button class="morefilters" id="morefilters" type="button" aria-expanded="false" aria-controls="extra">Dates &amp; dependants<span class="badge" id="xbadge" hidden></span></button>
       </div>
     </div>
@@ -348,7 +347,6 @@ function extraOk(x) {
   const fmax = $("#feemax").value;
   if (fmax) { const v = fee(x, $("#feefor").value); if (v == null || v > +fmax) return false; }
   if (dp === "ok" && !["yes", "likely"].includes(x.dependants)) return false;
-  if (dp === "yes" && x.dependants !== "yes") return false;
   if (dp === "not" && !["no", "unlikely"].includes(x.dependants)) return false;
   return true;
 }
@@ -418,7 +416,6 @@ function updateDepsCounts() {
   const n = { ok: 0, yes: 0, not: 0 };
   for (const x of base) {
     if (x.dependants === "yes" || x.dependants === "likely") n.ok++;
-    if (x.dependants === "yes") n.yes++;
     if (x.dependants === "no" || x.dependants === "unlikely") n.not++;
   }
   document.querySelectorAll("#deps option[data-label]").forEach(o => o.textContent = `${o.dataset.label} (${n[o.value].toLocaleString()})`);
@@ -433,14 +430,29 @@ function updateTabCounts() {
   $("#xbadge").textContent = n;
 }
 
+function anyFilter() {
+  return !!($("#q").value || $("#funded").checked || $("#uni").value || $("#kind").value || extraCount());
+}
+
+function resetAll() {
+  ["#q", "#uni", "#kind", "#dfrom", "#dto", "#start", "#deps", "#feemax"].forEach(s => $(s).value = "");
+  $("#funded").checked = false;
+  $("#feefor").value = "home";
+  state.shown = 60;
+  render();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
 function render() {
   updateTabCounts();
   const rows = filtered();
   $("#count").textContent = `${rows.length.toLocaleString()} result${rows.length === 1 ? "" : "s"}`;
+  const active = anyFilter();
+  $("#resetall").hidden = !active;
   const hint = $("#funded").checked && state.tab !== "PhD"
-    ? " Most MRes and MPhil course pages don't state funding. Turn off “Funded only” to see them." : " Try “Everything” or clear the search.";
+    ? " Most MRes and MPhil course pages don't state funding." : "";
   $("#list").innerHTML = rows.length ? rows.slice(0, state.shown).map(card).join("")
-    : `<div class="empty">Nothing matches these filters.${hint}</div>`;
+    : `<div class="empty"><p style="margin:0 0 14px">Nothing matches these filters.${hint}</p>${active ? '<button class="more" type="button" data-reset style="margin:0 auto">Clear all filters</button>' : ""}</div>`;
   $("#more").hidden = rows.length <= state.shown;
   const p = new URLSearchParams();
   if ($("#q").value) p.set("q", $("#q").value);
@@ -483,6 +495,8 @@ fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d =
   $("#uni").value = p.get("uni") || "";
   $("#kind").value = p.get("kind") || "";
   for (const k of ["dfrom", "dto", "start", "deps", "feemax"]) $("#" + k).value = p.get(k) || "";
+  if (p.get("deps") === "yes") $("#deps").value = "ok";            // old links used the removed "stated yes" option
+  for (const k of ["start", "deps", "feemax"]) if ($("#" + k).selectedIndex < 0) $("#" + k).value = "";  // unknown saved value
   $("#feefor").value = p.get("feefor") === "intl" ? "intl" : "home";
   if (extraCount()) toggleExtra(true);
   render();
@@ -512,6 +526,8 @@ $("#morefilters").addEventListener("click", () => toggleExtra($("#extra").hidden
 $("#clearx").addEventListener("click", () => { ["#dfrom", "#dto", "#start", "#deps", "#feemax"].forEach(s => $(s).value = ""); reset(); });
 $("#tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { setTab(b.dataset.v); reset(); } });
 $("#more").addEventListener("click", () => { state.shown += 60; render(); });
+$("#resetall").addEventListener("click", resetAll);
+$("#list").addEventListener("click", e => { if (e.target.closest("[data-reset]")) resetAll(); });
 </script>
 </body>
 </html>
