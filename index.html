@@ -193,7 +193,8 @@ function ago(iso) {
   if (m < 48 * 60) return `${Math.round(m / 60)} h ago`;
   return `${Math.round(m / 1440)} days ago`;
 }
-const inTab = (x, tab) => tab === "all" || x.levels.includes(tab);
+// MRes and MPhil tabs show standalone programmes only; combined "MRes/PhD" or "MPhil/PhD" routes are PhDs and live on the PhD tab.
+const inTab = (x, tab) => tab === "all" || (x.levels.includes(tab) && (tab === "PhD" || !x.levels.includes("PhD")));
 const fundedOk = x => !$("#funded").checked || x.funded === true;
 
 function filtered() {
@@ -271,8 +272,8 @@ fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d =
   ALL = (d.items || []).map(x => ({ ...x, levels: x.levels || [] }));
   const n = f => ALL.filter(f).length;
   $("#stats").innerHTML = [
-    [n(x => x.levels.includes("MRes")), "MRes"], [n(x => x.levels.includes("MPhil")), "MPhil"],
-    [n(x => x.levels.includes("PhD")), "PhD"], [n(x => x.funded === true), "funded"],
+    [n(x => inTab(x, "MRes")), "MRes"], [n(x => inTab(x, "MPhil")), "MPhil"],
+    [n(x => inTab(x, "PhD")), "PhD"], [n(x => x.funded === true), "funded"],
     [new Set(ALL.map(x => x.university)).size, "universities"],
   ].map(([v, l]) => `<div class="stat"><b>${v.toLocaleString()}</b><span>${l}</span></div>`).join("");
   $("#updated").textContent = `Last updated ${ago(d.generated_at)} (${new Date(d.generated_at).toLocaleString("en-GB")}).`;

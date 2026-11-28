@@ -74,7 +74,7 @@ STUDENT_TITLE_RE = re.compile(
     r"funded ph\.?\s?d|ph\.?\s?d (?:in|on)\b|^ph\.?\s?d\b", re.I)
 STAFF_RE = re.compile(r"professor|lecturer|\bdirector\b|manager|administrator|coordinator|technician|"
                       r"\bofficer\b|\bhead of\b|post[- ]?doc|research (?:assistant|associate|fellow)", re.I)
-PARSER_VERSION = 2  # bump to make every cached advert be re-read with new rules
+PARSER_VERSION = 3  # bump to make every cached advert be re-read with new rules
 NON_UK_REGION_RE = re.compile(r"europe|asia|america|africa|australasia|middle east|overseas|"
                               r"^(?:republic of )?ireland$|china|hong kong|worldwide|international", re.I)
 PHD_RE = re.compile(r"\bPh\.?\s?D\b|\bDPhil\b|\bEngD\b|\bdoctora(?:l|te)\b|\bstudentship\b", re.I)
@@ -281,7 +281,7 @@ def parse_job(url: str, page: str):
     if NOT_STUDENT_RE.search(title) and not STUDENT_TITLE_RE.search(title):
         return {"skip": True}  # postdoc / staff job that merely mentions a PhD
     levels = []
-    if MRES_RE.search(title) or MRES_COMBO_RE.search(desc):
+    if MRES_RE.search(title):  # only when the advert's title says MRes; a mention in the text is usually a PhD's training year
         levels.append("MRes")
     if MPHIL_RE.search(title):
         levels.append("MPhil")
