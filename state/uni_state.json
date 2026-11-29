@@ -1,7 +1,7 @@
 {
  "www.beds.ac.uk": {
   "name": "University of Bedfordshire",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -116,7 +116,7 @@
  },
  "www.bournemouth.ac.uk": {
   "name": "Bournemouth University",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -1991,7 +1991,7 @@
  },
  "www.citystgeorges.ac.uk": {
   "name": "City St George's, University of London",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -2643,7 +2643,7 @@
  },
  "www.durham.ac.uk": {
   "name": "Durham University",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -2692,7 +2692,7 @@
  },
  "uel.ac.uk": {
   "name": "University of East London",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3211,7 +3211,7 @@
  },
  "www.falmouth.ac.uk": {
   "name": "Falmouth University",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3223,7 +3223,7 @@
  },
  "www.uea.ac.uk": {
   "name": "University of East Anglia",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "items": [
    {
     "title": "Master’s by Research in Physics (MSc (Res))",
@@ -3364,7 +3364,7 @@
  },
  "www.glos.ac.uk": {
   "name": "University of Gloucestershire",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3437,7 +3437,7 @@
  },
  "www.essex.ac.uk": {
   "name": "University of Essex",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3449,7 +3449,7 @@
  },
  "www.herts.ac.uk": {
   "name": "University of Hertfordshire",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3874,7 +3874,7 @@
  },
  "www.icr.ac.uk": {
   "name": "Institute of Cancer Research",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3967,7 +3967,7 @@
  },
  "www.hud.ac.uk": {
   "name": "University of Huddersfield",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4144,7 +4144,7 @@
  },
  "www.kingston.ac.uk": {
   "name": "Kingston University",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4156,7 +4156,7 @@
  },
  "www.keele.ac.uk": {
   "name": "Keele University",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4168,7 +4168,7 @@
  },
  "le.ac.uk": {
   "name": "University of Leicester",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -5256,7 +5256,7 @@
  },
  "www.ljmu.ac.uk": {
   "name": "Liverpool John Moores University",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -6794,7 +6794,7 @@
  },
  "www.lsbu.ac.uk": {
   "name": "London South Bank University",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -6843,7 +6843,7 @@
  },
  "www.liverpool.ac.uk": {
   "name": "University of Liverpool",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -6914,7 +6914,7 @@
  },
  "www.lshtm.ac.uk": {
   "name": "London School of Hygiene & Tropical Medicine",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -7119,7 +7119,7 @@
  },
  "www.ntu.ac.uk": {
   "name": "Nottingham Trent University",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -7131,7 +7131,7 @@
  },
  "www.open.ac.uk": {
   "name": "The Open University",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -7143,7 +7143,7 @@
  },
  "www.ox.ac.uk": {
   "name": "University of Oxford",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -9227,7 +9227,7 @@
  },
  "www.rvc.ac.uk": {
   "name": "Royal Veterinary College",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -14576,7 +14576,7 @@
  },
  "www.arts.ac.uk": {
   "name": "University of the Arts London",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -16651,7 +16651,7 @@
  },
  "www.wlv.ac.uk": {
   "name": "University of Wolverhampton",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -16728,7 +16728,7 @@
  },
  "www.dundee.ac.uk": {
   "name": "University of Dundee",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -17137,7 +17137,7 @@
  },
  "www.gcu.ac.uk": {
   "name": "Glasgow Caledonian University",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18195,7 +18195,7 @@
  },
  "www.cardiff.ac.uk": {
   "name": "Cardiff University",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18343,7 +18343,7 @@
  },
  "www.southwales.ac.uk": {
   "name": "University of South Wales",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18369,7 +18369,7 @@
  },
  "www.qub.ac.uk": {
   "name": "Queen's University Belfast",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18381,7 +18381,7 @@
  },
  "www.ulster.ac.uk": {
   "name": "Ulster University",
-  "last_crawl": "2026-11-29T18:43:17.123298+00:00",
+  "last_crawl": "2026-11-29T20:14:17.584816+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
