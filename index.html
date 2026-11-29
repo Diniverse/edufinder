@@ -172,6 +172,12 @@
   .facts .caution, .facts .caution b { color: var(--caution); }
   .facts .good, .facts .good b { color: var(--good); }
   .facts .bad, .facts .bad b { color: var(--caution); }
+  .facts .notice a { position: relative; z-index: 1; text-underline-offset: 2px; }
+  .facts .closed, .facts .closed a { color: var(--urgent); }
+  .notices { list-style: none; margin: 0; padding: 0; }
+  .notices li { margin: 0; padding: 10px 0; border-top: 1px solid var(--border); font-size: 14px; }
+  .notices span { display: block; color: var(--muted); }
+  .notices a { color: var(--brand); }
   .card-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 14px; padding-top: 12px;
     border-top: 1px solid var(--border); font-size: 12.5px; color: var(--subtle); }
   .card-foot .go { color: var(--brand); font-weight: 600; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
@@ -240,6 +246,7 @@
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
   <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 2.5 20h19L12 4ZM12 10v4M12 17v.2"/></symbol>
   <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
 </svg>
 
@@ -260,6 +267,13 @@
   <h2 id="apptitle">Get the EduFinder app</h2>
   <p>Free. It opens in its own window and shows your last saved listings when you're offline.</p>
   <div id="appsteps"></div>
+  <form method="dialog"><button class="btn">Done</button></form>
+</dialog>
+
+<dialog class="app" id="ngdlg" aria-labelledby="ngtitle">
+  <h2 id="ngtitle">Notices for Nigeria</h2>
+  <p>Restrictions found on universities' own websites. The list isn't complete, and a university not being on it doesn't mean it is accepting applications. Ask admissions before paying anything.</p>
+  <ul class="notices" id="nglist"></ul>
   <form method="dialog"><button class="btn">Done</button></form>
 </dialog>
 
@@ -287,6 +301,11 @@
     <div class="filters-head"><h2>Filters</h2><button class="linkbtn" id="clearf" type="button" hidden>Clear all</button></div>
 
     <label class="switch"><span>Funded places only</span><input type="checkbox" id="funded"><span class="track"><span class="knob"></span></span></label>
+    <div class="fgroup" id="nggroup" hidden>
+      <label class="switch"><span>Hide places closed to applicants from Nigeria</span><input type="checkbox" id="ng"><span class="track"><span class="knob"></span></span></label>
+      <span class="hint" id="nghint"></span>
+      <button class="linkbtn" id="ngopen" type="button" style="justify-self:start">See the university notices</button>
+    </div>
     <div class="divider"></div>
 
     <div class="fgroup">
@@ -374,7 +393,7 @@
 const $ = s => document.querySelector(s);
 const state = { tab: "MRes", shown: 40 };
 const LEVELS = ["MRes", "MPhil", "PhD"];
-let ALL = [];
+let ALL = [], NOTICES = [];
 const today = new Date().toISOString().slice(0, 10);
 const FILTER_IDS = ["start", "closing", "feemax", "deps", "uni", "kind"];
 
@@ -420,7 +439,7 @@ const DEPS = {
 };
 
 // Same rules as is_course_page() in crawler/crawl.py: hide webinars, FAQs, fees pages, blogs, overview pages.
-const NOT_COURSE_TITLE = new RegExp("webinar|open (?:days?|evenings?|events?|sessions?)|\\btaster\\b|^why\\b|\\?\\s*$|frequently asked|\\bFAQs?\\b|^apply\\b|^applying\\b|how to apply|\\bcareers?\\b|career destinations|student stor|\\bblog\\b|\\bprofiles?\\b|\\balumni\\b|testimonial|podcast|\\bvideos?\\b|\\bfees (?:for|and funding)\\b|^fees\\b|\\bfunding (?:for|opportunities|options)\\b|^(?:external )?funding\\b|student finance|\\bscholarships?\\b|entry requirements|offer holders?|next steps|\\bguidance\\b|^(?:about|explore|discover|our)\\b|study patterns?|^a ?(?:to|-) ?z\\b|^research degrees\\b|^postgraduate research degrees\\b", "i");
+const NOT_COURSE_TITLE = new RegExp("webinar|open (?:days?|evenings?|events?|sessions?)|\\btaster\\b|^why\\b|\\?\\s*$|frequently asked|\\bFAQs?\\b|^apply\\b|^applying\\b|how to apply|\\bcareers?\\b|career destinations|student stor|\\bblog\\b|\\bprofiles?\\b|\\balumni\\b|testimonial|podcast|\\bvideos?\\b|\\bin the life\\b|\\bfees (?:for|and funding)\\b|^fees\\b|\\bfunding (?:for|opportunities|options)\\b|^(?:external )?funding\\b|student finance|\\bscholarships?\\b|entry requirements|offer holders?|next steps|\\bguidance\\b|^(?:about|explore|discover|our)\\b|study patterns?|^a ?(?:to|-) ?z\\b|^research degrees\\b|^postgraduate research degrees\\b", "i");
 const NOT_COURSE_URL = new RegExp("/cy/|/(?:fees(?:-and-funding)?|funding|faqs?|careers|apply|how-to-apply|blogs?|stories|student-stories|events?|webinars?|open-days?|study-patterns)(?:/|$)", "i");
 const GENERIC_WORDS = new Set(["a", "an", "and", "at", "by", "course", "courses", "degree", "degrees", "dphil", "entry", "for", "funded", "in", "intercalated", "level", "ma", "master", "master's", "masters", "masters'", "mlitt", "mphil", "mres", "msc", "msc-r", "of", "options", "or", "our", "pg", "pgr", "phd", "position", "positions", "postgraduate", "program", "programme", "programmes", "programs", "project", "projects", "researc", "research", "self-funded", "studentship", "studentships", "taught", "the", "to", "type", "types"]);
 function isCoursePage(x) {
@@ -443,7 +462,23 @@ function guessDependants(x) {
   return "";
 }
 
+// Country notices (crawler/notices.py): the first rule that matches a listing applies.
+function noticeFor(x) {
+  for (const n of NOTICES) {
+    if (n.status !== "shown" || !new RegExp(n.match, "i").test(x.university)) continue;
+    const r = n.rules.find(({ when: w }) =>
+      (!w.named || new RegExp("\\b" + w.named + "\\b", "i").test(x.title + " " + x.url)) &&
+      (!w.level || x.levels.includes(w.level)) &&
+      (!w.year || (x.start || "").startsWith(w.year)) &&
+      (w.intake === undefined || intakeOf(x.start) === w.intake));
+    if (r) return { ...r, url: n.url, checked: n.checked };
+  }
+  return null;
+}
+const ngClosed = x => x.notice && x.notice.effect === "closed";
+
 function extraOk(x) {
+  if ($("#ng").checked && ngClosed(x)) return false;
   const cl = $("#closing").value, st = $("#start").value, dp = $("#deps").value, fmax = $("#feemax").value;
   if (cl && (!x.deadline || x.deadline < today || x.deadline > isoIn(+cl))) return false;
   if (st && intakeOf(x.start) !== st) return false;
@@ -452,7 +487,7 @@ function extraOk(x) {
   if (dp === "not" && !["no", "unlikely"].includes(x.dependants)) return false;
   return true;
 }
-const activeFilters = () => FILTER_IDS.filter(id => $("#" + id).value).length + ($("#funded").checked ? 1 : 0);
+const activeFilters = () => FILTER_IDS.filter(id => $("#" + id).value).length + ($("#funded").checked ? 1 : 0) + ($("#ng").checked ? 1 : 0);
 
 function filtered() {
   const q = $("#q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -494,6 +529,8 @@ function card(x) {
   if (fee(x)) facts.push(`<li>${icon("pound")}<b>${gbp(fee(x))}</b> international fee</li>`);
   if (DEPS[x.dependants]) facts.push(`<li class="${DEPS[x.dependants][0]}">${icon("family")}${DEPS[x.dependants][1]}</li>`);
 
+  if (x.notice) facts.push(`<li class="notice ${x.notice.effect === "closed" ? "closed" : "caution"}">${icon("alert")}<span><a href="${esc(x.notice.url)}" target="_blank" rel="noopener">${esc(x.notice.label)}</a> · checked ${fmtDate(x.notice.checked)}</span></li>`);
+
   const where = [x.university, x.department].filter(Boolean).map(esc).join(" · ");
   const type = x.kind === "course" ? "Course page" : "Studentship";
   const src = x.source === "jobs.ac.uk" ? "jobs.ac.uk" : "university website";
@@ -511,6 +548,7 @@ function chipsFor() {
   const label = id => { const s = $("#" + id); return s.options[s.selectedIndex].text.replace(/\s*\(\d[\d,]*\)$/, ""); };
   if ($("#q").value.trim()) out.push(["q", `“${$("#q").value.trim()}”`]);
   if ($("#funded").checked) out.push(["funded", "Funded only"]);
+  if ($("#ng").checked) out.push(["ng", "Closed to Nigeria hidden"]);
   const names = { start: "Intake", closing: "Closes", feemax: "Int'l fee", deps: "Dependants", uni: "", kind: "" };
   for (const id of FILTER_IDS) if ($("#" + id).value) out.push([id, (names[id] ? names[id] + ": " : "") + label(id)]);
   return out;
@@ -531,9 +569,13 @@ function updateCounts() {
   document.querySelectorAll("#start option[data-label]").forEach(o => o.textContent = `${o.dataset.label} (${(per[o.value] || 0).toLocaleString()})`);
 }
 
+function updateNoticeHint() {
+  const n = ALL.filter(x => inTab(x, state.tab) && ngClosed(x)).length;
+  $("#nghint").textContent = n ? `${n} in this tab.` : "None found in this tab, so nothing to hide.";
+}
 const TAB_NOUN = { MRes: "MRes", MPhil: "MPhil", PhD: "PhD", all: "research degree" };
 function render() {
-  updateCounts();
+  updateCounts(); updateNoticeHint();
   const rows = filtered();
   const af = activeFilters();
   $("#count").innerHTML = `${rows.length.toLocaleString()} <small>${TAB_NOUN[state.tab]} listing${rows.length === 1 ? "" : "s"}</small>`;
@@ -552,6 +594,7 @@ function render() {
   if ($("#q").value) p.set("q", $("#q").value);
   if (state.tab !== "MRes") p.set("tab", state.tab);
   if ($("#funded").checked) p.set("funded", "1");
+  if ($("#ng").checked) p.set("ng", "1");
   for (const id of FILTER_IDS) if ($("#" + id).value) p.set(id, $("#" + id).value);
   history.replaceState(null, "", p.toString() ? "?" + p : location.pathname);
 }
@@ -561,8 +604,8 @@ function setTab(v) {
   document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.v === state.tab));
 }
 function clearFilter(id) {
-  if (id === "all") { FILTER_IDS.forEach(i => $("#" + i).value = ""); $("#funded").checked = false; $("#q").value = ""; }
-  else if (id === "funded") $("#funded").checked = false;
+  if (id === "all") { FILTER_IDS.forEach(i => $("#" + i).value = ""); $("#funded").checked = $("#ng").checked = false; $("#q").value = ""; }
+  else if (id === "funded" || id === "ng") $("#" + id).checked = false;
   else $("#" + id).value = "";
   reset();
 }
@@ -573,10 +616,15 @@ function openSheet(open) {
   document.body.style.overflow = open ? "hidden" : "";
 }
 
-fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+Promise.all([
+  fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()),
+  fetch("data/notices.json", { cache: "no-store" }).then(r => r.json()).catch(() => ({ items: [] })),  // listings still work without it
+]).then(([d, nd]) => {
+  NOTICES = (nd.items || []).filter(n => n.country === "Nigeria");
   ALL = (d.items || []).filter(isCoursePage).map(x => {
     x = { ...x, levels: x.levels || [] };
     if (x.dependants === undefined) x.dependants = guessDependants(x);
+    x.notice = noticeFor(x);
     return x;
   });
   const unis = [...new Set(ALL.map(x => x.university))].sort();
@@ -589,6 +637,9 @@ fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d =
   $("#q").value = p.get("q") || "";
   setTab(p.get("tab") || "MRes");
   $("#funded").checked = p.get("funded") === "1";
+  $("#nggroup").hidden = !NOTICES.length;
+  $("#ng").checked = NOTICES.length > 0 && p.get("ng") === "1";
+  $("#nglist").innerHTML = NOTICES.map(n => `<li><b>${esc(n.university)}</b><span>${n.status === "shown" ? esc(n.summary) : "Its earlier notice could not be confirmed. Read the page."}</span><a href="${esc(n.url)}" target="_blank" rel="noopener">University page</a>${n.checked ? " · checked " + fmtDate(n.checked) : ""}</li>`).join("");
   for (const id of FILTER_IDS) $("#" + id).value = p.get(id) || "";
   if (p.get("deps") === "yes") $("#deps").value = "ok";                       // old links
   for (const id of FILTER_IDS) if ($("#" + id).selectedIndex < 0) $("#" + id).value = "";  // unknown saved value
@@ -602,7 +653,7 @@ fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d =
 const reset = () => { state.shown = 40; render(); };
 let qTimer;
 $("#q").addEventListener("input", () => { clearTimeout(qTimer); qTimer = setTimeout(reset, 120); });
-["#sort", "#funded", ...FILTER_IDS.map(i => "#" + i)].forEach(s => $(s).addEventListener("change", reset));
+["#sort", "#funded", "#ng", ...FILTER_IDS.map(i => "#" + i)].forEach(s => $(s).addEventListener("change", reset));
 $("#tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { setTab(b.dataset.v); reset(); } });
 $("#more").addEventListener("click", () => { state.shown += 40; render(); });
 document.addEventListener("click", e => { const c = e.target.closest("[data-clear]"); if (c) clearFilter(c.dataset.clear); });
@@ -648,6 +699,8 @@ $("#getapp").addEventListener("click", async () => {
   $("#appsteps").innerHTML = [me, ...also].map(stepsHtml).join("");
   $("#appdlg").showModal();
 });
+$("#ngopen").addEventListener("click", () => $("#ngdlg").showModal());
+$("#ngdlg").addEventListener("click", e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
 $("#appdlg").addEventListener("click", e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
 if (!navigator.onLine) window.addEventListener("online", () => location.reload(), { once: true });  // opened offline: refresh when back
 </script>

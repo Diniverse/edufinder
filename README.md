@@ -27,6 +27,8 @@ The crawler obeys robots.txt, waits 1 second between requests to the same site a
 - **Intakes**: start months are grouped into the usual UK intakes: September (Aug–Dec starts), January (Jan–Mar) and May (Apr–Jul). Closing dates are filtered with simple choices (within 2 weeks, a month, 3 months or 6 months).
 - **Dependants** (UK Student visa): since January 2024, international students can only bring dependants on a PhD or other doctorate, or on a research-based master's where research is the larger part of the course. Each listing is labelled *stated yes* or *stated no* when the page says so, otherwise *likely* (doctorate, MSc/MA by Research, or listed as a research degree) or *unlikely* (listed as a taught course, or research is 50% or less). These labels are estimates, so people should confirm with the university. See https://www.gov.uk/student-visa/family-members.
 
+- **Country notices**: `crawler/notices.py` lists universities whose own website restricts applicants from Nigeria. They were found by hand; each crawl re-opens those pages and drops a label if the wording is gone (`data/notices.json`). The crawler doesn't find new ones, so the list is not complete.
+
 ## Set up (once)
 
 1. Create a new **public** repository on GitHub, e.g. `edufinder`.

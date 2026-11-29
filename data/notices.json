@@ -1,0 +1,111 @@
+{
+ "items": [
+  {
+   "country": "Nigeria",
+   "university": "Keele University",
+   "match": "Keele",
+   "url": "https://www.keele.ac.uk/study/internationalstudents/yourcountry/africa/nigeria/",
+   "summary": "Not currently accepting applications from Nigeria for 2027 start dates.",
+   "rules": [
+    {
+     "when": {
+      "year": "2027"
+     },
+     "effect": "closed",
+     "label": "Not accepting applications from Nigeria for 2027"
+    },
+    {
+     "when": {
+      "intake": ""
+     },
+     "effect": "check",
+     "label": "Not accepting applications from Nigeria for 2027"
+    }
+   ],
+   "status": "shown",
+   "checked": "2026-11-29"
+  },
+  {
+   "country": "Nigeria",
+   "university": "University of Lancashire (UCLan)",
+   "match": "Central Lancashire|University of Lancashire",
+   "url": "https://www.lancashire.ac.uk/international-students/country/nigeria",
+   "summary": "Can't process MRes applications from students domiciled in Nigeria.",
+   "rules": [
+    {
+     "when": {
+      "named": "MRes"
+     },
+     "effect": "closed",
+     "label": "Not processing MRes applications from Nigeria"
+    },
+    {
+     "when": {
+      "level": "MRes"
+     },
+     "effect": "check",
+     "label": "Nigeria: MRes closed, ask about this course"
+    }
+   ],
+   "status": "shown",
+   "checked": "2026-11-29"
+  },
+  {
+   "country": "Nigeria",
+   "university": "University of Kent",
+   "match": "University of Kent|Kent, University",
+   "url": "https://www.kent.ac.uk/international/countries/nigeria",
+   "summary": "January 2027 intake: no longer accepting applications from the Osun and Imo regions.",
+   "rules": [
+    {
+     "when": {
+      "intake": "2027-01"
+     },
+     "effect": "check",
+     "label": "Nigeria: Osun and Imo closed for January 2027"
+    },
+    {
+     "when": {
+      "intake": ""
+     },
+     "effect": "check",
+     "label": "Nigeria: Osun and Imo closed for January 2027"
+    }
+   ],
+   "status": "shown",
+   "checked": "2026-11-29"
+  },
+  {
+   "country": "Nigeria",
+   "university": "Wrexham University",
+   "match": "Wrexham",
+   "url": "https://wrexham.ac.uk/international-students/your-country-or-region/nigeria/",
+   "summary": "No direct applications from Nigeria. Apply through one of its authorised representatives.",
+   "rules": [
+    {
+     "when": {},
+     "effect": "check",
+     "label": "Nigeria: apply through an authorised agent"
+    }
+   ],
+   "status": "shown",
+   "checked": "2026-11-29"
+  },
+  {
+   "country": "Nigeria",
+   "university": "Middlesex University",
+   "match": "Middlesex University",
+   "url": "https://www.mdx.ac.uk/international/support-in-your-countries-and-regions/nigeria/",
+   "summary": "Not accepting applicants from Nigeria on Pre-Sessional and International Foundation courses.",
+   "rules": [
+    {
+     "when": {},
+     "effect": "check",
+     "label": "Nigeria: pre-sessional English closed"
+    }
+   ],
+   "status": "shown",
+   "checked": "2026-11-29"
+  }
+ ]
+}

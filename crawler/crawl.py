@@ -41,6 +41,7 @@ from lxml import etree
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from universities import UNIVERSITIES  # noqa: E402
+from notices import check_notices
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -643,7 +644,7 @@ NOT_COURSE_TITLE_RE = re.compile(
     r"^why\b|\?\s*$|frequently asked|\bFAQs?\b|"
     r"^apply\b|^applying\b|how to apply|"
     r"\bcareers?\b|career destinations|"
-    r"student stor|\bblog\b|\bprofiles?\b|\balumni\b|testimonial|podcast|\bvideos?\b|"
+    r"student stor|\bblog\b|\bprofiles?\b|\balumni\b|testimonial|podcast|\bvideos?\b|\bin the life\b|"
     r"\bfees (?:for|and funding)\b|^fees\b|\bfunding (?:for|opportunities|options)\b|^(?:external )?funding\b|"
     r"student finance|\bscholarships?\b|"
     r"entry requirements|offer holders?|next steps|\bguidance\b|"
@@ -849,6 +850,12 @@ def main():
     report["finished"] = datetime.now(timezone.utc).isoformat()
     report["counts"] = counts
     save_json(DATA / "crawl_report.json", report)
+    try:
+        old = load_json(DATA / "notices.json", {}).get("items", [])
+        to_text = lambda b: BeautifulSoup(b, "lxml").get_text(" ")
+        save_json(DATA / "notices.json", {"items": check_notices(f, old, TODAY, to_text)})
+    except Exception as e:  # never lose a crawl over the notices
+        log("notices failed:", e)
     log("done:", counts)
 
 
