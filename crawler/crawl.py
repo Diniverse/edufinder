@@ -74,8 +74,8 @@ STUDENT_TITLE_RE = re.compile(
     r"funded ph\.?\s?d|ph\.?\s?d (?:in|on)\b|^ph\.?\s?d\b", re.I)
 STAFF_RE = re.compile(r"professor|lecturer|\bdirector\b|manager|administrator|coordinator|technician|"
                       r"\bofficer\b|\bhead of\b|post[- ]?doc|research (?:assistant|associate|fellow)", re.I)
-PARSER_VERSION = 4
-UNI_VERSION = 2  # bump to re-read every university page (and make every university due now)  # bump to make every cached advert be re-read with new rules
+PARSER_VERSION = 5  # bump to re-read every cached jobs.ac.uk advert
+UNI_VERSION = 3  # bump to re-read every university page
 NON_UK_REGION_RE = re.compile(r"europe|asia|america|africa|australasia|middle east|overseas|"
                               r"^(?:republic of )?ireland$|china|hong kong|worldwide|international", re.I)
 PHD_RE = re.compile(r"\bPh\.?\s?D\b|\bDPhil\b|\bEngD\b|\bdoctora(?:l|te)\b|\bstudentship\b", re.I)
@@ -358,36 +358,64 @@ def find_dependants(text: str, levels: list, url: str = "", title: str = "") -> 
 
 # Tuition fees: UK pages list a Home (UK) and an International fee, usually per year full-time.
 MONEY_RE = re.compile(r"£\s?(\d{1,3}(?:,\d{3})+|\d{4,6})(?:\.\d{2})?")
-FEE_HOME_RE = re.compile(r"\bhome\b|\bUK\b|\brUK\b|\bdomestic\b|\bScottish\b|\bEngland\b|\bWales\b", re.I)
-FEE_INTL_RE = re.compile(r"international|overseas|non[- ]EU|\bEU\b|\bOS\b", re.I)
+FEE_HOME_RE = re.compile(r"\bhome\b|\bUK\b|\brUK\b|\bdomestic\b|\bScottish\b|\bEngland\b|\bWales\b|\bChannel Islands\b", re.I)
+FEE_INTL_RE = re.compile(r"\binternational\b|\boverseas\b|\bnon[- ](?:EU|UK)\b", re.I)
+FEE_VERSION = 2  # the page only shows fees read with these rules
 FEE_SKIP_RE = re.compile(r"part[- ]time|deposit|re-?assessment|thesis|resubmi|application fee|bench|"
                          r"registration|exam only|accommodation|living|stipend|salary|scholarship|bursary|"
                          r"discount|award|per (?:module|credit|month|week)", re.I)
 
 
-def find_fees(text: str):
-    """(home_fee, international_fee) in GBP, full-time, or None where not found."""
+def find_fees(text: str, url: str = ""):
+    """(home_fee, international_fee) in GBP, full-time, or None where not clearly stated.
+    Usually per year, but some pages quote a whole-course total.
+
+    A price counts as international only if the words before it name international students
+    and not home students. If both are named it is a table heading: that is trusted only when
+    two prices follow side by side (home, international). Anything unclear is left out.
+    """
+    if re.search(r"part-?time", urlparse(url).path, re.I):
+        return None, None
+    year_now = NOW.year if NOW.month >= 8 else NOW.year - 1  # start of the current academic year
     home = intl = None
-    prev_end = 0
-    for m in MONEY_RE.finditer(text):
+    ms = list(MONEY_RE.finditer(text))
+    i = 0
+    while i < len(ms) and not (home and intl):
+        m = ms[i]
+        prev_end = ms[i - 1].end() if i else 0
         seg = text[max(prev_end, m.start() - 90): m.start()]
-        prev_end = m.end()
         after = text[m.end(): m.end() + 25]
         amount = int(m.group(1).replace(",", ""))
-        if not (1500 <= amount <= 80000) or FEE_SKIP_RE.search(seg) or re.match(r"\s*(?:per|a|an)\s+(?:module|credit|month|week)", after, re.I):
+        i += 1
+        if not (1500 <= amount <= 80000) or FEE_SKIP_RE.search(seg):
             continue
-        if not re.search(r"fee|tuition|full[- ]time|per year|a year|total", seg + " " + after, re.I) and not re.search(r"fees", text[max(0, m.start() - 400): m.start()], re.I):
+        if re.match(r"\s*(?:per|a|an)\s+(?:module|credit|month|week)", after, re.I):
             continue
-        last_home = max((x.end() for x in FEE_HOME_RE.finditer(seg)), default=-1)
-        last_intl = max((x.end() for x in FEE_INTL_RE.finditer(seg)), default=-1)
-        if last_home < 0 and last_intl < 0:
+        if not re.search(r"fee|tuition|full[- ]time|per year|a year", seg + " " + after, re.I) \
+                and not re.search(r"fees", text[max(0, m.start() - 400): m.start()], re.I):
             continue
-        if last_intl > last_home:
+        years = re.findall(r"\b(20\d\d)\s?[/\-–]\s?(?:20)?\d\d\b", text[max(0, m.start() - 160): m.start()])
+        if years and int(years[-1]) < year_now:
+            continue  # a past year's price
+        is_home, is_intl = bool(FEE_HOME_RE.search(seg)), bool(FEE_INTL_RE.search(seg))
+        if is_home and is_intl:
+            if re.search(r"(?:international|overseas)(?: students)?(?: fees?)?\s*:\s*$", seg, re.I):
+                intl = intl or amount  # "UK: to be confirmed. International: £36,100"
+                continue
+            heading = re.search("(?:" + FEE_HOME_RE.pattern + r").{0,60}?(?:" + FEE_INTL_RE.pattern + ")", seg, re.I)
+            if heading and i < len(ms):
+                between = text[m.end(): ms[i].start()]
+                second = int(ms[i].group(1).replace(",", ""))
+                if len(between) <= 25 and not re.search(r"20\d\d", between) and amount <= second <= 80000:
+                    home, intl = home or amount, intl or second
+                    i += 1
+            continue
+        if is_intl:
             intl = intl or amount
-        else:
+        elif is_home:
             home = home or amount
-        if home and intl:
-            break
+    if home and intl and intl < home:
+        intl = None
     return home, intl
 
 
@@ -485,7 +513,7 @@ def parse_job(url: str, page: str):
         "deadline": (m.get("validThrough") or "")[:10] or find_deadline(desc),
         "posted": (m.get("datePosted") or "")[:10],
         "start": find_start(desc), "dependants": find_dependants(desc, levels, url, title),
-        "fee_home": find_fees(desc)[0], "fee_intl": find_fees(desc)[1],
+        "fee_home": find_fees(desc)[0], "fee_intl": find_fees(desc)[1], "fee_v": FEE_VERSION,
         "fees_covered": bool(funded and FEES_COVERED_RE.search(desc)),
         "location": region, "source": "jobs.ac.uk",
     }
@@ -710,7 +738,7 @@ def crawl_university(f: Fetcher, name: str, hosts_str: str, cache: dict, deadlin
                     "kind": "studentship" if re.search(r"studentship", title, re.I) else "course",
                     "funded": funded, "stipend": "", "deadline": find_deadline(text), "posted": "",
                     "start": find_start(text), "dependants": find_dependants(text, levels, url, title),
-                    "fee_home": find_fees(text)[0], "fee_intl": find_fees(text)[1],
+                    "fee_home": find_fees(text, url)[0], "fee_intl": find_fees(text, url)[1], "fee_v": FEE_VERSION,
                     "fees_covered": bool(funded and FEES_COVERED_RE.search(text)),
                     "location": "", "source": "University website", "_checked": TODAY, "_v": UNI_VERSION,
                 }

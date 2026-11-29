@@ -46,6 +46,9 @@ The site will be at https://diniverse.github.io/edufinder/.
 
 Notes: GitHub's schedule is best effort. It can be late, skipped, or slow to start on a new repository, which is why the backup chain exists. If updates ever stop, go to **Actions → Crawl MRes / PhD listings → Run workflow** once to restart the chain. To stop all crawling, open that workflow, click **…** and choose **Disable workflow**.
 
+## iPhone app
+Open the site in Safari, tap **Share**, then **Add to Home Screen**. It opens full screen and shows the last saved listings when offline (`manifest.webmanifest`, `sw.js`, `icons/`). Online, it always tries to load the newest listings first. Pages it links to still need a connection.
+
 ## Run locally
 ```
 pip install -r crawler/requirements.txt

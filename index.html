@@ -6,13 +6,19 @@
 <title>EduFinder: MRes, MPhil and PhD places at UK universities</title>
 <meta name="description" content="Search MRes, MPhil and PhD courses and studentships at UK universities. Filter by intake, closing date, international fees, funding and whether you can bring dependants. Updated automatically.">
 <meta name="theme-color" content="#4A1D55">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="EduFinder">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234A1D55'/%3E%3Ccircle cx='14' cy='14' r='6.5' fill='none' stroke='white' stroke-width='2.6'/%3E%3Cpath d='M19 19l6 6' stroke='white' stroke-width='2.8' stroke-linecap='round'/%3E%3Ccircle cx='14' cy='14' r='2.4' fill='%23F2A93B'/%3E%3C/svg%3E">
 <style>
   /* ---------- design tokens ---------- */
   :root {
     /* EduFinder identity: aubergine (signature) + marigold (accent) on warm paper */
     --bg: #FAF7F2; --surface: #FFFFFF; --surface-2: #F3EEE6; --border: #E8E1D6; --border-strong: #D3C9BB;
-    --ink: #221A26; --muted: #5E5563; --subtle: #857B89;
+    --ink: #221A26; --muted: #5E5563; --subtle: #6E6473;
     --brand: #4A1D55; --brand-hover: #3A1544; --brand-ink: #FFFFFF; --brand-soft: #F1E8F3;
     --accent: #F2A93B; --accent-ink: #3A2400; --accent-soft: #FDF0DA;
     --mres: #4A1D55; --mres-bg: #F1E8F3;
@@ -30,7 +36,7 @@
   @media (prefers-color-scheme: dark) {
     :root {
       --bg: #16111A; --surface: #1F1824; --surface-2: #2A2130; --border: #362C3D; --border-strong: #4E4256;
-      --ink: #F3EEF5; --muted: #BFB4C4; --subtle: #9A8FA0;
+      --ink: #F3EEF5; --muted: #BFB4C4; --subtle: #A89DAE;
       --brand: #D4A6DE; --brand-hover: #E3C1EA; --brand-ink: #24102B; --brand-soft: #35233D;
       --accent: #F5B54E; --accent-ink: #2A1A00; --accent-soft: #3A2A12;
       --mres: #E0BCE8; --mres-bg: #3A2443;
@@ -54,7 +60,11 @@
   svg.i { width: 16px; height: 16px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
   /* ---------- top bar & hero ---------- */
-  .topbar { background: #4A1D55; color: #fff; border-bottom: 3px solid var(--accent); }
+  .topbar { background: #4A1D55; color: #fff; border-bottom: 3px solid var(--accent); padding-top: env(safe-area-inset-top); }
+  .install { background: var(--accent-soft); color: var(--ink); font-size: 14px; }
+  .install[hidden] { display: none; }
+  .install .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 10px; padding-bottom: 10px; }
+  .install button { border: 0; background: none; font-size: 16px; width: 44px; height: 44px; flex: none; cursor: pointer; }
   .topbar .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
   .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; font-family: var(--serif); font-size: 21px; letter-spacing: -0.005em; }
   .brand b { font-weight: 700; }
@@ -188,14 +198,14 @@
     main { min-width: 0; }
     .filters { position: fixed; z-index: 50; left: 0; right: 0; bottom: 0; top: auto; max-height: 88vh; border-radius: 18px 18px 0 0;
       padding: 0 18px; gap: 16px; transform: translateY(105%); transition: transform .22s ease; overflow: auto; border: 0;
-      box-shadow: 0 -8px 30px rgba(0,0,0,.18); padding-bottom: env(safe-area-inset-bottom); }
+      box-shadow: 0 -8px 30px rgba(0,0,0,.18); }
     .filters.open { transform: none; }
     .filters-head { display: none; }
     .sheet-head { display: flex; position: sticky; top: 0; background: var(--surface); justify-content: space-between; align-items: center;
       padding: 16px 0 12px; border-bottom: 1px solid var(--border); margin: 0 -18px; padding-left: 18px; padding-right: 18px; z-index: 1; }
     .sheet-head h2 { margin: 0; font-size: 17px; }
     .closex { border: 0; background: var(--surface-2); width: 32px; height: 32px; border-radius: 50%; cursor: pointer; font-size: 16px; }
-    .sheet-foot { display: block; position: sticky; bottom: 0; background: var(--surface); margin: 0 -18px; padding: 12px 18px 16px; border-top: 1px solid var(--border); }
+    .sheet-foot { display: block; position: sticky; bottom: 0; background: var(--surface); margin: 0 -18px; padding: 12px 18px calc(16px + env(safe-area-inset-bottom)); border-top: 1px solid var(--border); }
     .sheet-foot .btn { width: 100%; padding: 14px; font-size: 16px; }
     .backdrop { display: block; position: fixed; inset: 0; background: rgba(10, 12, 16, .45); z-index: 40; opacity: 0; pointer-events: none; transition: opacity .2s; }
     .backdrop.open { opacity: 1; pointer-events: auto; }
@@ -228,6 +238,10 @@
     </a>
     <div class="updated" id="updated"><span class="dot" aria-hidden="true"></span><span>Loading…</span></div>
   </div>
+</div>
+
+<div class="install" id="install" hidden>
+  <div class="wrap"><span>Use EduFinder as an app: tap <b>Share</b>, then <b>Add to Home Screen</b>.</span><button type="button" id="installx" aria-label="Hide this tip">✕</button></div>
 </div>
 
 <header class="hero">
@@ -271,7 +285,7 @@
       </select>
     </div>
     <div class="fgroup">
-      <label for="feemax">International fee per year</label>
+      <label for="feemax">International fee</label>
       <select id="feemax">
         <option value="">Any amount</option>
         <option value="15000">Up to £15,000</option>
@@ -303,7 +317,7 @@
         <option value="course">Course pages</option>
       </select>
     </div>
-    <p class="fnote">Filters hide listings that don't state that detail. Dependants: since January 2024, only doctorates and research-based master's degrees allow them on a Student visa. Labels are estimates, so check with the university. <a href="https://www.gov.uk/student-visa/family-members" target="_blank" rel="noopener">GOV.UK rules</a></p>
+    <p class="fnote">Filters hide listings that don't state that detail. Dependants: since January 2024, only doctorates and research-based master's degrees allow them on a Student visa. Labels are estimates, so check with the university. Fees are full-time, usually per year; some universities quote the whole course. <a href="https://www.gov.uk/student-visa/family-members" target="_blank" rel="noopener">GOV.UK rules</a></p>
     <div class="sheet-foot"><button class="btn" id="showresults" type="button">Show results</button></div>
   </aside>
   <div class="backdrop" id="backdrop"></div>
@@ -377,7 +391,7 @@ function upcomingIntakes() {
   return [...out].sort();
 }
 const isoIn = days => { const d = new Date(); d.setDate(d.getDate() + days); return d.toISOString().slice(0, 10); };
-const fee = x => x.fee_intl;  // international full-time fee per year
+const fee = x => x.fee_v >= 2 ? x.fee_intl : null;  // fees read with the older, unreliable rules are not shown
 const gbp = n => "£" + n.toLocaleString("en-GB");
 const DEPS = {
   yes: ["good", "Dependants allowed"],
@@ -458,7 +472,7 @@ function card(x) {
     const txt = d === 0 ? "<b>Closes today</b>" : d <= 14 ? `<b>Closes in ${d} day${d === 1 ? "" : "s"}</b> · ${fmtDate(x.deadline)}` : `Closes <b>${fmtDate(x.deadline)}</b>`;
     facts.push(`<li class="${cls}">${icon("clock")}${txt}</li>`);
   }
-  if (x.fee_intl) facts.push(`<li>${icon("pound")}<b>${gbp(x.fee_intl)}</b>/yr international</li>`);
+  if (fee(x)) facts.push(`<li>${icon("pound")}<b>${gbp(fee(x))}</b> international fee</li>`);
   if (DEPS[x.dependants]) facts.push(`<li class="${DEPS[x.dependants][0]}">${icon("family")}${DEPS[x.dependants][1]}</li>`);
 
   const where = [x.university, x.department].filter(Boolean).map(esc).join(" · ");
@@ -547,7 +561,7 @@ fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d =
     return x;
   });
   const unis = [...new Set(ALL.map(x => x.university))].sort();
-  $("#updated").innerHTML = `<span class="dot" aria-hidden="true"></span><span>Updated ${ago(d.generated_at)}<span class="long"> · ${unis.length} universities</span></span>`;
+  $("#updated").innerHTML = `<span class="dot" aria-hidden="true"></span><span>${navigator.onLine ? "Updated" : "Offline · saved"} ${ago(d.generated_at)}<span class="long"> · ${unis.length} universities</span></span>`;
   $("#lede").textContent = `${ALL.length.toLocaleString()} courses and studentships at ${unis.length} UK universities, collected from jobs.ac.uk and university websites and kept up to date automatically.`;
   $("#start").insertAdjacentHTML("beforeend", upcomingIntakes().map(t => `<option value="${t}" data-label="${fmtIntake(t)}">${fmtIntake(t)}</option>`).join(""));
   $("#uni").insertAdjacentHTML("beforeend", unis.map(u => `<option>${esc(u)}</option>`).join(""));
@@ -558,8 +572,12 @@ fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d =
   for (const id of FILTER_IDS) $("#" + id).value = p.get(id) || "";
   if (p.get("deps") === "yes") $("#deps").value = "ok";                       // old links
   for (const id of FILTER_IDS) if ($("#" + id).selectedIndex < 0) $("#" + id).value = "";  // unknown saved value
+  if (!ALL.some(x => fee(x))) {  // no fees read with the current rules yet: don't offer a filter that finds nothing
+    $("#feemax").value = ""; $("#feemax").disabled = true; $("#feemax").options[0].text = "Being re-checked";
+    const o = $('#sort option[value="fee"]'); if (o) o.disabled = true;
+  }
   render();
-}).catch(() => { $("#count").textContent = "Could not load the listings. Please refresh the page."; });
+}).catch(() => { $("#count").textContent = navigator.onLine ? "Could not load the listings. Please refresh the page." : "You're offline and no listings are saved on this device yet."; });
 
 const reset = () => { state.shown = 40; render(); };
 let qTimer;
@@ -574,6 +592,15 @@ $("#closesheet").addEventListener("click", () => openSheet(false));
 $("#backdrop").addEventListener("click", () => openSheet(false));
 $("#showresults").addEventListener("click", () => { openSheet(false); $("#count").scrollIntoView({ behavior: "smooth", block: "start" }); });
 document.addEventListener("keydown", e => { if (e.key === "Escape") openSheet(false); });
+
+// ---------- app: offline copy, and an "Add to Home Screen" tip on iPhone/iPad
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} } };
+const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const isApp = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+$("#install").hidden = !isIOS || isApp || store.get("hideInstallTip") === "1";
+$("#installx").addEventListener("click", () => { $("#install").hidden = true; store.set("hideInstallTip", "1"); });
+if (!navigator.onLine) window.addEventListener("online", () => location.reload(), { once: true });  // opened offline: refresh when back
 </script>
 </body>
 </html>
