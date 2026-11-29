@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T13:44:09.353722+00:00",
+ "generated_at": "2026-11-29T15:41:04.721888+00:00",
  "counts": {
-  "total": 1733,
-  "mres": 652,
+  "total": 1732,
+  "mres": 651,
   "mphil": 578,
   "phd": 1052,
   "funded": 479,
@@ -22779,31 +22779,6 @@
    "last_seen": "2026-11-29"
   },
   {
-   "title": "A week in the life of a MRes student",
-   "url": "https://www.lancashire.ac.uk/articles/student-voice/week-in-life-mres-student",
-   "university": "University of Central Lancashire",
-   "department": "",
-   "levels": [
-    "MRes"
-   ],
-   "kind": "course",
-   "funded": null,
-   "stipend": "",
-   "deadline": "",
-   "posted": "",
-   "start": "",
-   "dependants": "",
-   "fee_home": null,
-   "fee_intl": null,
-   "fee_v": 2,
-   "fees_covered": false,
-   "location": "",
-   "source": "University website",
-   "id": "386d84628500",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-11-29"
-  },
-  {
    "title": "MSc by Research (Astrophysics) Postgraduate Research",
    "url": "https://www.lancashire.ac.uk/postgraduate-research/courses/msc-by-research-astrophysics",
    "university": "University of Central Lancashire",
@@ -29149,7 +29124,8 @@
    "start": "",
    "dependants": "",
    "fee_home": 10050,
-   "fee_intl": 10050,
+   "fee_intl": 11820,
+   "fee_v": 2,
    "fees_covered": false,
    "location": "",
    "source": "University website",
