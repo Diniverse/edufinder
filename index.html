@@ -61,10 +61,20 @@
 
   /* ---------- top bar & hero ---------- */
   .topbar { background: #4A1D55; color: #fff; border-bottom: 3px solid var(--accent); padding-top: env(safe-area-inset-top); }
-  .install { background: var(--accent-soft); color: var(--ink); font-size: 14px; }
-  .install[hidden] { display: none; }
-  .install .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 10px; padding-bottom: 10px; }
-  .install button { border: 0; background: none; font-size: 16px; width: 44px; height: 44px; flex: none; cursor: pointer; }
+  .upd { display: none; font-weight: 600; }
+  .topright { display: flex; align-items: center; gap: 16px; }
+  .getapp { border: 0; border-radius: 99px; background: #F2A93B; color: #3A2400; font-weight: 700; font-size: 14px; padding: 0 16px; min-height: 44px; cursor: pointer; white-space: nowrap; }
+  .getapp:hover { background: #F7BC62; }
+  .getapp:focus-visible { outline-color: #fff; }
+  .getapp[hidden] { display: none; }
+  dialog.app { border: 0; border-radius: 18px; padding: 24px; width: min(440px, calc(100vw - 32px)); background: var(--surface); color: var(--ink); box-shadow: 0 20px 60px rgba(0,0,0,.3); }
+  dialog.app::backdrop { background: rgba(10, 12, 16, .55); }
+  dialog.app h2 { font-family: var(--serif); margin: 0 0 6px; font-size: 22px; }
+  dialog.app p { color: var(--muted); margin: 0 0 12px; }
+  dialog.app h3 { font-size: 14px; margin: 16px 0 4px; }
+  dialog.app ol { margin: 0 0 4px; padding-left: 20px; }
+  dialog.app li { margin: 4px 0; }
+  dialog.app .btn { width: 100%; margin-top: 18px; min-height: 44px; }
   .topbar .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
   .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; font-family: var(--serif); font-size: 21px; letter-spacing: -0.005em; }
   .brand b { font-weight: 700; }
@@ -214,6 +224,9 @@
     .card h2 { font-size: 16px; }
     .facts { gap: 6px 14px; }
     .updated span.long { display: none; }
+    .topbar .updated { display: none; }
+    .upd { display: inline; }
+    .getapp { padding: 0 13px; font-size: 13px; }
   }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
@@ -236,13 +249,19 @@
       <svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#fff"/><circle cx="15" cy="15" r="7" fill="none" stroke="#4A1D55" stroke-width="2.8"/><path d="M20.3 20.3l6.2 6.2" stroke="#4A1D55" stroke-width="3" stroke-linecap="round"/><circle cx="15" cy="15" r="2.6" fill="#F2A93B"/></svg>
       <span><b>Edu</b><span class="w">Finder</span></span>
     </a>
-    <div class="updated" id="updated"><span class="dot" aria-hidden="true"></span><span>Loading…</span></div>
+    <div class="topright">
+      <div class="updated" id="updated"><span class="dot" aria-hidden="true"></span><span>Loading…</span></div>
+      <button class="getapp" id="getapp" type="button">Get the app</button>
+    </div>
   </div>
 </div>
 
-<div class="install" id="install" hidden>
-  <div class="wrap"><span>Use EduFinder as an app: tap <b>Share</b>, then <b>Add to Home Screen</b>.</span><button type="button" id="installx" aria-label="Hide this tip">✕</button></div>
-</div>
+<dialog class="app" id="appdlg" aria-labelledby="apptitle">
+  <h2 id="apptitle">Get the EduFinder app</h2>
+  <p>Free. It opens in its own window and shows your last saved listings when you're offline.</p>
+  <div id="appsteps"></div>
+  <form method="dialog"><button class="btn">Done</button></form>
+</dialog>
 
 <header class="hero">
   <div class="wrap">
@@ -563,6 +582,7 @@ fetch("data/positions.json", { cache: "no-store" }).then(r => r.json()).then(d =
   const unis = [...new Set(ALL.map(x => x.university))].sort();
   $("#updated").innerHTML = `<span class="dot" aria-hidden="true"></span><span>${navigator.onLine ? "Updated" : "Offline · saved"} ${ago(d.generated_at)}<span class="long"> · ${unis.length} universities</span></span>`;
   $("#lede").textContent = `${ALL.length.toLocaleString()} courses and studentships at ${unis.length} UK universities, collected from jobs.ac.uk and university websites and kept up to date automatically.`;
+  $("#lede").insertAdjacentHTML("beforeend", ` <span class="upd">${navigator.onLine ? "Updated" : "Offline · saved"} ${ago(d.generated_at)}.</span>`);
   $("#start").insertAdjacentHTML("beforeend", upcomingIntakes().map(t => `<option value="${t}" data-label="${fmtIntake(t)}">${fmtIntake(t)}</option>`).join(""));
   $("#uni").insertAdjacentHTML("beforeend", unis.map(u => `<option>${esc(u)}</option>`).join(""));
   const p = new URLSearchParams(location.search);
@@ -593,13 +613,42 @@ $("#backdrop").addEventListener("click", () => openSheet(false));
 $("#showresults").addEventListener("click", () => { openSheet(false); $("#count").scrollIntoView({ behavior: "smooth", block: "start" }); });
 document.addEventListener("keydown", e => { if (e.key === "Escape") openSheet(false); });
 
-// ---------- app: offline copy, and an "Add to Home Screen" tip on iPhone/iPad
+// ---------- app: offline copy, and the Get the app button
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
-const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} } };
-const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const ua = navigator.userAgent;
+const isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 const isApp = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
-$("#install").hidden = !isIOS || isApp || store.get("hideInstallTip") === "1";
-$("#installx").addEventListener("click", () => { $("#install").hidden = true; store.set("hideInstallTip", "1"); });
+const STEPS = {
+  ios: ["iPhone or iPad", ["Open this page in <b>Safari</b>.", "Tap <b>Share</b> (the square with an arrow).", "Choose <b>Add to Home Screen</b>, then <b>Add</b>."]],
+  android: ["Android", ["Open this page in <b>Chrome</b>.", "Tap the <b>⋮</b> menu.", "Choose <b>Install app</b> or <b>Add to Home screen</b>."]],
+  edge: ["Computer: Edge", ["Open the <b>⋯</b> menu.", "Choose <b>More tools</b>, then <b>Apps</b> (in some versions, just <b>Apps</b>).", "Choose <b>Install EduFinder</b>."]],
+  chrome: ["Computer: Chrome", ["Open the <b>⋮</b> menu.", "Choose <b>Cast, save and share</b>.", "Choose <b>Install page as app</b>."]],
+  mac: ["Mac: Safari", ["Open the <b>File</b> menu.", "Choose <b>Add to Dock</b>."]],
+  other: ["Computer", ["Open this page in <b>Edge</b> or <b>Chrome</b>.", "Open the browser menu and choose to install the page as an app."]],
+};
+function device() {
+  if (isIOS) return "ios";
+  if (/Android/.test(ua)) return "android";
+  if (/Edg\//.test(ua)) return "edge";
+  if (/Chrome\//.test(ua)) return "chrome";
+  if (/Macintosh/.test(ua) && /Safari\//.test(ua)) return "mac";
+  return "other";
+}
+const stepsHtml = k => `<h3>${STEPS[k][0]}</h3><ol>${STEPS[k][1].map(t => `<li>${t}</li>`).join("")}</ol>`;
+let installPrompt = null;
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installPrompt = e; });
+window.addEventListener("appinstalled", () => { $("#getapp").hidden = true; });
+$("#getapp").hidden = isApp;
+$("#getapp").addEventListener("click", async () => {
+  if (installPrompt) {  // Edge, Chrome and Android can install in one step
+    const p = installPrompt; installPrompt = null;
+    try { await p.prompt(); return; } catch (e) {}
+  }
+  const me = device(), also = me === "ios" || me === "android" ? ["edge", "chrome"] : ["ios"];
+  $("#appsteps").innerHTML = [me, ...also].map(stepsHtml).join("");
+  $("#appdlg").showModal();
+});
+$("#appdlg").addEventListener("click", e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
 if (!navigator.onLine) window.addEventListener("online", () => location.reload(), { once: true });  // opened offline: refresh when back
 </script>
 </body>
