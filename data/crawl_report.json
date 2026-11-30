@@ -1,5 +1,5 @@
 {
- "started": "2026-11-30T00:22:42.565337+00:00",
+ "started": "2026-11-30T00:47:37.239996+00:00",
  "jobs.ac.uk": {
   "ok": true,
   "adverts": 1857,
@@ -16,7 +16,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Bedfordshire",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.aston.ac.uk": {
    "ok": true,
@@ -36,7 +36,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Bournemouth University",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.aru.ac.uk": {
    "ok": true,
@@ -146,7 +146,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "City St George's, University of London",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.buckingham.ac.uk": {
    "ok": true,
@@ -216,7 +216,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Durham University",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.postgraduate.study.cam.ac.uk": {
    "ok": true,
@@ -236,7 +236,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of East London",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.chester.ac.uk": {
    "ok": true,
@@ -276,7 +276,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Falmouth University",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.uea.ac.uk": {
    "ok": false,
@@ -286,7 +286,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of East Anglia",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.glos.ac.uk": {
    "ok": false,
@@ -296,7 +296,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Gloucestershire",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.dmu.ac.uk": {
    "ok": true,
@@ -316,7 +316,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Essex",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.herts.ac.uk": {
    "ok": false,
@@ -326,7 +326,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Hertfordshire",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.uca.ac.uk": {
    "ok": true,
@@ -376,7 +376,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Institute of Cancer Research",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.hull.ac.uk": {
    "ok": true,
@@ -396,7 +396,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Huddersfield",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.harper-adams.ac.uk": {
    "ok": true,
@@ -426,7 +426,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Kingston University",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.keele.ac.uk": {
    "ok": false,
@@ -436,7 +436,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Keele University",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "le.ac.uk": {
    "ok": false,
@@ -446,7 +446,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Leicester",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.leeds.ac.uk courses.leeds.ac.uk": {
    "ok": true,
@@ -476,7 +476,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Liverpool John Moores University",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.lincoln.ac.uk": {
    "ok": true,
@@ -536,7 +536,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "London South Bank University",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.lstmed.ac.uk": {
    "ok": true,
@@ -556,7 +556,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Liverpool",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.londonmet.ac.uk": {
    "ok": true,
@@ -576,7 +576,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "London School of Hygiene & Tropical Medicine",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.kent.ac.uk": {
    "ok": true,
@@ -626,7 +626,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Nottingham Trent University",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.open.ac.uk": {
    "ok": false,
@@ -636,7 +636,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "The Open University",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.ox.ac.uk": {
    "ok": false,
@@ -646,7 +646,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Oxford",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.northumbria.ac.uk": {
    "ok": true,
@@ -726,7 +726,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Royal Veterinary College",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.plymouth.ac.uk": {
    "ok": true,
@@ -886,7 +886,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of the Arts London",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.staffs.ac.uk": {
    "ok": true,
@@ -966,7 +966,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Wolverhampton",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.kcl.ac.uk": {
    "ok": true,
@@ -1006,7 +1006,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Dundee",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.winchester.ac.uk": {
    "ok": true,
@@ -1046,7 +1046,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Glasgow Caledonian University",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.napier.ac.uk": {
    "ok": true,
@@ -1156,7 +1156,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Cardiff University",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.rgu.ac.uk": {
    "ok": true,
@@ -1196,7 +1196,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of South Wales",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.bangor.ac.uk": {
    "ok": true,
@@ -1216,7 +1216,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Queen's University Belfast",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.ulster.ac.uk": {
    "ok": false,
@@ -1226,7 +1226,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Ulster University",
-   "last_crawl": "2026-11-30T00:22:42.565337+00:00"
+   "last_crawl": "2026-11-30T00:47:37.239996+00:00"
   },
   "www.strath.ac.uk": {
    "ok": true,
@@ -1319,7 +1319,7 @@
    "last_crawl": "2026-11-29T13:44:09.353722+00:00"
   }
  },
- "finished": "2026-11-30T00:23:18.738445+00:00",
+ "finished": "2026-11-30T00:48:30.021855+00:00",
  "counts": {
   "total": 1732,
   "mres": 651,
