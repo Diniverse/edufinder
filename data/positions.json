@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T11:43:16.651829+00:00",
+ "generated_at": "2026-11-30T13:03:42.870796+00:00",
  "counts": {
   "total": 1735,
   "mres": 653,
@@ -1037,6 +1037,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-14T00:00:00.000Z",
+   "_v": 5,
    "id": "5257bc3f21bb",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30355,6 +30357,8 @@
    "fees_covered": false,
    "location": "Scotland",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-06T00:00:00.000Z",
+   "_v": 5,
    "id": "9b32c4542e13",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30380,6 +30384,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-05T00:00:00.000Z",
+   "_v": 5,
    "id": "e6530e254772",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30405,6 +30411,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "3ae487edc144",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30430,6 +30438,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-03T00:00:00.000Z",
+   "_v": 5,
    "id": "6c61c347cca2",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30455,6 +30465,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "ce752ba3c9ee",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30480,6 +30492,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "cab82d160ffa",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30505,6 +30519,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "00728d15c341",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30530,6 +30546,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "d5aeed67cb33",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30555,6 +30573,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "cbe72168d571",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30580,6 +30600,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "a9dc5b359a38",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30605,6 +30627,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "df8e6864dc81",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30630,6 +30654,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "8f2b204838c5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30655,6 +30681,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "a6d853bb1341",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30680,6 +30708,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "f0318f90df17",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30705,6 +30735,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "92e28d4d9595",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30730,6 +30762,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "e8dd318ddebb",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30755,6 +30789,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "9b9acf789839",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30780,6 +30816,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "1e79d1b90fc7",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30805,6 +30843,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "d5219ce10447",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30830,6 +30870,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "5fb31351de95",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30855,6 +30897,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "35072993d03d",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30880,6 +30924,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "89b627d766b4",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30905,6 +30951,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "7aa9314ea249",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30930,6 +30978,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "ef502475722f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30955,6 +31005,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "78f15fd6f819",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -30980,6 +31032,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "74f6bf6f0ac3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31005,6 +31059,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "148613c20333",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31030,6 +31086,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "b0a4da951bbc",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31055,6 +31113,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "8766dec113d7",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31080,6 +31140,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "e3d484ceeb03",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31105,6 +31167,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "398ae3e58d99",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31130,6 +31194,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "99d132cd6d4f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31155,6 +31221,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "7d28db086e1c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31180,6 +31248,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "fd2d1aec888c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31205,6 +31275,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "a0f3fe8c025d",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31230,6 +31302,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "d906fc364665",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31255,6 +31329,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "6a1493bdea28",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31280,6 +31356,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "0defddd7f520",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31305,6 +31383,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "64db156a1b89",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31330,6 +31410,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "f1855635c0a0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31355,6 +31437,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "0780b86d4e56",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31380,6 +31464,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "e1810b0fd7f0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31405,6 +31491,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "ffaadcb4361f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31430,6 +31518,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "ad2bacb6bd0b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31455,6 +31545,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "f49e26832090",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31480,6 +31572,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "8464dbcab5d0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31505,6 +31599,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "cdf5746ca9f4",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31530,6 +31626,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "4255e9a006b4",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31555,6 +31653,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "9aaca3f6ded3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31580,6 +31680,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "48a4627f6e91",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31605,6 +31707,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "4fdc0a94a545",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31630,6 +31734,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "609801b2ac01",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31655,6 +31761,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "0c47873579ab",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31680,6 +31788,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "e229433941db",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31705,6 +31815,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-19T00:00:00.000Z",
+   "_v": 5,
    "id": "403df0b54eb4",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31730,6 +31842,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-07T00:00:00.000Z",
+   "_v": 5,
    "id": "42810d8263d5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31755,6 +31869,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-07T00:00:00.000Z",
+   "_v": 5,
    "id": "b94e8047eace",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31780,6 +31896,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "724208977064",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31805,6 +31923,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "62237f14cf7f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31830,6 +31950,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "a0d1d5c8f26c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31855,6 +31977,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-20T00:00:00.000Z",
+   "_v": 5,
    "id": "207511add118",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31880,6 +32004,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-16T00:00:00.000Z",
+   "_v": 5,
    "id": "ef17eb022e24",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31905,6 +32031,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-22T00:00:00.000Z",
+   "_v": 5,
    "id": "af372bfecea5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31930,6 +32058,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-21T00:00:00.000Z",
+   "_v": 5,
    "id": "0659a39f4f57",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31955,6 +32085,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-03T00:00:00.000Z",
+   "_v": 5,
    "id": "56bdabaebbc7",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -31980,6 +32112,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-09T00:00:00.000Z",
+   "_v": 5,
    "id": "1717ba4eab87",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32005,6 +32139,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "83dcaa3ea9ae",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32030,6 +32166,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "e5c7934fc937",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32055,6 +32193,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "3a3799dd02e1",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32080,6 +32220,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-08T00:00:00.000Z",
+   "_v": 5,
    "id": "9fd304947ce1",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32105,6 +32247,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "dbb33e6aea48",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32130,6 +32274,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "0b6ec0daaf9e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32155,6 +32301,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-30T00:00:00.000Z",
+   "_v": 5,
    "id": "89b026b8a09d",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32180,6 +32328,8 @@
    "fees_covered": false,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-18T00:00:00.000Z",
+   "_v": 5,
    "id": "ec5965e7e33b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32205,6 +32355,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-15T00:00:00.000Z",
+   "_v": 5,
    "id": "3a384415473b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32230,6 +32382,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-15T00:00:00.000Z",
+   "_v": 5,
    "id": "ac30b99858fa",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32255,6 +32409,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-15T00:00:00.000Z",
+   "_v": 5,
    "id": "9ec5cf52262b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32280,6 +32436,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-13T00:00:00.000Z",
+   "_v": 5,
    "id": "87fe95ba0f9b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32305,6 +32463,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "2bf6f1b0f4c6",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32330,6 +32490,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-17T00:00:00.000Z",
+   "_v": 5,
    "id": "5b0657f78bdc",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32355,6 +32517,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "926c5397a910",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32380,6 +32544,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-29T00:00:00.000Z",
+   "_v": 5,
    "id": "1745188e836e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32405,6 +32571,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "a0eb748c9b7c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32430,6 +32598,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "d1d0ce193d2a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32455,6 +32625,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "2a185a55f9ae",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32480,6 +32652,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-21T00:00:00.000Z",
+   "_v": 5,
    "id": "3f5eb8d28688",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32505,6 +32679,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-20T00:00:00.000Z",
+   "_v": 5,
    "id": "8c96fd098d90",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32530,6 +32706,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-12T00:00:00.000Z",
+   "_v": 5,
    "id": "bfc72df0ec34",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32555,6 +32733,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-08T00:00:00.000Z",
+   "_v": 5,
    "id": "236a6b27ea5b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32580,6 +32760,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-23T00:00:00.000Z",
+   "_v": 5,
    "id": "9fc322dd70e5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32605,6 +32787,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-30T00:00:00.000Z",
+   "_v": 5,
    "id": "2fc906d21a57",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32630,6 +32814,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-30T00:00:00.000Z",
+   "_v": 5,
    "id": "d973435ff95c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32655,6 +32841,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-06T00:00:00.000Z",
+   "_v": 5,
    "id": "3086af3c3ae9",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32680,6 +32868,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-13T00:00:00.000Z",
+   "_v": 5,
    "id": "da647a41b5b3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32705,6 +32895,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-07T00:00:00.000Z",
+   "_v": 5,
    "id": "67b5c004fa27",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32730,6 +32922,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-04T00:00:00.000Z",
+   "_v": 5,
    "id": "ca3a08352230",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32755,6 +32949,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-08T00:00:00.000Z",
+   "_v": 5,
    "id": "5793100b75a4",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32780,6 +32976,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-06T00:00:00.000Z",
+   "_v": 5,
    "id": "06cab0d5ff0a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32805,6 +33003,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-24T00:00:00.000Z",
+   "_v": 5,
    "id": "5eff8f607db9",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32830,6 +33030,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-18T00:00:00.000Z",
+   "_v": 5,
    "id": "1568190c69a2",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32855,6 +33057,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-18T00:00:00.000Z",
+   "_v": 5,
    "id": "5833636e7a66",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32880,6 +33084,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-18T00:00:00.000Z",
+   "_v": 5,
    "id": "07f1400a8e38",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32905,6 +33111,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-18T00:00:00.000Z",
+   "_v": 5,
    "id": "642e37392f72",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32930,6 +33138,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-18T00:00:00.000Z",
+   "_v": 5,
    "id": "d9afb3712133",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32955,6 +33165,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "6605824af6cc",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -32980,6 +33192,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "7b1a6fb85118",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33005,6 +33219,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-06T00:00:00.000Z",
+   "_v": 5,
    "id": "f0746d302b08",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33030,6 +33246,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-06T00:00:00.000Z",
+   "_v": 5,
    "id": "637807f52179",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33055,6 +33273,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-30T00:00:00.000Z",
+   "_v": 5,
    "id": "3ce29d034627",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33080,6 +33300,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-30T00:00:00.000Z",
+   "_v": 5,
    "id": "46dde6af7c2c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33105,6 +33327,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-26T00:00:00.000Z",
+   "_v": 5,
    "id": "61d0717ba74e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33130,6 +33354,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-26T00:00:00.000Z",
+   "_v": 5,
    "id": "f6f48bdb645e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33155,6 +33381,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-26T00:00:00.000Z",
+   "_v": 5,
    "id": "ffa155d701df",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33180,6 +33408,8 @@
    "fees_covered": true,
    "location": "Wales",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-26T00:00:00.000Z",
+   "_v": 5,
    "id": "e8e252a1950b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33205,6 +33435,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "fec10eafa516",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33230,6 +33462,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "c0eabdcbfc14",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33255,6 +33489,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "0f4b5c14b2cc",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33280,6 +33516,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "ce1d61a181a8",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33305,6 +33543,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "e97dd37c1d7c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33330,6 +33570,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-13T00:00:00.000Z",
+   "_v": 5,
    "id": "0024e7fded8f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33355,6 +33597,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-13T00:00:00.000Z",
+   "_v": 5,
    "id": "f15bc7aceff0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33380,6 +33624,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-02T00:00:00.000Z",
+   "_v": 5,
    "id": "f59aec387aa5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33405,6 +33651,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "a04e8aeafcc1",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33430,6 +33678,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "5ff078495f05",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33455,6 +33705,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "1c50c93c6a88",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33480,6 +33732,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "5aace4327ab8",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33505,6 +33759,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "f43514a98e5a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33530,6 +33786,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "074c9f9cfee8",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33555,6 +33813,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "e24695e4d099",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33580,6 +33840,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "5bacde053f70",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33605,6 +33867,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "af2649846027",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33630,6 +33894,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "826ebcefaea6",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33655,6 +33921,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "dd33a2c35639",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33680,6 +33948,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "fe6b5631c888",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33705,6 +33975,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "75ab65fb6609",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33730,6 +34002,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "3ea57b674c50",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33755,6 +34029,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "8e3b218d5cd0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33780,6 +34056,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "28c25312991a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33805,6 +34083,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "f09b5f9d25ef",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33830,6 +34110,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "d50e3379bc1f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33855,6 +34137,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "5ea65fd92168",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33880,6 +34164,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "955ae0217e5e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33905,6 +34191,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "73ee78bbb433",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33930,6 +34218,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "aa209146a7d1",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33955,6 +34245,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "b4f353fb229e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -33980,6 +34272,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "90a09a4f13ed",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34005,6 +34299,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "57d27fb91f41",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34030,6 +34326,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "c948b6b6b0e9",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34055,6 +34353,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "a95186c3276c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34080,6 +34380,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "6e69d6458ea7",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34105,6 +34407,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "2eadfa0d481e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34130,6 +34434,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "5f92f755e64a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34155,6 +34461,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "d72c9fa21557",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34180,6 +34488,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "02b3a21aa9bf",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34205,6 +34515,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "71cf406a27fe",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34230,6 +34542,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "fd4cb4ef615a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34255,6 +34569,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "77e63b955b53",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34280,6 +34596,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "4f205239a491",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34305,6 +34623,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "b666ca668183",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34330,6 +34650,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "ac2eceba451f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34355,6 +34677,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "83bcb81b8835",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34380,6 +34704,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "6c8deddd520a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34405,6 +34731,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "2c65f355954f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34430,6 +34758,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "7368daa80792",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34455,6 +34785,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "d941ef7c9b75",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34480,6 +34812,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "740a7b7a75f5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34505,6 +34839,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "763182d63d3a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34530,6 +34866,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "427da6a269a1",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34555,6 +34893,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "4b16a8e27783",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34580,6 +34920,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "ad5aa2350954",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34605,6 +34947,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "a0dfb94ad171",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34630,6 +34974,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "e2d282b7dbfe",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34655,6 +35001,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-27T00:00:00.000Z",
+   "_v": 5,
    "id": "ae4831b36ba7",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34680,6 +35028,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-15T00:00:00.000Z",
+   "_v": 5,
    "id": "995516b82830",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34705,6 +35055,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-09T00:00:00.000Z",
+   "_v": 5,
    "id": "1eb6cc61a68b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34730,6 +35082,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "251dd5cb9eef",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34755,6 +35109,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "75f0b0ce6690",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34780,6 +35136,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "04f6f6067b9e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34805,6 +35163,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "65c10df1c7e2",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34830,6 +35190,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-23T00:00:00.000Z",
+   "_v": 5,
    "id": "5f6a835836be",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34855,6 +35217,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-03T00:00:00.000Z",
+   "_v": 5,
    "id": "4d2e43524460",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34880,6 +35244,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-06T00:00:00.000Z",
+   "_v": 5,
    "id": "de779de6d81a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34905,6 +35271,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-06T00:00:00.000Z",
+   "_v": 5,
    "id": "27e9494be415",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34930,6 +35298,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "88d3b0bd62ef",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34955,6 +35325,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-26T00:00:00.000Z",
+   "_v": 5,
    "id": "35f2fcfb7e25",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -34980,6 +35352,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-20T00:00:00.000Z",
+   "_v": 5,
    "id": "a47aef3e4842",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35005,6 +35379,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-14T00:00:00.000Z",
+   "_v": 5,
    "id": "0a381c376232",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35030,6 +35406,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "c7affea2dba0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35055,6 +35433,8 @@
    "fees_covered": false,
    "location": "Scotland",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-09T00:00:00.000Z",
+   "_v": 5,
    "id": "68e7b0a8a99b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35080,6 +35460,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-14T00:00:00.000Z",
+   "_v": 5,
    "id": "e373bb7d37de",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35105,6 +35487,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "bea41c689551",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35130,6 +35514,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "97305822269e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35155,6 +35541,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-17T00:00:00.000Z",
+   "_v": 5,
    "id": "54d2d56fbd59",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35180,6 +35568,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-17T00:00:00.000Z",
+   "_v": 5,
    "id": "857ba584d826",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35205,6 +35595,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "b931eaec1ab8",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35230,6 +35622,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "90a8b23e1faa",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35255,6 +35649,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "851ddd72c55a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35280,6 +35676,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "19c2557c32ed",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35305,6 +35703,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "c1d6cb21a7dc",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35330,6 +35730,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "9283b4fc92f0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35355,6 +35757,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "37fd415541cb",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35380,6 +35784,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "ba13f1af5dec",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35405,6 +35811,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "dc9593fe7b7f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35430,6 +35838,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "eb715f83fb16",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35455,6 +35865,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "6961eaf05a06",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35480,6 +35892,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "1adf0b7377d9",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35505,6 +35919,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "f897dbf7b486",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35530,6 +35946,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "e58575412389",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35555,6 +35973,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "82a8298dba6e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35580,6 +36000,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "8b7b67713c50",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35605,6 +36027,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "ab34f7f6647c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35630,6 +36054,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "75105c32ce42",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35655,6 +36081,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "8d027e7da2bc",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35680,6 +36108,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "b890407f6bbb",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35705,6 +36135,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "29817ce12819",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35730,6 +36162,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "cb840a7107fc",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35755,6 +36189,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "0bfce3014048",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35780,6 +36216,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "0d90dd299bc2",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35805,6 +36243,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "6d94882990d3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35830,6 +36270,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "9a4035bf95c5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35855,6 +36297,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "bbeebaac725c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35880,6 +36324,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "9fef65b0dd6e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35905,6 +36351,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "9443d416af7a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35930,6 +36378,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "6c4ad5dddbfe",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35955,6 +36405,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "88de0e42f6b0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -35980,6 +36432,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-12T00:00:00.000Z",
+   "_v": 5,
    "id": "19a1d64d48a8",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36005,6 +36459,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-12T00:00:00.000Z",
+   "_v": 5,
    "id": "01b9457fba6b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36030,6 +36486,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-12T00:00:00.000Z",
+   "_v": 5,
    "id": "05f0c7db3bba",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36055,6 +36513,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-12T00:00:00.000Z",
+   "_v": 5,
    "id": "ded5faf2ca02",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36080,6 +36540,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-18T00:00:00.000Z",
+   "_v": 5,
    "id": "097da636cd16",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36105,6 +36567,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-18T00:00:00.000Z",
+   "_v": 5,
    "id": "e518eecace9c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36130,6 +36594,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-20T00:00:00.000Z",
+   "_v": 5,
    "id": "dd53bb6fc935",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36155,6 +36621,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "73d3d460cf8c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36180,6 +36648,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "1acd61c4a866",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36205,6 +36675,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "e9257191031d",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36230,6 +36702,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "32073a3220bd",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36255,6 +36729,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "24e8ab3b3cbb",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36280,6 +36756,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "882b6d374092",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36305,6 +36783,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "a91eef57d001",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36330,6 +36810,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "fb9ea0be4a78",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36355,6 +36837,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "3fe08b12ef5a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36380,6 +36864,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "d5f116c58d4f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36405,6 +36891,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "50a73cf91742",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36430,6 +36918,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "be916907d168",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36455,6 +36945,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "60752489d8f0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36480,6 +36972,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "7b35f6c1b3c1",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36505,6 +36999,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "bea048680144",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36530,6 +37026,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "a4bb458cd21f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36555,6 +37053,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "eefd35c7cb30",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36580,6 +37080,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "e0021b13d580",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36605,6 +37107,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "25673ae095f2",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36630,6 +37134,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "aff88a0017d4",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36655,6 +37161,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "f0682fbe004b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36680,6 +37188,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-09T00:00:00.000Z",
+   "_v": 5,
    "id": "009d7d21291a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36705,6 +37215,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-20T00:00:00.000Z",
+   "_v": 5,
    "id": "5c1fd9f7d795",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36730,6 +37242,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-18T00:00:00.000Z",
+   "_v": 5,
    "id": "3419fd25d9c3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36755,6 +37269,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-16T00:00:00.000Z",
+   "_v": 5,
    "id": "269354ba5829",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36780,6 +37296,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-01T00:00:00.000Z",
+   "_v": 5,
    "id": "ba94b8319de3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36805,6 +37323,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-26T00:00:00.000Z",
+   "_v": 5,
    "id": "2d2fa0ab3a07",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36830,6 +37350,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-20T00:00:00.000Z",
+   "_v": 5,
    "id": "27a6d6c071e7",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36855,6 +37377,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "ba9f46f3f17e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36880,6 +37404,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-17T00:00:00.000Z",
+   "_v": 5,
    "id": "c3aaa4e581fe",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36905,6 +37431,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-18T00:00:00.000Z",
+   "_v": 5,
    "id": "98fed8f3c27f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36930,6 +37458,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "e19761b23448",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36955,6 +37485,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-23T00:00:00.000Z",
+   "_v": 5,
    "id": "e62dfae2beae",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -36980,6 +37512,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-25T00:00:00.000Z",
+   "_v": 5,
    "id": "4185336e48d5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37005,6 +37539,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-28T00:00:00.000Z",
+   "_v": 5,
    "id": "d83fee184aea",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37030,6 +37566,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "4dc0759e297b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37055,6 +37593,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-21T00:00:00.000Z",
+   "_v": 5,
    "id": "6646fbeea1a6",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37080,6 +37620,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-18T00:00:00.000Z",
+   "_v": 5,
    "id": "192e0d31ff34",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37105,6 +37647,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-17T00:00:00.000Z",
+   "_v": 5,
    "id": "9084b57ca7e1",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37130,6 +37674,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-17T00:00:00.000Z",
+   "_v": 5,
    "id": "bf2c9b941ebf",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37155,6 +37701,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "76014f71f7a2",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37180,6 +37728,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "37a3b272ec58",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37205,6 +37755,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-04T00:00:00.000Z",
+   "_v": 5,
    "id": "974d5098f48c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37230,6 +37782,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-06T00:00:00.000Z",
+   "_v": 5,
    "id": "15f9e65a23fd",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37255,6 +37809,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "09e76bf4221f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37280,6 +37836,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "4519387cc27c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37305,6 +37863,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "2c9b65f84156",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37330,6 +37890,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "3886e8a99c47",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37355,6 +37917,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "1fba05804923",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37380,6 +37944,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "c044baa7df28",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37405,6 +37971,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "2a9454ed8d16",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37430,6 +37998,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "7d837c168580",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37455,6 +38025,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "10d378d19e54",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37480,6 +38052,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "2481f4f7f7e0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37505,6 +38079,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "3f69ba14788c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37530,6 +38106,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "e75f07885cd2",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37555,6 +38133,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "8f88c70fd1e0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37580,6 +38160,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "e31969487968",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37605,6 +38187,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "71eeb7b3862c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37630,6 +38214,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-21T00:00:00.000Z",
+   "_v": 5,
    "id": "ef9fe434cf76",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37655,6 +38241,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-05T00:00:00.000Z",
+   "_v": 5,
    "id": "1bcb8ec54d7c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37680,6 +38268,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-29T00:00:00.000Z",
+   "_v": 5,
    "id": "2fc7a7027829",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37705,6 +38295,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "f22fa307b2d7",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37730,6 +38322,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "5cf5d0d38a3c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37755,6 +38349,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "9989377a1981",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37780,6 +38376,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "8106ff14048d",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37805,6 +38403,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "0f51cb2c9a72",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37830,6 +38430,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "58d4e7a0f501",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37855,6 +38457,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "71d9553ba8d0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37880,6 +38484,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "b267d76b16e8",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37905,6 +38511,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "3de6f9406a44",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37930,6 +38538,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "632cb7184f38",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37955,6 +38565,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "72d0196abe00",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -37980,6 +38592,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "1858a9e8f57e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38005,6 +38619,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "edbf7692fd31",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38030,6 +38646,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "b6b58dd7aa0c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38055,6 +38673,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "90b94fe1bc3c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38080,6 +38700,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "e5d988f61239",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38105,6 +38727,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-04T00:00:00.000Z",
+   "_v": 5,
    "id": "14d2904a2197",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38130,6 +38754,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-03T00:00:00.000Z",
+   "_v": 5,
    "id": "0453caa11db3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38155,6 +38781,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "d4f93a694854",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38180,6 +38808,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-06T00:00:00.000Z",
+   "_v": 5,
    "id": "ff9613b43b04",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38205,6 +38835,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "bc6ffbba0291",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38230,6 +38862,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "173bcf3a5622",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38255,6 +38889,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "b2aaa973b3ad",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38280,6 +38916,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "c012ca821356",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38305,6 +38943,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "ec75043e61ac",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38330,6 +38970,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "a9a841ba5172",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38355,6 +38997,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "4003dce9a695",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38380,6 +39024,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "69cefb4cd020",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38405,6 +39051,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "0f2077c8c0ef",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38430,6 +39078,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "3c33aa631cfc",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38455,6 +39105,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "1782c255b901",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38480,6 +39132,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "ce53d917bc07",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38505,6 +39159,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "fad951e4d367",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38530,6 +39186,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "f935f2e2f063",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38555,6 +39213,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "c4d6be733952",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38580,6 +39240,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "bb551d0a34b3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38605,6 +39267,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "90994a65e4c5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38630,6 +39294,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "ff436dfd95a4",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38655,6 +39321,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "8ffd1c86b59f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38680,6 +39348,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "0ab9b2886e19",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38705,6 +39375,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "1e73ecb951c8",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38730,6 +39402,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "1e347b3c7b8a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38755,6 +39429,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "75a5e6b27c01",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38780,6 +39456,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "f7b8e211f564",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38805,6 +39483,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "8a4fe2149f87",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38830,6 +39510,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "9546b89d648b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38855,6 +39537,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "ce54e013afd4",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38880,6 +39564,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "1c20978b0991",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38905,6 +39591,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-09T00:00:00.000Z",
+   "_v": 5,
    "id": "05531575d69b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38930,6 +39618,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-09T00:00:00.000Z",
+   "_v": 5,
    "id": "9888a60462dc",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38955,6 +39645,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-09T00:00:00.000Z",
+   "_v": 5,
    "id": "71b389882143",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -38980,6 +39672,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "8ee2de4a19a4",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39005,6 +39699,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "d6dee4d962bf",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39030,6 +39726,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-17T00:00:00.000Z",
+   "_v": 5,
    "id": "80781564471f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39055,6 +39753,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-03T00:00:00.000Z",
+   "_v": 5,
    "id": "cb512827613c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39080,6 +39780,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-03T00:00:00.000Z",
+   "_v": 5,
    "id": "b4cc2e6a8b10",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39105,6 +39807,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "8f1e430d0acb",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39130,6 +39834,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-20T00:00:00.000Z",
+   "_v": 5,
    "id": "65b00750add3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39155,6 +39861,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-19T00:00:00.000Z",
+   "_v": 5,
    "id": "30173ab71f08",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39180,6 +39888,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-14T00:00:00.000Z",
+   "_v": 5,
    "id": "a8b2933dadb9",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39205,6 +39915,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-14T00:00:00.000Z",
+   "_v": 5,
    "id": "f7e3368fddf5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39230,6 +39942,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-14T00:00:00.000Z",
+   "_v": 5,
    "id": "40867d40092d",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39255,6 +39969,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-08T00:00:00.000Z",
+   "_v": 5,
    "id": "c2748e082f45",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39280,6 +39996,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-08T00:00:00.000Z",
+   "_v": 5,
    "id": "4f8a79b3e571",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39305,6 +40023,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-08T00:00:00.000Z",
+   "_v": 5,
    "id": "910499fd136b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39330,6 +40050,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-08T00:00:00.000Z",
+   "_v": 5,
    "id": "f6e6396cc105",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39355,6 +40077,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-07T00:00:00.000Z",
+   "_v": 5,
    "id": "3b916082ba56",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39380,6 +40104,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "9fa75711fff8",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39405,6 +40131,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-06T00:00:00.000Z",
+   "_v": 5,
    "id": "fe79b946ea09",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39430,6 +40158,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-06T00:00:00.000Z",
+   "_v": 5,
    "id": "80fea0c18a55",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39455,6 +40185,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-17T00:00:00.000Z",
+   "_v": 5,
    "id": "dc851269fbd1",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39480,6 +40212,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-18T00:00:00.000Z",
+   "_v": 5,
    "id": "c7b18aa67a01",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39505,6 +40239,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "88a16b3771d9",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39530,6 +40266,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "005c9cb2be26",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39555,6 +40293,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "eb05474cdd7f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39580,6 +40320,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "479bf8f6bfc2",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39605,6 +40347,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "0f2d9ef489eb",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39630,6 +40374,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "f1d4ae507af2",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39655,6 +40401,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "6bc3a9cc02ef",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39680,6 +40428,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "984ca454a5e0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39705,6 +40455,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "571c7e4bf7c7",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39730,6 +40482,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "4813052f75b9",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39755,6 +40509,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "77306f09af14",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39780,6 +40536,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "e877bbcf9c20",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39805,6 +40563,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "e714571eae1f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39830,6 +40590,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "56c102e6df3b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39855,6 +40617,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "8874358cbd09",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39880,6 +40644,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "96f6587c2cd8",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39905,6 +40671,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "3f75467ef58c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39930,6 +40698,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "89a7c794047f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39955,6 +40725,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "5a740c991476",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -39980,6 +40752,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "dcd151f7621e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40005,6 +40779,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "76c0dcc74933",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40030,6 +40806,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "36d4ee9f9cec",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40055,6 +40833,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "c40063871e1e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40080,6 +40860,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "18cf79b4f4c0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40105,6 +40887,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "67b49503488f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40130,6 +40914,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "fc4eb2024cbf",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40155,6 +40941,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "95f7b22b3279",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40180,6 +40968,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "ef94714180f1",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40205,6 +40995,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "8e7f39573756",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40230,6 +41022,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "8f931910d8d5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40255,6 +41049,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "5c17c46ecd6e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40280,6 +41076,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "767cf852651e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40305,6 +41103,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "ad9346e49bd6",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40330,6 +41130,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "1ce16228b440",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40355,6 +41157,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "7e3854e5a0ef",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40380,6 +41184,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "40c83ac1b086",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40405,6 +41211,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "6b6145477063",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40430,6 +41238,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "bab89f33bdea",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40455,6 +41265,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "ebd50952b458",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40480,6 +41292,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "4681bb2cb232",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40505,6 +41319,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "7f062266dfff",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40530,6 +41346,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "ec1c466fae1a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40555,6 +41373,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "1b58cbfba599",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40580,6 +41400,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "4f9b18a89d57",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40605,6 +41427,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "70d73e9c5345",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40630,6 +41454,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "c532282cac30",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40655,6 +41481,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "741890100192",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40680,6 +41508,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-15T00:00:00.000Z",
+   "_v": 5,
    "id": "9723daf5fb86",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40705,6 +41535,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "5d9f336e2e3e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40730,6 +41562,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-01T00:00:00.000Z",
+   "_v": 5,
    "id": "c868597b087b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40755,6 +41589,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-25T00:00:00.000Z",
+   "_v": 5,
    "id": "7ef1885ad750",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40780,6 +41616,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-06T00:00:00.000Z",
+   "_v": 5,
    "id": "7946b79fecca",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40805,6 +41643,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-20T00:00:00.000Z",
+   "_v": 5,
    "id": "0c891235eea4",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40830,6 +41670,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-18T00:00:00.000Z",
+   "_v": 5,
    "id": "64704478b38c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40855,6 +41697,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-30T00:00:00.000Z",
+   "_v": 5,
    "id": "57dd7b6b969d",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40880,6 +41724,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-13T00:00:00.000Z",
+   "_v": 5,
    "id": "ac9124aa43da",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40905,6 +41751,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "d5d4cb0352e7",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40930,6 +41778,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "7be9129e09ac",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40955,6 +41805,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-22T00:00:00.000Z",
+   "_v": 5,
    "id": "831262f03867",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -40980,6 +41832,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-01T00:00:00.000Z",
+   "_v": 5,
    "id": "12412b18dd01",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41005,6 +41859,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-09T00:00:00.000Z",
+   "_v": 5,
    "id": "acfe72394741",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41030,6 +41886,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-25T00:00:00.000Z",
+   "_v": 5,
    "id": "cf987288f69e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41055,6 +41913,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "1558767a97f6",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41080,6 +41940,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-09T00:00:00.000Z",
+   "_v": 5,
    "id": "9d5973d04f6e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41105,6 +41967,8 @@
    "fees_covered": false,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-01T00:00:00.000Z",
+   "_v": 5,
    "id": "a8288e8d0e6f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41130,6 +41994,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-09T00:00:00.000Z",
+   "_v": 5,
    "id": "df1325394453",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41155,6 +42021,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "ae505dde8e5b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41180,6 +42048,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-19T00:00:00.000Z",
+   "_v": 5,
    "id": "5cc60eda1043",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41205,6 +42075,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-13T00:00:00.000Z",
+   "_v": 5,
    "id": "40b7150d68af",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41230,6 +42102,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "8a919e1b135f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41255,6 +42129,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "b46865096793",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41280,6 +42156,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-17T00:00:00.000Z",
+   "_v": 5,
    "id": "9c1cbe40a8fa",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41305,6 +42183,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "cd6e030e6bd9",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41330,6 +42210,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "2d80cf9ba804",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41355,6 +42237,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "f81f895b0dc3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41380,6 +42264,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-14T00:00:00.000Z",
+   "_v": 5,
    "id": "59726d0845dd",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41405,6 +42291,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-08T00:00:00.000Z",
+   "_v": 5,
    "id": "e37ac1315749",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41430,6 +42318,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-19T00:00:00.000Z",
+   "_v": 5,
    "id": "57e9485627a0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41455,6 +42345,8 @@
    "fees_covered": false,
    "location": "Scotland",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-16T00:00:00.000Z",
+   "_v": 5,
    "id": "aa865e65fdec",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41480,6 +42372,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-19T00:00:00.000Z",
+   "_v": 5,
    "id": "03f829ef4518",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41505,6 +42399,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-19T00:00:00.000Z",
+   "_v": 5,
    "id": "55b7bc5f7574",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41530,6 +42426,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-19T00:00:00.000Z",
+   "_v": 5,
    "id": "fe98a8f7b664",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41555,6 +42453,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-07T00:00:00.000Z",
+   "_v": 5,
    "id": "dcfed5038d78",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41580,6 +42480,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-30T00:00:00.000Z",
+   "_v": 5,
    "id": "6164253127c0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41605,6 +42507,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-20T00:00:00.000Z",
+   "_v": 5,
    "id": "549cb4512aad",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41630,6 +42534,8 @@
    "fees_covered": true,
    "location": "Scotland",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-18T00:00:00.000Z",
+   "_v": 5,
    "id": "ed819f1205a2",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41655,6 +42561,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-21T00:00:00.000Z",
+   "_v": 5,
    "id": "7f1d9e3e4c81",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41680,6 +42588,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-21T00:00:00.000Z",
+   "_v": 5,
    "id": "943ed8239362",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41705,6 +42615,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-21T00:00:00.000Z",
+   "_v": 5,
    "id": "c0ab7eeb3a10",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41730,6 +42642,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-21T00:00:00.000Z",
+   "_v": 5,
    "id": "bd1843aff12a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41755,6 +42669,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-23T00:00:00.000Z",
+   "_v": 5,
    "id": "b6a6e84e6e9b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41780,6 +42696,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-26T00:00:00.000Z",
+   "_v": 5,
    "id": "7a574e7993d1",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41805,6 +42723,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-19T00:00:00.000Z",
+   "_v": 5,
    "id": "698986cf87b3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41830,6 +42750,8 @@
    "fees_covered": false,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-26T00:00:00.000Z",
+   "_v": 5,
    "id": "6939e49cfb3b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41855,6 +42777,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-26T00:00:00.000Z",
+   "_v": 5,
    "id": "882f4e686106",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41880,6 +42804,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "909cede1ea76",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41905,6 +42831,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-13T00:00:00.000Z",
+   "_v": 5,
    "id": "9fddcb257228",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41930,6 +42858,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-14T00:00:00.000Z",
+   "_v": 5,
    "id": "3066b11c5e83",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41955,6 +42885,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-30T00:00:00.000Z",
+   "_v": 5,
    "id": "4a6fd49603b6",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -41980,6 +42912,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "36ca0fffa452",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42005,6 +42939,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-18T00:00:00.000Z",
+   "_v": 5,
    "id": "61df4ce848cf",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42030,6 +42966,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-16T00:00:00.000Z",
+   "_v": 5,
    "id": "d486f691f2df",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42055,6 +42993,8 @@
    "fees_covered": true,
    "location": "South West England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-15T00:00:00.000Z",
+   "_v": 5,
    "id": "40f0c4c06e06",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42080,6 +43020,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "f7914a8fc015",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42105,6 +43047,8 @@
    "fees_covered": true,
    "location": "Scotland",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-10T00:00:00.000Z",
+   "_v": 5,
    "id": "fed19c0f4134",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42130,6 +43074,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-14T00:00:00.000Z",
+   "_v": 5,
    "id": "079bf8019390",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42155,6 +43101,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "94d7ca9ea085",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42180,6 +43128,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "215e97231bfb",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42205,6 +43155,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "0fae122d13fa",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42230,6 +43182,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "492dc938f426",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42255,6 +43209,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "90cae9b2b62c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42280,6 +43236,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "34cd0881cde5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42305,6 +43263,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "d0345ff544d6",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42330,6 +43290,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-20T00:00:00.000Z",
+   "_v": 5,
    "id": "889d03cd4148",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42355,6 +43317,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-09T00:00:00.000Z",
+   "_v": 5,
    "id": "6bacf907f412",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42380,6 +43344,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-09T00:00:00.000Z",
+   "_v": 5,
    "id": "bf1c3e7c061a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42405,6 +43371,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-12T00:00:00.000Z",
+   "_v": 5,
    "id": "809f352f91d0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42430,6 +43398,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "849172c6fe0e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42455,6 +43425,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-28T00:00:00.000Z",
+   "_v": 5,
    "id": "a9840e1a058e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42480,6 +43452,8 @@
    "fees_covered": true,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-18T00:00:00.000Z",
+   "_v": 5,
    "id": "f9582364c50b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42505,6 +43479,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-18T00:00:00.000Z",
+   "_v": 5,
    "id": "705d903f3543",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42530,6 +43506,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-18T00:00:00.000Z",
+   "_v": 5,
    "id": "f7d5364f003d",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42555,6 +43533,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-20T00:00:00.000Z",
+   "_v": 5,
    "id": "fb2da3463acb",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42580,6 +43560,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-20T00:00:00.000Z",
+   "_v": 5,
    "id": "2d59ec261168",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42605,6 +43587,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "344707f1b650",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42630,6 +43614,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "e533e45c20d8",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42655,6 +43641,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-11T00:00:00.000Z",
+   "_v": 5,
    "id": "0d0c4793fe03",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42680,6 +43668,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-09T00:00:00.000Z",
+   "_v": 5,
    "id": "2be0044a605e",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42705,6 +43695,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-05T00:00:00.000Z",
+   "_v": 5,
    "id": "3ce2f07fb4bf",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42730,6 +43722,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-03T00:00:00.000Z",
+   "_v": 5,
    "id": "9259c28700b0",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42755,6 +43749,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-03T00:00:00.000Z",
+   "_v": 5,
    "id": "3801bfe748e6",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42780,6 +43776,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-03T00:00:00.000Z",
+   "_v": 5,
    "id": "dd5a36ae386f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42805,6 +43803,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-03T00:00:00.000Z",
+   "_v": 5,
    "id": "52d47ab9a57f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42830,6 +43830,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-03T00:00:00.000Z",
+   "_v": 5,
    "id": "c118dae08420",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42855,6 +43857,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-03T00:00:00.000Z",
+   "_v": 5,
    "id": "0324f0e521c5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42880,6 +43884,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-03T00:00:00.000Z",
+   "_v": 5,
    "id": "21f10fc1bde9",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42905,6 +43911,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "5d27773cb7aa",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42930,6 +43938,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "6c713cfdcf36",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42955,6 +43965,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "113dca7d678f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -42980,6 +43992,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "03b3d66dc950",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43005,6 +44019,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "9d56b6d9d03c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43030,6 +44046,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "4446a066338a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43055,6 +44073,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "5ba1bf412dc2",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43080,6 +44100,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "a6e6e4d7f1ed",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43105,6 +44127,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "be997558f522",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43130,6 +44154,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "55ca45c97b77",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43155,6 +44181,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "5ff0fd37976d",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43180,6 +44208,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "b6eba7581be3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43205,6 +44235,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "5f67a6fc425d",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43230,6 +44262,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "9c065d60385a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43255,6 +44289,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "b496824e8786",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43280,6 +44316,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "b3e6ed0751c3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43305,6 +44343,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "f5626a920b3c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43330,6 +44370,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "0cfb8506434d",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43355,6 +44397,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "f4f629464077",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43380,6 +44424,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "37b96fceffb2",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43405,6 +44451,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "1a249ee7eb32",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43430,6 +44478,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "d2c0e40265f5",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43455,6 +44505,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "274ab7a2672f",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43480,6 +44532,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "e6cc963cfc3d",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43505,6 +44559,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "976c359150c3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43530,6 +44586,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-02T00:00:00.000Z",
+   "_v": 5,
    "id": "e967784d2b8a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43555,6 +44613,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-09T00:00:00.000Z",
+   "_v": 5,
    "id": "9cfe1fc7b535",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43580,6 +44640,8 @@
    "fees_covered": true,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-16T00:00:00.000Z",
+   "_v": 5,
    "id": "36e7b213430c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43605,6 +44667,8 @@
    "fees_covered": false,
    "location": "Midlands of England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-20T00:00:00.000Z",
+   "_v": 5,
    "id": "0ae512c2b55c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43630,6 +44694,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "6359d5bc32e3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43655,6 +44721,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-19T00:00:00.000Z",
+   "_v": 5,
    "id": "860411b0104c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43680,6 +44748,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-04T00:00:00.000Z",
+   "_v": 5,
    "id": "b20315ef9138",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43705,6 +44775,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-04T00:00:00.000Z",
+   "_v": 5,
    "id": "7d8c1b4b7957",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43730,6 +44802,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-04T00:00:00.000Z",
+   "_v": 5,
    "id": "dff0096beecf",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43755,6 +44829,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-01T00:00:00.000Z",
+   "_v": 5,
    "id": "f263354a7a66",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43780,6 +44856,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-01T00:00:00.000Z",
+   "_v": 5,
    "id": "d83cf432e61d",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43805,6 +44883,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-21T00:00:00.000Z",
+   "_v": 5,
    "id": "5f2489f4309c",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43830,6 +44910,8 @@
    "fees_covered": false,
    "location": "South East England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-21T00:00:00.000Z",
+   "_v": 5,
    "id": "3663d7a101e3",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43855,6 +44937,8 @@
    "fees_covered": false,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-11-13T00:00:00.000Z",
+   "_v": 5,
    "id": "fe23e6a9e5cc",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43880,6 +44964,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-01T00:00:00.000Z",
+   "_v": 5,
    "id": "b904b3761263",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43905,6 +44991,8 @@
    "fees_covered": true,
    "location": "Northern England",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-10-08T00:00:00.000Z",
+   "_v": 5,
    "id": "2ee78c93f197",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
@@ -43930,6 +45018,8 @@
    "fees_covered": true,
    "location": "London",
    "source": "jobs.ac.uk",
+   "_lastmod": "2026-09-18T00:00:00.000Z",
+   "_v": 5,
    "id": "c454ae368ec1",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30"
