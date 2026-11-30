@@ -1678,8 +1678,8 @@
  },
  "https://www.bristol.ac.uk/biochemistry-biomedical/postgraduate-research/msc-by-research-projects/": {
   "skip": true,
-  "_checked": "2026-11-28",
-  "_v": 2
+  "_checked": "2026-11-30",
+  "_v": 3
  },
  "https://www.birmingham.ac.uk/study/postgraduate/subjects/sexuality-and-gender-courses/sexuality-and-gender-studies-mres": {
   "title": "Sexuality and Gender Studies MRes",
@@ -1746,11 +1746,12 @@
   "dependants": "likely",
   "fee_home": null,
   "fee_intl": null,
+  "fee_v": 2,
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-28",
-  "_v": 2
+  "_checked": "2026-11-30",
+  "_v": 3
  },
  "https://www.birmingham.ac.uk/study/postgraduate/subjects/sport-and-exercise-sciences-courses/exercise-and-sport-sciences-mres": {
   "title": "Exercise and Sport Sciences MRes",
@@ -1874,8 +1875,8 @@
  },
  "https://www.bristol.ac.uk/chemistry/postgraduate/pg-vacancies/msc-by-research/": {
   "skip": true,
-  "_checked": "2026-11-28",
-  "_v": 2
+  "_checked": "2026-11-30",
+  "_v": 3
  },
  "https://www.bbk.ac.uk/courses/postgraduate/structural-biology": {
   "title": "Structural Biology, MRes",
@@ -2038,11 +2039,12 @@
   "dependants": "",
   "fee_home": null,
   "fee_intl": null,
+  "fee_v": 2,
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-28",
-  "_v": 2
+  "_checked": "2026-11-30",
+  "_v": 3
  },
  "https://www.brunel.ac.uk/study/courses/environmental-management-mres": {
   "title": "Environmental Management MRes",
@@ -2085,11 +2087,12 @@
   "dependants": "",
   "fee_home": null,
   "fee_intl": null,
+  "fee_v": 2,
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-28",
-  "_v": 2
+  "_checked": "2026-11-30",
+  "_v": 3
  },
  "https://www.birmingham.ac.uk/study/postgraduate/subjects/geography-earth-and-environmental-sciences-courses/environmental-and-biological-nanoscience-mres": {
   "title": "Environmental and Biological Nanoscience MRes",
@@ -33214,18 +33217,18 @@
  },
  "https://www.bristol.ac.uk/earthsciences/archive---courses--programmes-old-pages/mres-hazards-alumni.html": {
   "skip": true,
-  "_checked": "2026-11-28",
-  "_v": 2
+  "_checked": "2026-11-30",
+  "_v": 3
  },
  "https://www.bristol.ac.uk/medical-school/postgraduate-research-programmes/population-health-sciences/postgraduate-research-projects-masters-by-research/": {
   "skip": true,
-  "_checked": "2026-11-28",
-  "_v": 2
+  "_checked": "2026-11-30",
+  "_v": 3
  },
  "https://www.bristol.ac.uk/physics/research/astrophysics/postgrad/msc-by-research/": {
   "skip": true,
-  "_checked": "2026-11-28",
-  "_v": 2
+  "_checked": "2026-11-30",
+  "_v": 3
  },
  "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mphil-biomolecular-sciences-research-centre/part-time/2027": {
   "title": "MPhil Biomolecular Sciences Research Centre Part-time 2027",
@@ -34818,12 +34821,12 @@
  },
  "https://www.napier.ac.uk/research-and-innovation/research-search/projects/mres-scholarships-in-digital-health-does-implementation-of-an-electronic-prescribing": {
   "skip": true,
-  "_checked": "2026-11-29",
-  "_v": 2
+  "_checked": "2026-11-30",
+  "_v": 3
  },
  "https://www.napier.ac.uk/research-and-innovation/research-search/projects/mres-with-hibernaian-football-club": {
   "skip": true,
-  "_checked": "2026-11-29",
-  "_v": 2
+  "_checked": "2026-11-30",
+  "_v": 3
  }
 }
