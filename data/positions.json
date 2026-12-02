@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-02T03:09:07.846999+00:00",
+ "generated_at": "2026-12-02T21:39:28.100845+00:00",
  "counts": {
   "total": 1749,
-  "mres": 659,
-  "mphil": 587,
+  "mres": 658,
+  "mphil": 588,
   "phd": 1052,
   "funded": 479,
-  "universities": 99,
-  "new_today": 0
+  "universities": 98,
+  "new_today": 4
  },
  "items": [
   {
@@ -6568,8 +6568,8 @@
    "last_seen": "2026-12-02"
   },
   {
-   "title": "MRes Tropical Health and Infectious Disease Research *",
-   "url": "https://lstmed.ac.uk/course/mres-tropical-health-and-infectious-disease-research-january/",
+   "title": "MRes Tropical Health and Infectious Disease Research",
+   "url": "https://lstmed.ac.uk/course/mres-tropical-health-and-infectious-disease-research/",
    "university": "Liverpool School of Tropical Medicine",
    "department": "",
    "levels": [
@@ -6580,16 +6580,16 @@
    "stipend": "",
    "deadline": "",
    "posted": "",
-   "start": "2027-01",
+   "start": "2027-09",
    "dependants": "",
-   "fee_home": 13325,
-   "fee_intl": 26099,
+   "fee_home": null,
+   "fee_intl": null,
    "fee_v": 2,
    "fees_covered": false,
    "location": "",
    "source": "University website",
-   "id": "38a21e8cd245",
-   "first_seen": "2026-11-27",
+   "id": "ca69956cb477",
+   "first_seen": "2026-12-02",
    "last_seen": "2026-12-02"
   },
   {
@@ -11586,7 +11586,7 @@
   },
   {
    "title": "MRes | PhD Professional Doctorate | RGU | Courses | RGU",
-   "url": "https://www.rgu.ac.uk/study/courses//pgcert-pgdip-mres-phd-professional-doctorate",
+   "url": "https://www.rgu.ac.uk/study/courses/pgcert-pgdip-mres-phd-professional-doctorate",
    "university": "Robert Gordon University",
    "department": "",
    "levels": [
@@ -11606,8 +11606,8 @@
    "fees_covered": false,
    "location": "",
    "source": "University website",
-   "id": "82f95672a453",
-   "first_seen": "2026-12-01",
+   "id": "449f11e46e91",
+   "first_seen": "2026-12-02",
    "last_seen": "2026-12-02"
   },
   {
@@ -21554,8 +21554,33 @@
    "last_seen": "2026-12-02"
   },
   {
-   "title": "Molecular and Cellular Biology MRes",
-   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-and-cellular-biology-mres",
+   "title": "Railway Systems Integration MRes",
+   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/railway-engineering-courses/railway-systems-integration-mres",
+   "university": "University of Birmingham",
+   "department": "",
+   "levels": [
+    "MRes"
+   ],
+   "kind": "course",
+   "funded": null,
+   "stipend": "",
+   "deadline": "",
+   "posted": "",
+   "start": "",
+   "dependants": "",
+   "fee_home": 5400,
+   "fee_intl": null,
+   "fee_v": 2,
+   "fees_covered": false,
+   "location": "",
+   "source": "University website",
+   "id": "27bcd98f8602",
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "title": "Sexuality and Gender Studies MRes",
+   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sexuality-and-gender-courses/sexuality-and-gender-studies-mres",
    "university": "University of Birmingham",
    "department": "",
    "levels": [
@@ -21568,19 +21593,19 @@
    "posted": "",
    "start": "2027-09",
    "dependants": "",
-   "fee_home": 8220,
+   "fee_home": null,
    "fee_intl": null,
    "fee_v": 2,
    "fees_covered": false,
    "location": "",
    "source": "University website",
-   "id": "a5a7cdd6cf12",
+   "id": "004d8839cb32",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-02"
   },
   {
-   "title": "Molecular Mechanistic Toxicology MRes",
-   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-mechanistic-toxicology-mres",
+   "title": "Exercise and Sport Sciences MRes",
+   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sport-and-exercise-sciences-courses/exercise-and-sport-sciences-mres",
    "university": "University of Birmingham",
    "department": "",
    "levels": [
@@ -21599,7 +21624,7 @@
    "fees_covered": false,
    "location": "",
    "source": "University website",
-   "id": "518d75ac9078",
+   "id": "c481c1504930",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-02"
   },
@@ -21679,8 +21704,8 @@
    "last_seen": "2026-12-02"
   },
   {
-   "title": "Environmental and Biological Nanoscience MRes",
-   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/geography-earth-and-environmental-sciences-courses/environmental-and-biological-nanoscience-mres",
+   "title": "Biomedical Research MRes",
+   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/biomedical-research-mres",
    "university": "University of Birmingham",
    "department": "",
    "levels": [
@@ -21693,19 +21718,19 @@
    "posted": "",
    "start": "",
    "dependants": "",
-   "fee_home": 5400,
+   "fee_home": 14220,
    "fee_intl": null,
    "fee_v": 2,
    "fees_covered": false,
    "location": "",
    "source": "University website",
-   "id": "2215207f7616",
+   "id": "e8c5d0f0d22a",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-02"
   },
   {
-   "title": "Railway Systems Integration MRes",
-   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/railway-engineering-courses/railway-systems-integration-mres",
+   "title": "Biomedical Research: Neurogenetics MRes",
+   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/biomedical-research-neurogenetics-mres",
    "university": "University of Birmingham",
    "department": "",
    "levels": [
@@ -21718,19 +21743,119 @@
    "posted": "",
    "start": "",
    "dependants": "",
-   "fee_home": 5400,
+   "fee_home": 14220,
    "fee_intl": null,
    "fee_v": 2,
    "fees_covered": false,
    "location": "",
    "source": "University website",
-   "id": "27bcd98f8602",
+   "id": "a2ce1854facc",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-02"
   },
   {
-   "title": "Sexuality and Gender Studies MRes",
-   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sexuality-and-gender-courses/sexuality-and-gender-studies-mres",
+   "title": "Biomedical Research: Neuropharmacology MRes",
+   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/biomedical-research-neuropharmacology-mres",
+   "university": "University of Birmingham",
+   "department": "",
+   "levels": [
+    "MRes"
+   ],
+   "kind": "course",
+   "funded": null,
+   "stipend": "",
+   "deadline": "",
+   "posted": "",
+   "start": "",
+   "dependants": "",
+   "fee_home": 14220,
+   "fee_intl": null,
+   "fee_v": 2,
+   "fees_covered": false,
+   "location": "",
+   "source": "University website",
+   "id": "8ab16c64a607",
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "title": "Biomedical Research: Cardiovascular Sciences MRes",
+   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/cardiovascular-sciences-mres",
+   "university": "University of Birmingham",
+   "department": "",
+   "levels": [
+    "MRes"
+   ],
+   "kind": "course",
+   "funded": null,
+   "stipend": "",
+   "deadline": "",
+   "posted": "",
+   "start": "",
+   "dependants": "",
+   "fee_home": 14220,
+   "fee_intl": null,
+   "fee_v": 2,
+   "fees_covered": false,
+   "location": "",
+   "source": "University website",
+   "id": "31503e5576d7",
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "title": "Clinical Health Research MRes",
+   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/clinical-health-research-mres",
+   "university": "University of Birmingham",
+   "department": "",
+   "levels": [
+    "MRes"
+   ],
+   "kind": "course",
+   "funded": null,
+   "stipend": "",
+   "deadline": "",
+   "posted": "",
+   "start": "",
+   "dependants": "",
+   "fee_home": 7500,
+   "fee_intl": null,
+   "fee_v": 2,
+   "fees_covered": false,
+   "location": "",
+   "source": "University website",
+   "id": "2e88ba18ffde",
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "title": "Biomedical Research: Therapeutic Target Identification and Drug Discovery MRes",
+   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/therapeutic-target-identification-and-drug-discovery-mres",
+   "university": "University of Birmingham",
+   "department": "",
+   "levels": [
+    "MRes"
+   ],
+   "kind": "course",
+   "funded": null,
+   "stipend": "",
+   "deadline": "",
+   "posted": "",
+   "start": "",
+   "dependants": "",
+   "fee_home": 14220,
+   "fee_intl": null,
+   "fee_v": 2,
+   "fees_covered": false,
+   "location": "",
+   "source": "University website",
+   "id": "2f9ffdb25279",
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "title": "Spinal Pain MRes",
+   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/physiotherapy-and-rehabilitation-courses/spinal-pain-mres",
    "university": "University of Birmingham",
    "department": "",
    "levels": [
@@ -21743,38 +21868,13 @@
    "posted": "",
    "start": "2027-09",
    "dependants": "",
-   "fee_home": null,
-   "fee_intl": null,
-   "fee_v": 2,
-   "fees_covered": false,
-   "location": "",
-   "source": "University website",
-   "id": "004d8839cb32",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "Exercise and Sport Sciences MRes",
-   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sport-and-exercise-sciences-courses/exercise-and-sport-sciences-mres",
-   "university": "University of Birmingham",
-   "department": "",
-   "levels": [
-    "MRes"
-   ],
-   "kind": "course",
-   "funded": null,
-   "stipend": "",
-   "deadline": "",
-   "posted": "",
-   "start": "2027-09",
-   "dependants": "",
    "fee_home": 5400,
    "fee_intl": null,
    "fee_v": 2,
    "fees_covered": false,
    "location": "",
    "source": "University website",
-   "id": "c481c1504930",
+   "id": "64d80865d6ff",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-02"
   },
@@ -22055,8 +22155,8 @@
    "last_seen": "2026-12-02"
   },
   {
-   "title": "Biomedical Research MRes",
-   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/biomedical-research-mres",
+   "title": "Molecular and Cellular Biology MRes",
+   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-and-cellular-biology-mres",
    "university": "University of Birmingham",
    "department": "",
    "levels": [
@@ -22067,146 +22167,21 @@
    "stipend": "",
    "deadline": "",
    "posted": "",
-   "start": "",
+   "start": "2027-09",
    "dependants": "",
-   "fee_home": 14220,
+   "fee_home": 8220,
    "fee_intl": null,
    "fee_v": 2,
    "fees_covered": false,
    "location": "",
    "source": "University website",
-   "id": "e8c5d0f0d22a",
+   "id": "a5a7cdd6cf12",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-02"
   },
   {
-   "title": "Biomedical Research: Neurogenetics MRes",
-   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/biomedical-research-neurogenetics-mres",
-   "university": "University of Birmingham",
-   "department": "",
-   "levels": [
-    "MRes"
-   ],
-   "kind": "course",
-   "funded": null,
-   "stipend": "",
-   "deadline": "",
-   "posted": "",
-   "start": "",
-   "dependants": "",
-   "fee_home": 14220,
-   "fee_intl": null,
-   "fee_v": 2,
-   "fees_covered": false,
-   "location": "",
-   "source": "University website",
-   "id": "a2ce1854facc",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "Biomedical Research: Neuropharmacology MRes",
-   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/biomedical-research-neuropharmacology-mres",
-   "university": "University of Birmingham",
-   "department": "",
-   "levels": [
-    "MRes"
-   ],
-   "kind": "course",
-   "funded": null,
-   "stipend": "",
-   "deadline": "",
-   "posted": "",
-   "start": "",
-   "dependants": "",
-   "fee_home": 14220,
-   "fee_intl": null,
-   "fee_v": 2,
-   "fees_covered": false,
-   "location": "",
-   "source": "University website",
-   "id": "8ab16c64a607",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "Biomedical Research: Cardiovascular Sciences MRes",
-   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/cardiovascular-sciences-mres",
-   "university": "University of Birmingham",
-   "department": "",
-   "levels": [
-    "MRes"
-   ],
-   "kind": "course",
-   "funded": null,
-   "stipend": "",
-   "deadline": "",
-   "posted": "",
-   "start": "",
-   "dependants": "",
-   "fee_home": 14220,
-   "fee_intl": null,
-   "fee_v": 2,
-   "fees_covered": false,
-   "location": "",
-   "source": "University website",
-   "id": "31503e5576d7",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "Clinical Health Research MRes",
-   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/clinical-health-research-mres",
-   "university": "University of Birmingham",
-   "department": "",
-   "levels": [
-    "MRes"
-   ],
-   "kind": "course",
-   "funded": null,
-   "stipend": "",
-   "deadline": "",
-   "posted": "",
-   "start": "",
-   "dependants": "",
-   "fee_home": 7500,
-   "fee_intl": null,
-   "fee_v": 2,
-   "fees_covered": false,
-   "location": "",
-   "source": "University website",
-   "id": "2e88ba18ffde",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "Biomedical Research: Therapeutic Target Identification and Drug Discovery MRes",
-   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/therapeutic-target-identification-and-drug-discovery-mres",
-   "university": "University of Birmingham",
-   "department": "",
-   "levels": [
-    "MRes"
-   ],
-   "kind": "course",
-   "funded": null,
-   "stipend": "",
-   "deadline": "",
-   "posted": "",
-   "start": "",
-   "dependants": "",
-   "fee_home": 14220,
-   "fee_intl": null,
-   "fee_v": 2,
-   "fees_covered": false,
-   "location": "",
-   "source": "University website",
-   "id": "2f9ffdb25279",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "Spinal Pain MRes",
-   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/physiotherapy-and-rehabilitation-courses/spinal-pain-mres",
+   "title": "Molecular Mechanistic Toxicology MRes",
+   "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-mechanistic-toxicology-mres",
    "university": "University of Birmingham",
    "department": "",
    "levels": [
@@ -22225,7 +22200,7 @@
    "fees_covered": false,
    "location": "",
    "source": "University website",
-   "id": "64d80865d6ff",
+   "id": "518d75ac9078",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-02"
   },
@@ -23582,6 +23557,32 @@
    "last_seen": "2026-12-02"
   },
   {
+   "title": "Pre-PhD Preparation",
+   "url": "https://www.chi.ac.uk/research/phd-and-mphil-degrees/pre-phd-preparation/",
+   "university": "University of Chichester",
+   "department": "",
+   "levels": [
+    "MPhil",
+    "PhD"
+   ],
+   "kind": "course",
+   "funded": null,
+   "stipend": "",
+   "deadline": "",
+   "posted": "",
+   "start": "",
+   "dependants": "likely",
+   "fee_home": null,
+   "fee_intl": null,
+   "fee_v": 2,
+   "fees_covered": false,
+   "location": "",
+   "source": "University website",
+   "id": "99fc1a1f53a1",
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-02"
+  },
+  {
    "title": "History and Politics Research Degrees",
    "url": "https://www.chi.ac.uk/research/phd-and-mphil-degrees/history-and-politics-research-degrees/",
    "university": "University of Chichester",
@@ -23607,13 +23608,12 @@
    "last_seen": "2026-12-02"
   },
   {
-   "title": "Pre-PhD Preparation",
-   "url": "https://www.chi.ac.uk/research/phd-and-mphil-degrees/pre-phd-preparation/",
+   "title": "Engineering, Computing and Mathematics research degrees",
+   "url": "https://www.chi.ac.uk/research/phd-and-mphil-degrees/engineering-computing-and-mathematics-research-degrees/",
    "university": "University of Chichester",
    "department": "",
    "levels": [
-    "MPhil",
-    "PhD"
+    "MPhil"
    ],
    "kind": "course",
    "funded": null,
@@ -23628,8 +23628,8 @@
    "fees_covered": false,
    "location": "",
    "source": "University website",
-   "id": "99fc1a1f53a1",
-   "first_seen": "2026-11-27",
+   "id": "ceb380dfc16c",
+   "first_seen": "2026-12-02",
    "last_seen": "2026-12-02"
   },
   {
@@ -25107,6 +25107,32 @@
    "source": "University website",
    "id": "a92a742c378c",
    "first_seen": "2026-11-27",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "title": "Psychology PhD/MPhil/MSc (Research)",
+   "url": "https://www.gla.ac.uk/postgraduate/research/psychology/",
+   "university": "University of Glasgow",
+   "department": "",
+   "levels": [
+    "MPhil",
+    "PhD"
+   ],
+   "kind": "course",
+   "funded": null,
+   "stipend": "",
+   "deadline": "",
+   "posted": "",
+   "start": "",
+   "dependants": "likely",
+   "fee_home": 5238,
+   "fee_intl": 33708,
+   "fee_v": 2,
+   "fees_covered": false,
+   "location": "",
+   "source": "University website",
+   "id": "18ae56024ef3",
+   "first_seen": "2026-12-02",
    "last_seen": "2026-12-02"
   },
   {
@@ -26866,32 +26892,6 @@
    "location": "",
    "source": "University website",
    "id": "7b47d1588052",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "PhD/MPhil Acoustics and Audio Postgraduate Research",
-   "url": "https://www.salford.ac.uk/courses/postgraduate-researchdoctorate/acoustics-audio-postgraduate-research",
-   "university": "University of Salford",
-   "department": "",
-   "levels": [
-    "MPhil",
-    "PhD"
-   ],
-   "kind": "course",
-   "funded": null,
-   "stipend": "",
-   "deadline": "",
-   "posted": "",
-   "start": "",
-   "dependants": "likely",
-   "fee_home": null,
-   "fee_intl": null,
-   "fee_v": 2,
-   "fees_covered": false,
-   "location": "",
-   "source": "University website",
-   "id": "e35bad4dfc8b",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-02"
   },
