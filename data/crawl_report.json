@@ -1,5 +1,5 @@
 {
- "started": "2026-12-02T21:39:28.100845+00:00",
+ "started": "2026-12-03T21:35:25.587053+00:00",
  "jobs.ac.uk": {
   "ok": false,
   "error": "sitemap unavailable"
@@ -13,7 +13,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Bedfordshire",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.aston.ac.uk": {
    "ok": false,
@@ -23,7 +23,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Aston University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.bournemouth.ac.uk": {
    "ok": false,
@@ -33,37 +33,37 @@
    "links_found": 0,
    "kept": 0,
    "name": "Bournemouth University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.aru.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 8345,
+   "urls": 8342,
    "matched": 0,
    "links_found": 0,
    "kept": 0,
    "name": "Anglia Ruskin University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.bathspa.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 4184,
+   "urls": 4185,
    "matched": 0,
    "links_found": 0,
    "kept": 0,
    "name": "Bath Spa University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.bcu.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 19513,
-   "matched": 18,
+   "urls": 19524,
+   "matched": 17,
    "links_found": 0,
-   "kept": 13,
+   "kept": 12,
    "name": "Birmingham City University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.bolton.ac.uk": {
    "ok": true,
@@ -73,7 +73,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Bolton",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.bbk.ac.uk": {
    "ok": true,
@@ -83,17 +83,17 @@
    "links_found": 16,
    "kept": 14,
    "name": "Birkbeck, University of London",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.birmingham.ac.uk": {
    "ok": true,
    "sitemaps": 8,
-   "urls": 14087,
+   "urls": 14103,
    "matched": 26,
    "links_found": 0,
    "kept": 26,
    "name": "University of Birmingham",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.bucks.ac.uk": {
    "ok": true,
@@ -103,27 +103,27 @@
    "links_found": 0,
    "kept": 0,
    "name": "Buckinghamshire New University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.brunel.ac.uk": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 10621,
+   "urls": 10628,
    "matched": 7,
    "links_found": 0,
    "kept": 7,
    "name": "Brunel University of London",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "aub.ac.uk": {
    "ok": true,
-   "sitemaps": 18,
-   "urls": 2454,
-   "matched": 0,
-   "links_found": 0,
+   "sitemaps": 20,
+   "urls": 2289,
+   "matched": 1,
+   "links_found": 1,
    "kept": 0,
    "name": "Arts University Bournemouth",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.brighton.ac.uk": {
    "ok": true,
@@ -133,7 +133,7 @@
    "links_found": 17,
    "kept": 17,
    "name": "University of Brighton",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.citystgeorges.ac.uk": {
    "ok": false,
@@ -143,47 +143,47 @@
    "links_found": 0,
    "kept": 0,
    "name": "City St George's, University of London",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.buckingham.ac.uk": {
    "ok": true,
    "sitemaps": 2,
-   "urls": 850,
+   "urls": 851,
    "matched": 1,
    "links_found": 1,
    "kept": 1,
    "name": "University of Buckingham",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.canterbury.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 3394,
+   "urls": 3398,
    "matched": 2,
    "links_found": 0,
    "kept": 0,
    "name": "Canterbury Christ Church University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.bradford.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 5615,
+   "urls": 5616,
    "matched": 3,
    "links_found": 1,
    "kept": 2,
    "name": "University of Bradford",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.uclan.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 4489,
+   "urls": 4491,
    "matched": 12,
    "links_found": 0,
    "kept": 12,
    "name": "University of Central Lancashire",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.bristol.ac.uk": {
    "ok": true,
@@ -193,17 +193,17 @@
    "links_found": 0,
    "kept": 7,
    "name": "University of Bristol",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.cranfield.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 6144,
+   "urls": 6128,
    "matched": 7,
    "links_found": 0,
    "kept": 6,
    "name": "Cranfield University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.durham.ac.uk": {
    "ok": false,
@@ -213,17 +213,17 @@
    "links_found": 0,
    "kept": 0,
    "name": "Durham University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.postgraduate.study.cam.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 703,
+   "urls": 695,
    "matched": 2,
    "links_found": 0,
    "kept": 1,
    "name": "University of Cambridge",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "uel.ac.uk": {
    "ok": false,
@@ -233,37 +233,37 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of East London",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.chester.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 3963,
+   "urls": 3964,
    "matched": 12,
    "links_found": 3,
    "kept": 9,
    "name": "University of Chester",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.chi.ac.uk": {
    "ok": true,
    "sitemaps": 5,
-   "urls": 845,
+   "urls": 847,
    "matched": 15,
    "links_found": 13,
    "kept": 13,
    "name": "University of Chichester",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.coventry.ac.uk": {
    "ok": true,
    "sitemaps": 13,
-   "urls": 5506,
+   "urls": 5511,
    "matched": 3,
    "links_found": 0,
    "kept": 0,
    "name": "Coventry University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.falmouth.ac.uk": {
    "ok": false,
@@ -273,7 +273,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Falmouth University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.uea.ac.uk": {
    "ok": false,
@@ -283,7 +283,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of East Anglia",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.glos.ac.uk": {
    "ok": false,
@@ -293,17 +293,17 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Gloucestershire",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.dmu.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 13208,
+   "urls": 13212,
    "matched": 4,
    "links_found": 0,
    "kept": 2,
    "name": "De Montfort University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.essex.ac.uk": {
    "ok": false,
@@ -313,7 +313,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Essex",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.herts.ac.uk": {
    "ok": false,
@@ -323,7 +323,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Hertfordshire",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.uca.ac.uk": {
    "ok": true,
@@ -333,17 +333,17 @@
    "links_found": 1,
    "kept": 0,
    "name": "University for the Creative Arts",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.cumbria.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 1908,
+   "urls": 1882,
    "matched": 1,
    "links_found": 0,
    "kept": 0,
    "name": "University of Cumbria",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.exeter.ac.uk": {
    "ok": true,
@@ -353,17 +353,17 @@
    "links_found": 6,
    "kept": 6,
    "name": "University of Exeter",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.derby.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 8539,
+   "urls": 8542,
    "matched": 23,
    "links_found": 0,
    "kept": 10,
    "name": "University of Derby",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.icr.ac.uk": {
    "ok": false,
@@ -373,7 +373,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Institute of Cancer Research",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.hull.ac.uk": {
    "ok": true,
@@ -383,7 +383,7 @@
    "links_found": 0,
    "kept": 3,
    "name": "University of Hull",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.hud.ac.uk": {
    "ok": false,
@@ -393,7 +393,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Huddersfield",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.harper-adams.ac.uk": {
    "ok": true,
@@ -403,7 +403,7 @@
    "links_found": 2,
    "kept": 0,
    "name": "Harper Adams University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.gre.ac.uk": {
    "ok": true,
@@ -413,7 +413,7 @@
    "links_found": 1,
    "kept": 6,
    "name": "University of Greenwich",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.kingston.ac.uk": {
    "ok": false,
@@ -423,7 +423,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Kingston University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.keele.ac.uk": {
    "ok": false,
@@ -433,7 +433,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Keele University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "le.ac.uk": {
    "ok": false,
@@ -443,7 +443,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Leicester",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.leeds.ac.uk courses.leeds.ac.uk": {
    "ok": true,
@@ -453,17 +453,17 @@
    "links_found": 0,
    "kept": 4,
    "name": "University of Leeds",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.gold.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 6195,
+   "urls": 6193,
    "matched": 47,
    "links_found": 4,
    "kept": 42,
    "name": "Goldsmiths, University of London",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.ljmu.ac.uk": {
    "ok": false,
@@ -473,7 +473,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Liverpool John Moores University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.lincoln.ac.uk": {
    "ok": true,
@@ -483,27 +483,27 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Lincoln",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.imperial.ac.uk": {
    "ok": true,
    "sitemaps": 2,
-   "urls": 17433,
+   "urls": 17451,
    "matched": 56,
    "links_found": 1,
    "kept": 15,
    "name": "Imperial College London",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.leedsbeckett.ac.uk": {
    "ok": true,
    "sitemaps": 4,
-   "urls": 15333,
+   "urls": 15330,
    "matched": 21,
    "links_found": 0,
    "kept": 19,
    "name": "Leeds Beckett University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.edgehill.ac.uk": {
    "ok": true,
@@ -513,17 +513,17 @@
    "links_found": 1,
    "kept": 3,
    "name": "Edge Hill University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.lancaster.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 4860,
+   "urls": 4863,
    "matched": 41,
    "links_found": 0,
    "kept": 29,
    "name": "Lancaster University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.lsbu.ac.uk": {
    "ok": false,
@@ -533,7 +533,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "London South Bank University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.lstmed.ac.uk": {
    "ok": true,
@@ -543,7 +543,7 @@
    "links_found": 2,
    "kept": 1,
    "name": "Liverpool School of Tropical Medicine",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.liverpool.ac.uk": {
    "ok": false,
@@ -553,17 +553,17 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Liverpool",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.londonmet.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 8199,
+   "urls": 8200,
    "matched": 3,
    "links_found": 0,
    "kept": 2,
    "name": "London Metropolitan University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.lshtm.ac.uk": {
    "ok": false,
@@ -573,27 +573,27 @@
    "links_found": 0,
    "kept": 0,
    "name": "London School of Hygiene & Tropical Medicine",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.kent.ac.uk": {
    "ok": true,
    "sitemaps": 60,
-   "urls": 939,
+   "urls": 941,
    "matched": 0,
    "links_found": 0,
    "kept": 0,
    "name": "University of Kent",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.lboro.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 26782,
+   "urls": 26792,
    "matched": 4,
    "links_found": 0,
    "kept": 1,
    "name": "Loughborough University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.mdx.ac.uk": {
    "ok": true,
@@ -603,7 +603,7 @@
    "links_found": 0,
    "kept": 4,
    "name": "Middlesex University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.manchester.ac.uk": {
    "ok": true,
@@ -613,7 +613,7 @@
    "links_found": 1,
    "kept": 1,
    "name": "University of Manchester",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.ntu.ac.uk": {
    "ok": false,
@@ -623,7 +623,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Nottingham Trent University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.open.ac.uk": {
    "ok": false,
@@ -633,7 +633,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "The Open University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.ox.ac.uk": {
    "ok": false,
@@ -643,37 +643,37 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Oxford",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.northumbria.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 12409,
+   "urls": 12414,
    "matched": 7,
    "links_found": 3,
    "kept": 3,
    "name": "Northumbria University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.london.edu": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 21546,
+   "urls": 21548,
    "matched": 0,
    "links_found": 0,
    "kept": 0,
    "name": "London Business School",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.mmu.ac.uk": {
    "ok": true,
    "sitemaps": 4,
-   "urls": 5978,
+   "urls": 5991,
    "matched": 2,
    "links_found": 0,
    "kept": 1,
    "name": "Manchester Metropolitan University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.northampton.ac.uk": {
    "ok": true,
@@ -683,17 +683,17 @@
    "links_found": 0,
    "kept": 18,
    "name": "University of Northampton",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.bath.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 22694,
+   "urls": 22690,
    "matched": 256,
    "links_found": 0,
    "kept": 18,
    "name": "University of Bath",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.lse.ac.uk": {
    "ok": true,
@@ -703,17 +703,17 @@
    "links_found": 36,
    "kept": 35,
    "name": "London School of Economics",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.nottingham.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 19443,
+   "urls": 19441,
    "matched": 13,
    "links_found": 0,
    "kept": 12,
    "name": "University of Nottingham",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.rvc.ac.uk": {
    "ok": false,
@@ -723,27 +723,27 @@
    "links_found": 0,
    "kept": 0,
    "name": "Royal Veterinary College",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.plymouth.ac.uk": {
    "ok": true,
    "sitemaps": 9,
-   "urls": 9273,
+   "urls": 9252,
    "matched": 13,
    "links_found": 0,
    "kept": 13,
    "name": "University of Plymouth",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.port.ac.uk": {
    "ok": true,
    "sitemaps": 5,
-   "urls": 7769,
+   "urls": 7768,
    "matched": 7,
    "links_found": 0,
    "kept": 4,
    "name": "University of Portsmouth",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.brookes.ac.uk": {
    "ok": true,
@@ -753,7 +753,7 @@
    "links_found": 24,
    "kept": 22,
    "name": "Oxford Brookes University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.royalholloway.ac.uk": {
    "ok": true,
@@ -763,27 +763,27 @@
    "links_found": 6,
    "kept": 10,
    "name": "Royal Holloway, University of London",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.roehampton.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 1261,
+   "urls": 1262,
    "matched": 1,
    "links_found": 0,
    "kept": 1,
    "name": "Roehampton University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.salford.ac.uk": {
    "ok": true,
    "sitemaps": 5,
-   "urls": 6831,
+   "urls": 6832,
    "matched": 0,
    "links_found": 0,
    "kept": 0,
    "name": "University of Salford",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.ncl.ac.uk": {
    "ok": true,
@@ -793,7 +793,7 @@
    "links_found": 87,
    "kept": 86,
    "name": "Newcastle University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.rca.ac.uk": {
    "ok": true,
@@ -803,47 +803,47 @@
    "links_found": 1,
    "kept": 11,
    "name": "Royal College of Art",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.sheffield.ac.uk": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 27401,
+   "urls": 27404,
    "matched": 0,
    "links_found": 0,
    "kept": 0,
    "name": "University of Sheffield",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.stmarys.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2919,
+   "urls": 2921,
    "matched": 0,
    "links_found": 0,
    "kept": 0,
    "name": "St Mary's University, Twickenham",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.shu.ac.uk": {
-   "ok": false,
-   "sitemaps": 0,
-   "urls": 0,
-   "matched": 0,
+   "ok": true,
+   "sitemaps": 1,
+   "urls": 8219,
+   "matched": 68,
    "links_found": 0,
-   "kept": 0,
+   "kept": 43,
    "name": "Sheffield Hallam University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.southampton.ac.uk": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 77836,
+   "urls": 77839,
    "matched": 16,
    "links_found": 10,
    "kept": 10,
    "name": "University of Southampton",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.soas.ac.uk": {
    "ok": true,
@@ -853,27 +853,27 @@
    "links_found": 4,
    "kept": 26,
    "name": "SOAS University of London",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.solent.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 3576,
+   "urls": 3578,
    "matched": 1,
    "links_found": 1,
    "kept": 0,
    "name": "Solent University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.uos.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2194,
+   "urls": 2197,
    "matched": 0,
    "links_found": 0,
    "kept": 0,
    "name": "University of Suffolk",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.arts.ac.uk": {
    "ok": false,
@@ -883,7 +883,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of the Arts London",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.staffs.ac.uk": {
    "ok": true,
@@ -893,37 +893,37 @@
    "links_found": 5,
    "kept": 5,
    "name": "Staffordshire University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.sunderland.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2493,
+   "urls": 2535,
    "matched": 1,
    "links_found": 1,
    "kept": 1,
    "name": "University of Sunderland",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.qmul.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 43350,
+   "urls": 43365,
    "matched": 109,
    "links_found": 0,
    "kept": 75,
    "name": "Queen Mary University of London",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.reading.ac.uk": {
    "ok": true,
    "sitemaps": 12,
-   "urls": 791,
+   "urls": 806,
    "matched": 0,
    "links_found": 0,
    "kept": 0,
    "name": "University of Reading",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.surrey.ac.uk": {
    "ok": true,
@@ -933,7 +933,7 @@
    "links_found": 1,
    "kept": 1,
    "name": "University of Surrey",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.tees.ac.uk": {
    "ok": true,
@@ -943,7 +943,7 @@
    "links_found": 2,
    "kept": 2,
    "name": "Teesside University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.sussex.ac.uk": {
    "ok": true,
@@ -953,37 +953,37 @@
    "links_found": 5,
    "kept": 5,
    "name": "University of Sussex",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.wlv.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 5680,
+   "urls": 5679,
    "matched": 14,
    "links_found": 0,
    "kept": 14,
    "name": "University of Wolverhampton",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.kcl.ac.uk": {
    "ok": true,
    "sitemaps": 12,
-   "urls": 30152,
+   "urls": 30151,
    "matched": 227,
    "links_found": 0,
    "kept": 0,
    "name": "King's College London",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.uwl.ac.uk": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 2526,
+   "urls": 2527,
    "matched": 0,
    "links_found": 0,
    "kept": 0,
    "name": "University of West London",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.uwe.ac.uk": {
    "ok": true,
@@ -993,7 +993,7 @@
    "links_found": 1,
    "kept": 1,
    "name": "University of the West of England",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.dundee.ac.uk": {
    "ok": false,
@@ -1003,7 +1003,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Dundee",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.winchester.ac.uk": {
    "ok": true,
@@ -1013,17 +1013,17 @@
    "links_found": 1,
    "kept": 1,
    "name": "University of Winchester",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.westminster.ac.uk": {
    "ok": true,
    "sitemaps": 6,
-   "urls": 9331,
+   "urls": 9337,
    "matched": 22,
    "links_found": 0,
    "kept": 3,
    "name": "University of Westminster",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.yorksj.ac.uk": {
    "ok": true,
@@ -1033,7 +1033,7 @@
    "links_found": 13,
    "kept": 12,
    "name": "York St John University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.gcu.ac.uk": {
    "ok": false,
@@ -1043,7 +1043,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Glasgow Caledonian University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.napier.ac.uk": {
    "ok": true,
@@ -1053,7 +1053,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Edinburgh Napier University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.abertay.ac.uk": {
    "ok": true,
@@ -1063,7 +1063,7 @@
    "links_found": 9,
    "kept": 0,
    "name": "Abertay University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.york.ac.uk": {
    "ok": true,
@@ -1073,7 +1073,7 @@
    "links_found": 19,
    "kept": 2,
    "name": "University of York",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.worcester.ac.uk": {
    "ok": true,
@@ -1083,7 +1083,7 @@
    "links_found": 29,
    "kept": 26,
    "name": "University of Worcester",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.abdn.ac.uk": {
    "ok": true,
@@ -1093,7 +1093,7 @@
    "links_found": 4,
    "kept": 1,
    "name": "University of Aberdeen",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.ed.ac.uk study.ed.ac.uk": {
    "ok": true,
@@ -1103,27 +1103,27 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of Edinburgh",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.hw.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 6237,
+   "urls": 6236,
    "matched": 0,
    "links_found": 0,
    "kept": 0,
    "name": "Heriot-Watt University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.qmu.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 4365,
+   "urls": 4366,
    "matched": 6,
    "links_found": 0,
    "kept": 2,
    "name": "Queen Margaret University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.st-andrews.ac.uk": {
    "ok": true,
@@ -1133,7 +1133,7 @@
    "links_found": 0,
    "kept": 9,
    "name": "University of St Andrews",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.uhi.ac.uk": {
    "ok": true,
@@ -1143,7 +1143,7 @@
    "links_found": 2,
    "kept": 0,
    "name": "University of the Highlands and Islands",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.cardiff.ac.uk": {
    "ok": false,
@@ -1153,7 +1153,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Cardiff University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.rgu.ac.uk": {
    "ok": true,
@@ -1163,7 +1163,7 @@
    "links_found": 2,
    "kept": 1,
    "name": "Robert Gordon University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.stir.ac.uk": {
    "ok": true,
@@ -1173,7 +1173,7 @@
    "links_found": 1,
    "kept": 2,
    "name": "University of Stirling",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.uws.ac.uk": {
    "ok": true,
@@ -1183,7 +1183,7 @@
    "links_found": 1,
    "kept": 1,
    "name": "University of the West of Scotland",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.southwales.ac.uk": {
    "ok": false,
@@ -1193,7 +1193,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "University of South Wales",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.bangor.ac.uk": {
    "ok": true,
@@ -1203,7 +1203,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Bangor University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.qub.ac.uk": {
    "ok": false,
@@ -1213,7 +1213,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Queen's University Belfast",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.ulster.ac.uk": {
    "ok": false,
@@ -1223,7 +1223,7 @@
    "links_found": 0,
    "kept": 0,
    "name": "Ulster University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.strath.ac.uk": {
    "ok": true,
@@ -1233,17 +1233,17 @@
    "links_found": 9,
    "kept": 9,
    "name": "University of Strathclyde",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.cardiffmet.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2526,
+   "urls": 2524,
    "matched": 16,
    "links_found": 0,
    "kept": 8,
    "name": "Cardiff Metropolitan University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.gla.ac.uk": {
    "ok": true,
@@ -1253,17 +1253,17 @@
    "links_found": 48,
    "kept": 48,
    "name": "University of Glasgow",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "warwick.ac.uk": {
    "ok": true,
    "sitemaps": 60,
-   "urls": 2821,
+   "urls": 2823,
    "matched": 60,
    "links_found": 59,
    "kept": 59,
    "name": "University of Warwick",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.aber.ac.uk": {
    "ok": true,
@@ -1273,7 +1273,7 @@
    "links_found": 31,
    "kept": 31,
    "name": "Aberystwyth University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "wrexham.ac.uk": {
    "ok": true,
@@ -1283,27 +1283,27 @@
    "links_found": 2,
    "kept": 2,
    "name": "Wrexham University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.swansea.ac.uk": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 5162,
+   "urls": 5170,
    "matched": 215,
    "links_found": 116,
    "kept": 112,
    "name": "Swansea University",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.ucl.ac.uk": {
    "ok": true,
    "sitemaps": 60,
-   "urls": 30948,
+   "urls": 30957,
    "matched": 241,
    "links_found": 18,
    "kept": 172,
    "name": "University College London",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   },
   "www.uwtsd.ac.uk": {
    "ok": true,
@@ -1313,17 +1313,17 @@
    "links_found": 0,
    "kept": 1,
    "name": "University of Wales Trinity Saint David",
-   "last_crawl": "2026-12-02T21:39:28.100845+00:00"
+   "last_crawl": "2026-12-03T21:35:25.587053+00:00"
   }
  },
- "finished": "2026-12-02T21:47:01.428686+00:00",
+ "finished": "2026-12-03T21:42:50.534647+00:00",
  "counts": {
-  "total": 1749,
-  "mres": 658,
+  "total": 1748,
+  "mres": 657,
   "mphil": 588,
   "phd": 1052,
   "funded": 479,
   "universities": 98,
-  "new_today": 4
+  "new_today": 0
  }
 }
