@@ -35267,5 +35267,29 @@
   "source": "University website",
   "_checked": "2026-12-02",
   "_v": 3
+ },
+ "https://www.ucl.ac.uk/drupal-training/mres-test": {
+  "title": "MRes test",
+  "url": "https://www.ucl.ac.uk/drupal-training/mres-test",
+  "university": "University College London",
+  "department": "",
+  "levels": [
+   "MRes"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "",
+  "dependants": "",
+  "fee_home": null,
+  "fee_intl": null,
+  "fee_v": 2,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-12-05",
+  "_v": 3
  }
 }

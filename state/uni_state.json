@@ -1,7 +1,7 @@
 {
  "www.beds.ac.uk": {
   "name": "University of Bedfordshire",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -13,7 +13,7 @@
  },
  "www.aston.ac.uk": {
   "name": "Aston University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Biosciences MRes",
@@ -116,7 +116,7 @@
  },
  "www.bournemouth.ac.uk": {
   "name": "Bournemouth University",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -128,7 +128,7 @@
  },
  "www.aru.ac.uk": {
   "name": "Anglia Ruskin University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -142,7 +142,7 @@
  },
  "www.bathspa.ac.uk": {
   "name": "Bath Spa University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -156,7 +156,7 @@
  },
  "www.bcu.ac.uk": {
   "name": "Birmingham City University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Masters by Research in Built Environment - MRes",
@@ -426,7 +426,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 19517,
+   "urls": 19497,
    "matched": 17,
    "links_found": 0,
    "kept": 12
@@ -435,7 +435,7 @@
  },
  "www.bolton.ac.uk": {
   "name": "University of Bolton",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -449,7 +449,7 @@
  },
  "www.bbk.ac.uk": {
   "name": "Birkbeck, University of London",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Bioinformatics, MSc, MRes",
@@ -772,74 +772,8 @@
  },
  "www.birmingham.ac.uk": {
   "name": "University of Birmingham",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
-   {
-    "title": "Molecular and Cellular Biology MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-and-cellular-biology-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 8220,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Molecular Mechanistic Toxicology MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-mechanistic-toxicology-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Chemical Engineering Science MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/chemical-engineering-science-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
    {
     "title": "Hydrogen, Fuel Cells and their Applications MRes",
     "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/hydrogen-fuel-cells-applications-mres",
@@ -876,160 +810,6 @@
     "deadline": "",
     "posted": "",
     "start": "",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Biomedical Research: Cardiovascular Sciences MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/cardiovascular-sciences-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": 14220,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Clinical Health Research MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/clinical-health-research-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": 7500,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Biomedical Research: Therapeutic Target Identification and Drug Discovery MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/therapeutic-target-identification-and-drug-discovery-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": 14220,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Spinal Pain MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/physiotherapy-and-rehabilitation-courses/spinal-pain-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Railway Systems Integration MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/railway-engineering-courses/railway-systems-integration-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Sexuality and Gender Studies MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sexuality-and-gender-courses/sexuality-and-gender-studies-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Exercise and Sport Sciences MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sport-and-exercise-sciences-courses/exercise-and-sport-sciences-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
     "dependants": "",
     "fee_home": 5400,
     "fee_intl": null,
@@ -1346,6 +1126,226 @@
     "fees_covered": false,
     "location": "",
     "source": "University website"
+   },
+   {
+    "title": "Molecular and Cellular Biology MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-and-cellular-biology-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 8220,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Molecular Mechanistic Toxicology MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-mechanistic-toxicology-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Chemical Engineering Science MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/chemical-engineering-science-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Sexuality and Gender Studies MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sexuality-and-gender-courses/sexuality-and-gender-studies-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Exercise and Sport Sciences MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sport-and-exercise-sciences-courses/exercise-and-sport-sciences-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Biomedical Research: Cardiovascular Sciences MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/cardiovascular-sciences-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": 14220,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Clinical Health Research MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/clinical-health-research-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": 7500,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Biomedical Research: Therapeutic Target Identification and Drug Discovery MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/therapeutic-target-identification-and-drug-discovery-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": 14220,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Spinal Pain MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/physiotherapy-and-rehabilitation-courses/spinal-pain-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Railway Systems Integration MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/railway-engineering-courses/railway-systems-integration-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
    }
   ],
   "status": {
@@ -1360,7 +1360,7 @@
  },
  "www.bucks.ac.uk": {
   "name": "Buckinghamshire New University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -1374,7 +1374,7 @@
  },
  "www.brunel.ac.uk": {
   "name": "Brunel University of London",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Environmental Management MRes",
@@ -1543,21 +1543,21 @@
  },
  "aub.ac.uk": {
   "name": "Arts University Bournemouth",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
-   "sitemaps": 20,
-   "urls": 2897,
-   "matched": 1,
-   "links_found": 1,
+   "sitemaps": 18,
+   "urls": 2284,
+   "matched": 0,
+   "links_found": 0,
    "kept": 0
   },
   "v": 3
  },
  "www.brighton.ac.uk": {
   "name": "University of Brighton",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Aquatic Environments MRes",
@@ -1947,7 +1947,7 @@
  },
  "www.citystgeorges.ac.uk": {
   "name": "City St George's, University of London",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -1959,7 +1959,7 @@
  },
  "www.buckingham.ac.uk": {
   "name": "University of Buckingham",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MA by Research/Professional Practice in Digital News and Media",
@@ -1996,7 +1996,7 @@
  },
  "www.canterbury.ac.uk": {
   "name": "Canterbury Christ Church University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -2010,7 +2010,7 @@
  },
  "www.bradford.ac.uk": {
   "name": "University of Bradford",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Archaeology MRes",
@@ -2069,7 +2069,7 @@
  },
  "www.uclan.ac.uk": {
   "name": "University of Central Lancashire",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "A week in the life of a MRes student",
@@ -2349,7 +2349,7 @@
  },
  "www.bristol.ac.uk": {
   "name": "University of Bristol",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Programme Director - Cabot Institute Masters by Research",
@@ -2518,7 +2518,7 @@
  },
  "www.cranfield.ac.uk": {
   "name": "Cranfield University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MSc by Research in Aerospace",
@@ -2656,7 +2656,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 6127,
+   "urls": 6126,
    "matched": 7,
    "links_found": 0,
    "kept": 6
@@ -2665,7 +2665,7 @@
  },
  "www.durham.ac.uk": {
   "name": "Durham University",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -2677,7 +2677,7 @@
  },
  "www.postgraduate.study.cam.ac.uk": {
   "name": "University of Cambridge",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Master of Philosophy (MPhil)",
@@ -2714,7 +2714,7 @@
  },
  "uel.ac.uk": {
   "name": "University of East London",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -2726,7 +2726,7 @@
  },
  "www.chester.ac.uk": {
   "name": "University of Chester",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Gender Studies MRes",
@@ -2939,7 +2939,7 @@
  },
  "www.chi.ac.uk": {
   "name": "University of Chichester",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MRes Sport, Exercise and Health (Named Routes)",
@@ -3241,12 +3241,12 @@
  },
  "www.coventry.ac.uk": {
   "name": "Coventry University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 13,
-   "urls": 5512,
+   "urls": 5513,
    "matched": 3,
    "links_found": 0,
    "kept": 0
@@ -3255,7 +3255,7 @@
  },
  "www.falmouth.ac.uk": {
   "name": "Falmouth University",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3267,7 +3267,7 @@
  },
  "www.uea.ac.uk": {
   "name": "University of East Anglia",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Master’s by Research in Physics (MSc (Res))",
@@ -3414,7 +3414,7 @@
  },
  "www.glos.ac.uk": {
   "name": "University of Gloucestershire",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3426,7 +3426,7 @@
  },
  "www.dmu.ac.uk": {
   "name": "De Montfort University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Design research degree MPhil/PhD",
@@ -3487,7 +3487,7 @@
  },
  "www.essex.ac.uk": {
   "name": "University of Essex",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3499,7 +3499,7 @@
  },
  "www.herts.ac.uk": {
   "name": "University of Hertfordshire",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3511,7 +3511,7 @@
  },
  "www.uca.ac.uk": {
   "name": "University for the Creative Arts",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -3525,7 +3525,7 @@
  },
  "www.cumbria.ac.uk": {
   "name": "University of Cumbria",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -3539,7 +3539,7 @@
  },
  "www.exeter.ac.uk": {
   "name": "University of Exeter",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MRes Advanced Biological Sciences",
@@ -3689,7 +3689,7 @@
  },
  "www.derby.ac.uk": {
   "name": "University of Derby",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Molecular Medicine MRes - Biomedical Science - University of Derby",
@@ -3915,7 +3915,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 8553,
+   "urls": 8554,
    "matched": 23,
    "links_found": 0,
    "kept": 10
@@ -3924,7 +3924,7 @@
  },
  "www.icr.ac.uk": {
   "name": "Institute of Cancer Research",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3936,7 +3936,7 @@
  },
  "www.hull.ac.uk": {
   "name": "University of Hull",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "NEBOSH MSc/MRes Environmental Management",
@@ -4017,7 +4017,7 @@
  },
  "www.hud.ac.uk": {
   "name": "University of Huddersfield",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4029,7 +4029,7 @@
  },
  "www.harper-adams.ac.uk": {
   "name": "Harper Adams University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -4043,7 +4043,7 @@
  },
  "www.gre.ac.uk": {
   "name": "University of Greenwich",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Education and Training, MPhil/PhD",
@@ -4194,7 +4194,7 @@
  },
  "www.kingston.ac.uk": {
   "name": "Kingston University",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4206,7 +4206,7 @@
  },
  "www.keele.ac.uk": {
   "name": "Keele University",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4218,7 +4218,7 @@
  },
  "le.ac.uk": {
   "name": "University of Leicester",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4230,7 +4230,7 @@
  },
  "www.leeds.ac.uk courses.leeds.ac.uk": {
   "name": "University of Leeds",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Climate and Atmospheric Science MRes",
@@ -4333,7 +4333,7 @@
  },
  "www.gold.ac.uk": {
   "name": "Goldsmiths, University of London",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MPhil/PhD Management",
@@ -5297,7 +5297,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 6197,
+   "urls": 6199,
    "matched": 47,
    "links_found": 4,
    "kept": 42
@@ -5306,7 +5306,7 @@
  },
  "www.ljmu.ac.uk": {
   "name": "Liverpool John Moores University",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -5318,7 +5318,7 @@
  },
  "www.lincoln.ac.uk": {
   "name": "University of Lincoln",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -5332,7 +5332,7 @@
  },
  "www.imperial.ac.uk": {
   "name": "Imperial College London",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MRes Neurotechnology",
@@ -5668,7 +5668,7 @@
   "status": {
    "ok": true,
    "sitemaps": 2,
-   "urls": 17464,
+   "urls": 17289,
    "matched": 56,
    "links_found": 1,
    "kept": 15
@@ -5677,7 +5677,7 @@
  },
  "www.leedsbeckett.ac.uk": {
   "name": "Leeds Beckett University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Carnegie School of Sport Fees Funded Masters by Research (MRes) A qualitative exploration of the factors that determine progression from Phase III to Phase IV cardiac rehabilitation among underrepresented groups | Leeds Beckett University",
@@ -6101,7 +6101,7 @@
   "status": {
    "ok": true,
    "sitemaps": 4,
-   "urls": 15331,
+   "urls": 15330,
    "matched": 21,
    "links_found": 0,
    "kept": 19
@@ -6110,7 +6110,7 @@
  },
  "www.edgehill.ac.uk": {
   "name": "Edge Hill University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Creating Active Schools: Pennine Lancashire (CAS:PL) MRes Studentship",
@@ -6191,7 +6191,7 @@
  },
  "www.lancaster.ac.uk": {
   "name": "Lancaster University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MRes Programme Content",
@@ -6844,7 +6844,7 @@
  },
  "www.lsbu.ac.uk": {
   "name": "London South Bank University",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -6856,7 +6856,7 @@
  },
  "www.lstmed.ac.uk": {
   "name": "Liverpool School of Tropical Medicine",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MRes Tropical Health and Infectious Disease Research",
@@ -6893,7 +6893,7 @@
  },
  "www.liverpool.ac.uk": {
   "name": "University of Liverpool",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -6905,7 +6905,7 @@
  },
  "www.londonmet.ac.uk": {
   "name": "London Metropolitan University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Master of Philosophy MPhil",
@@ -6955,7 +6955,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 8202,
+   "urls": 8205,
    "matched": 3,
    "links_found": 0,
    "kept": 2
@@ -6964,7 +6964,7 @@
  },
  "www.lshtm.ac.uk": {
   "name": "London School of Hygiene & Tropical Medicine",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -6976,7 +6976,7 @@
  },
  "www.kent.ac.uk": {
   "name": "University of Kent",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -6990,7 +6990,7 @@
  },
  "www.lboro.ac.uk": {
   "name": "Loughborough University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Doctoral Researchers: Changing from PhD to MPhil",
@@ -7019,7 +7019,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 26793,
+   "urls": 26792,
    "matched": 4,
    "links_found": 0,
    "kept": 1
@@ -7028,7 +7028,7 @@
  },
  "www.mdx.ac.uk": {
   "name": "Middlesex University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Oncology MSc by Research",
@@ -7131,7 +7131,7 @@
  },
  "www.manchester.ac.uk": {
   "name": "University of Manchester",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "PhD/MPhil projects database",
@@ -7169,7 +7169,7 @@
  },
  "www.ntu.ac.uk": {
   "name": "Nottingham Trent University",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -7181,7 +7181,7 @@
  },
  "www.open.ac.uk": {
   "name": "The Open University",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -7193,7 +7193,7 @@
  },
  "www.ox.ac.uk": {
   "name": "University of Oxford",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -7205,7 +7205,7 @@
  },
  "www.northumbria.ac.uk": {
   "name": "Northumbria University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "English Literature MRes 1 Year Full-Time | September Start",
@@ -7277,7 +7277,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 12417,
+   "urls": 12419,
    "matched": 7,
    "links_found": 3,
    "kept": 3
@@ -7286,7 +7286,7 @@
  },
  "www.london.edu": {
   "name": "London Business School",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -7300,7 +7300,7 @@
  },
  "www.mmu.ac.uk": {
   "name": "Manchester Metropolitan University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Regulations for postgraduate research degrees - Master of Philosophy (MPhil)",
@@ -7337,7 +7337,7 @@
  },
  "www.northampton.ac.uk": {
   "name": "University of Northampton",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "History MPhil/PhD/PhD by Published works",
@@ -7765,7 +7765,7 @@
  },
  "www.bath.ac.uk": {
   "name": "University of Bath",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Social Sciences (Advanced Quantitative Methods) MRes",
@@ -8177,7 +8177,7 @@
  },
  "www.lse.ac.uk": {
   "name": "London School of Economics",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MPhil/PhD Computational Social Science",
@@ -8997,7 +8997,7 @@
  },
  "www.nottingham.ac.uk": {
   "name": "University of Nottingham",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Supplementary regulations for the Degree of Master of Research (MRes) in the School of Biosciences",
@@ -9277,7 +9277,7 @@
  },
  "www.rvc.ac.uk": {
   "name": "Royal Veterinary College",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -9289,7 +9289,7 @@
  },
  "www.plymouth.ac.uk": {
   "name": "University of Plymouth",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MRes Applied Marine Science",
@@ -9581,7 +9581,7 @@
   "status": {
    "ok": true,
    "sitemaps": 9,
-   "urls": 9243,
+   "urls": 9245,
    "matched": 13,
    "links_found": 0,
    "kept": 13
@@ -9590,7 +9590,7 @@
  },
  "www.port.ac.uk": {
   "name": "University of Portsmouth",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MPhil (Master of Philosophy)",
@@ -9684,7 +9684,7 @@
   "status": {
    "ok": true,
    "sitemaps": 5,
-   "urls": 7769,
+   "urls": 7776,
    "matched": 7,
    "links_found": 0,
    "kept": 4
@@ -9693,7 +9693,7 @@
  },
  "www.brookes.ac.uk": {
   "name": "Oxford Brookes University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Architecture (MPhil, PhD, or Research Degree involving Creative Work)",
@@ -10219,7 +10219,7 @@
  },
  "www.royalholloway.ac.uk": {
   "name": "Royal Holloway, University of London",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Biological Sciences",
@@ -10454,7 +10454,7 @@
  },
  "www.roehampton.ac.uk": {
   "name": "Roehampton University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Choreography and Performance (MRes)",
@@ -10491,12 +10491,12 @@
  },
  "www.salford.ac.uk": {
   "name": "University of Salford",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 5,
-   "urls": 6839,
+   "urls": 6842,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -10505,7 +10505,7 @@
  },
  "www.ncl.ac.uk": {
   "name": "Newcastle University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Ageing and Health, MRes",
@@ -12473,7 +12473,7 @@
  },
  "www.rca.ac.uk": {
   "name": "Royal College of Art",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Architecture MPhil/PhD",
@@ -12739,12 +12739,12 @@
  },
  "www.sheffield.ac.uk": {
   "name": "University of Sheffield",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 27412,
+   "urls": 27427,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -12753,7 +12753,7 @@
  },
  "www.stmarys.ac.uk": {
   "name": "St Mary's University, Twickenham",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -12767,7 +12767,7 @@
  },
  "www.shu.ac.uk": {
   "name": "Sheffield Hallam University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MPhil Ceramics, Glasses and Polymers Full-time 2027",
@@ -13728,7 +13728,7 @@
  },
  "www.southampton.ac.uk": {
   "name": "University of Southampton",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Economics (MRes)",
@@ -13956,7 +13956,7 @@
   "status": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 77853,
+   "urls": 77854,
    "matched": 16,
    "links_found": 10,
    "kept": 10
@@ -13965,7 +13965,7 @@
  },
  "www.soas.ac.uk": {
   "name": "SOAS University of London",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MPhil/PhD in African Languages and Cultures",
@@ -14574,7 +14574,7 @@
  },
  "www.solent.ac.uk": {
   "name": "Solent University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -14588,12 +14588,12 @@
  },
  "www.uos.ac.uk": {
   "name": "University of Suffolk",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2197,
+   "urls": 2198,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -14602,7 +14602,7 @@
  },
  "www.arts.ac.uk": {
   "name": "University of the Arts London",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -14614,7 +14614,7 @@
  },
  "www.staffs.ac.uk": {
   "name": "Staffordshire University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Evidence Based Practice (Criminology) MRes - University of Staffordshire",
@@ -14739,7 +14739,7 @@
  },
  "www.sunderland.ac.uk": {
   "name": "University of Sunderland",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MPhil Master of Philosophy Full-time",
@@ -14767,7 +14767,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2496,
+   "urls": 2499,
    "matched": 1,
    "links_found": 1,
    "kept": 1
@@ -14776,7 +14776,7 @@
  },
  "www.qmul.ac.uk": {
   "name": "Queen Mary University of London",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "What's special about MRes",
@@ -16433,7 +16433,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 43372,
+   "urls": 43377,
    "matched": 109,
    "links_found": 0,
    "kept": 75
@@ -16442,7 +16442,7 @@
  },
  "www.reading.ac.uk": {
   "name": "University of Reading",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -16456,7 +16456,7 @@
  },
  "www.surrey.ac.uk": {
   "name": "University of Surrey",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Economics MRes — 2027 entry",
@@ -16493,7 +16493,7 @@
  },
  "www.tees.ac.uk": {
   "name": "Teesside University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Social Sciences and Socio-Legal Studies (Online) MRes",
@@ -16552,7 +16552,7 @@
  },
  "www.sussex.ac.uk": {
   "name": "University of Sussex",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Animal Behaviour MRes",
@@ -16677,7 +16677,7 @@
  },
  "www.wlv.ac.uk": {
   "name": "University of Wolverhampton",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MPhil Postgraduate Research in Biological Sciences (Master of Philosophy)",
@@ -16991,7 +16991,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 5681,
+   "urls": 5678,
    "matched": 14,
    "links_found": 0,
    "kept": 14
@@ -17000,7 +17000,7 @@
  },
  "www.kcl.ac.uk": {
   "name": "King's College London",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -17014,7 +17014,7 @@
  },
  "www.uwl.ac.uk": {
   "name": "University of West London",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -17028,7 +17028,7 @@
  },
  "www.uwe.ac.uk": {
   "name": "University of the West of England",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "View our research master's degrees",
@@ -17065,7 +17065,7 @@
  },
  "www.dundee.ac.uk": {
   "name": "University of Dundee",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -17077,7 +17077,7 @@
  },
  "www.winchester.ac.uk": {
   "name": "University of Winchester",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MRes Health Science - University of Winchester",
@@ -17114,7 +17114,7 @@
  },
  "www.westminster.ac.uk": {
   "name": "University of Westminster",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "(SLS1) Investigation of the role of RNA binding protein ZFP36L1 in breast cancer",
@@ -17186,7 +17186,7 @@
   "status": {
    "ok": true,
    "sitemaps": 6,
-   "urls": 9338,
+   "urls": 9342,
    "matched": 22,
    "links_found": 0,
    "kept": 3
@@ -17195,7 +17195,7 @@
  },
  "www.yorksj.ac.uk": {
   "name": "York St John University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Artistic Practice MRes",
@@ -17474,7 +17474,7 @@
  },
  "www.gcu.ac.uk": {
   "name": "Glasgow Caledonian University",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -17486,7 +17486,7 @@
  },
  "www.napier.ac.uk": {
   "name": "Edinburgh Napier University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -17500,7 +17500,7 @@
  },
  "www.abertay.ac.uk": {
   "name": "Abertay University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -17514,7 +17514,7 @@
  },
  "www.york.ac.uk": {
   "name": "University of York",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MSc Chemistry (by research)",
@@ -17573,7 +17573,7 @@
  },
  "www.worcester.ac.uk": {
   "name": "University of Worcester",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Entry qualifications for MPhil and PhD",
@@ -18178,7 +18178,7 @@
  },
  "www.abdn.ac.uk": {
   "name": "University of Aberdeen",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Psychology ( MRes )",
@@ -18215,7 +18215,7 @@
  },
  "www.ed.ac.uk study.ed.ac.uk": {
   "name": "University of Edinburgh",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -18229,7 +18229,7 @@
  },
  "www.hw.ac.uk": {
   "name": "Heriot-Watt University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -18243,7 +18243,7 @@
  },
  "www.qmu.ac.uk": {
   "name": "Queen Margaret University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "QMU PhD and MPhil Regulations",
@@ -18304,7 +18304,7 @@
  },
  "www.st-andrews.ac.uk": {
   "name": "University of St Andrews",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MPhil in Art History",
@@ -18518,7 +18518,7 @@
  },
  "www.uhi.ac.uk": {
   "name": "University of the Highlands and Islands",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -18532,7 +18532,7 @@
  },
  "www.cardiff.ac.uk": {
   "name": "Cardiff University",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18544,7 +18544,7 @@
  },
  "www.rgu.ac.uk": {
   "name": "Robert Gordon University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MRes | PhD Professional Doctorate | RGU | Courses | RGU",
@@ -18582,7 +18582,7 @@
  },
  "www.stir.ac.uk": {
   "name": "University of Stirling",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MRes Publishing Studies",
@@ -18641,7 +18641,7 @@
  },
  "www.uws.ac.uk": {
   "name": "University of the West of Scotland",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "different types of research degrees (MRes, MPhil, PhD, DBA, DProf) that we offer",
@@ -18680,7 +18680,7 @@
  },
  "www.southwales.ac.uk": {
   "name": "University of South Wales",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18692,7 +18692,7 @@
  },
  "www.bangor.ac.uk": {
   "name": "Bangor University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -18706,7 +18706,7 @@
  },
  "www.qub.ac.uk": {
   "name": "Queen's University Belfast",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18718,7 +18718,7 @@
  },
  "www.ulster.ac.uk": {
   "name": "Ulster University",
-  "last_crawl": "2026-12-05T13:25:28.511157+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18730,7 +18730,7 @@
  },
  "www.strath.ac.uk": {
   "name": "University of Strathclyde",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MRes Mathematical Sciences",
@@ -18949,7 +18949,7 @@
  },
  "www.cardiffmet.ac.uk": {
   "name": "Cardiff Metropolitan University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Management - Master by Research (MRes)",
@@ -19131,7 +19131,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2524,
+   "urls": 2523,
    "matched": 16,
    "links_found": 0,
    "kept": 8
@@ -19140,7 +19140,7 @@
  },
  "www.gla.ac.uk": {
   "name": "University of Glasgow",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "American Studies PhD/MLitt (Research)/MPhil (Research)/MRes",
@@ -20273,7 +20273,7 @@
  },
  "warwick.ac.uk": {
   "name": "University of Warwick",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Adult Education and Lifelong Learning (MPhil/PhD)",
@@ -21614,7 +21614,7 @@
   "status": {
    "ok": true,
    "sitemaps": 60,
-   "urls": 2822,
+   "urls": 2824,
    "matched": 60,
    "links_found": 59,
    "kept": 59
@@ -21623,7 +21623,7 @@
  },
  "www.aber.ac.uk": {
   "name": "Aberystwyth University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Aberystwyth University - Accounting N4430 MPhil",
@@ -22320,7 +22320,7 @@
  },
  "wrexham.ac.uk": {
   "name": "Wrexham University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "MRes Applied Biomedical Sciences Research",
@@ -22379,7 +22379,7 @@
  },
  "www.swansea.ac.uk": {
   "name": "Swansea University",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Aerospace Engineering, Ph.D. / Ph.D. Distance Learning / M.Phil.",
@@ -24919,30 +24919,8 @@
  },
  "www.ucl.ac.uk": {
   "name": "University College London",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
-   {
-    "title": "Linguistics MPhil",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/linguistics-mphil",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": 30100,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
    {
     "title": "Philosophical Studies MPhil Stud",
     "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/philosophical-studies-mphil-stud",
@@ -24966,1303 +24944,12 @@
     "source": "University website"
    },
    {
-    "title": "Institute of the Americas MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/institute-americas-mphil-phd-2026",
+    "title": "Linguistics MPhil",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/linguistics-mphil",
     "university": "University College London",
     "department": "",
     "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Anthropology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/anthropology-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 32600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Institute of Archaeology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/institute-archaeology-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Architectural Design MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/architectural-design-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 32600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Architecture and Digital Theory MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/architecture-and-digital-theory-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 32600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Architectural Practice MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/architectural-practice-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 32600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Architectural Space and Computation MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/architectural-space-and-computation-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 32600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Architectural and Urban History and Theory MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/architectural-and-urban-history-and-theory-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 32600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Planning MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/planning-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Sustainable Construction MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/sustainable-construction-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Biochemical Engineering MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/biochemical-engineering-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 36100,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Cell and Developmental Biology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/cell-and-developmental-biology-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 39800,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Genetics, Evolution and Environment MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/genetics-evolution-and-environment-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Neuroscience, Physiology and Pharmacology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/neuroscience-physiology-and-pharmacology-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Structural and Molecular Biology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/structural-and-molecular-biology-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Haematology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/haematology-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Cancer Institute MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/cancer-institute-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 39800,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Oncology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/oncology-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Pathology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/pathology-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Cardiovascular Science MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/cardiovascular-science-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 36100,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Centre for Advanced Spatial Analysis MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/centre-advanced-spatial-analysis-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 32600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Culture, Communication and Media with integrated research methods training MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/culture-communication-and-media-integrated-research-methods-training-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Chemical Engineering MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/chemical-engineering-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 36100,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Chemistry MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/chemistry-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 36100,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Civil, Environmental and Geomatic Engineering MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/civil-environmental-and-geomatic-engineering-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 36100,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Computer Science (4 Year Programme) MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/computer-science-4-year-programme-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Curriculum, Pedagogy and Assessment with integrated research methods training MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/curriculum-pedagogy-and-assessment-integrated-research-methods-training-mphil-phd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": 7580,
-    "fee_intl": 32600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Clinical Trials and Methodology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/clinical-trials-and-methodology-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Development Planning Unit MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/development-planning-unit-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Dutch MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/dutch-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Earth Sciences MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/earth-sciences-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Economics MRes + MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/economics-mres-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes",
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Eastman Dental Institute (Clinical Experience) MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/eastman-dental-institute-clinical-experience-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 49500,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Eastman Dental Institute MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/eastman-dental-institute-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Social Science MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/social-science-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Culture, Communication and Media MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/culture-communication-and-media-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Curriculum, Pedagogy and Assessment MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/curriculum-pedagogy-and-assessment-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Education, Practice and Society MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/education-practice-and-society-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Education MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/education-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Learning and Leadership MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/learning-and-leadership-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Psychology and Human Development MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/psychology-and-human-development-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Electronic and Electrical Engineering MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/electronic-and-electrical-engineering-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Environmental Design and Engineering MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/environmental-design-and-engineering-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "UCL Energy Institute MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/ucl-energy-institute-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Sustainable Heritage MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/sustainable-heritage-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Sustainable Resources MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/sustainable-resources-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "School of Slavonic and East European Studies MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/school-slavonic-and-east-european-studies-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Behavioural Science and Health MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/behavioural-science-and-health-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 36100,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Epidemiology and Public Health MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/epidemiology-and-public-health-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Primary Care and Population Health MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/primary-care-and-population-health-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Ear Institute MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/ear-institute-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Learning and Leadership with integrated research methods training MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/learning-and-leadership-integrated-research-methods-training-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Early Modern Studies MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/early-modern-studies-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "English Language and Literature MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/english-language-and-literature-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Education, Practice and Society with integrated research methods training MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/education-practice-and-society-integrated-research-methods-training-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Finance and Technology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/finance-and-technology-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Financial Economics MRes + MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/financial-economics-mres-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes",
-     "MPhil",
-     "PhD"
+     "MPhil"
     ],
     "kind": "course",
     "funded": null,
@@ -26270,1276 +24957,9 @@
     "deadline": "",
     "posted": "",
     "start": "2027-09",
-    "dependants": "likely",
+    "dependants": "",
     "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Slade School of Fine Art MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/slade-school-fine-art-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "French MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/french-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Gatsby Computational Neuroscience Unit MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/gatsby-computational-neuroscience-unit-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Human Geography MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/human-geography-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Geography MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/geography-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Geography (practice-related) MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/geography-practice-related-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "German MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/german-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Greek, Latin, Ancient Middle East MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/greek-latin-ancient-middle-east-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "History of Art MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/history-art-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Hebrew and Jewish Studies MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/hebrew-and-jewish-studies-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Health Informatics MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/health-informatics-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "History MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/history-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Child Health MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/child-health-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 36100,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Interdisciplinary Societies, Arts and Sciences MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/interdisciplinary-societies-arts-and-sciences-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Institute for Global Health MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/institute-global-health-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Institute for Global Prosperity MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/institute-global-prosperity-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Information Studies MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/information-studies-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Institute of Neurology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/institute-neurology-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Economic Policy and Political Economy MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/economic-policy-and-political-economy-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Innovation and Public Policy MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/innovation-and-public-policy-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Italian MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/italian-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Law MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/law-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 28900,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Mathematics MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/mathematics-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Molecular Cell Biology (4 years) MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/molecular-cell-biology-4-years-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Creative Critical Inquiry (Practice-Related) MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/creative-critical-inquiry-practice-related-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Creative Critical Writing MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/creative-critical-writing-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Comparative Literature MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/comparative-literature-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "European Studies MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/european-studies-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Film Studies MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/film-studies-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Gender and Sexuality Studies MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/gender-and-sexuality-studies-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Health Humanities MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/health-humanities-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Translation Studies MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/translation-studies-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Medicine MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/medicine-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Mechanical Engineering MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/mechanical-engineering-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Medical Education MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/medical-education-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Medical Imaging MRes + MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/medical-imaging-mres-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes",
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Management MRes + MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/management-mres-mphilphd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes",
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "2026-12-01",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Medical Physics and Bioengineering MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/medical-physics-and-bioengineering-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Institute of Ophthalmology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/institute-ophthalmology-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Psychology and Human Development with integrated research methods training MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/psychology-and-human-development-integrated-research-methods-training-mphil-phd",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "likely",
-    "fee_home": 7580,
-    "fee_intl": 32600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Philosophy MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/philosophy-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "School of Pharmacy MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/school-pharmacy-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Physics and Astronomy MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/physics-and-astronomy-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Clinical, Educational and Health Psychology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/clinical-educational-and-health-psychology-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Experimental Psychology MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/experimental-psychology-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Institute of Cognitive Neuroscience MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/institute-cognitive-neuroscience-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Language and Cognition MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/language-and-cognition-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Linguistics MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/linguistics-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 28900,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Speech, Hearing and Phonetic Sciences MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/speech-hearing-and-phonetic-sciences-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 28900,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "UCL Interaction Centre MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/ucl-interaction-centre-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Political Science MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/political-science-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Division of Psychiatry MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/division-psychiatry-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Risk and Disaster Reduction MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/risk-and-disaster-reduction-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Scandinavian Studies MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/scandinavian-studies-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Security and Crime Science MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/security-and-crime-science-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
+    "fee_intl": 30100,
     "fee_v": 2,
     "fees_covered": false,
     "location": "",
@@ -27570,192 +24990,8 @@
     "source": "University website"
    },
    {
-    "title": "Spanish, Portuguese and Latin American Studies MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/spanish-portuguese-and-latin-american-studies-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Space and Climate Physics MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/space-and-climate-physics-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Division of Surgery and Interventional Science MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/division-surgery-and-interventional-science-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Social Research Institute (with integrated research methods training) MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/social-research-institute-integrated-research-methods-training-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Statistical Science MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/statistical-science-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Science, Technology, Engineering and Public Policy MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/science-technology-engineering-and-public-policy-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Science and Technology Studies MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/science-and-technology-studies-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 31300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Institute for Women's Health MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/institute-womens-health-mphil-phd-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MPhil",
-     "PhD"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Artificial Intelligence Enabled Healthcare MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/artificial-intelligence-enabled-healthcare-mres",
+    "title": "The Politics and Economics of Eastern Europe MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/politics-and-economics-eastern-europe-mres",
     "university": "University College London",
     "department": "",
     "levels": [
@@ -27768,272 +25004,8 @@
     "posted": "",
     "start": "2027-09",
     "dependants": "",
-    "fee_home": 16800,
-    "fee_intl": 36800,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Anthropology MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/anthropology-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 6700,
+    "fee_home": 11600,
     "fee_intl": 33300,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Biodiversity, Evolution and Conservation MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/biodiversity-evolution-and-conservation-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 21500,
-    "fee_intl": 44400,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Biosciences MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/biosciences-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 21500,
-    "fee_intl": 44400,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Synthetic Biology MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/synthetic-biology-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "likely",
-    "fee_home": 21500,
-    "fee_intl": 44400,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Brain Sciences MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/brain-sciences-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 19300,
-    "fee_intl": 44400,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Computational Cell Biophysics MRes",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/computational-cell-biophysics-mres-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "unlikely",
-    "fee_home": null,
-    "fee_intl": 42700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Urban Sustainability and Resilience MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/urban-sustainability-and-resilience-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": 39800,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Clinical Neuroscience (Neuromuscular Disease) MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/clinical-neuroscience-neuromuscular-disease-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 16800,
-    "fee_intl": 44400,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Drug Design MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/drug-design-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 18400,
-    "fee_intl": 40800,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Pharmaceutical Research MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/pharmaceutical-research-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 21500,
-    "fee_intl": 44400,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Social Research MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/social-research-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 14200,
-    "fee_intl": 30700,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Photonic and Electronic Systems MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/photonic-and-electronic-systems-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": 43500,
     "fee_v": 2,
     "fees_covered": false,
     "location": "",
@@ -28062,30 +25034,8 @@
     "source": "University website"
    },
    {
-    "title": "Human Tissue Repair MRes",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/human-tissue-repair-mres-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "unlikely",
-    "fee_home": null,
-    "fee_intl": 39200,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Child Health MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/child-health-mres",
+    "title": "Brain Sciences MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/brain-sciences-mres",
     "university": "University College London",
     "department": "",
     "levels": [
@@ -28098,16 +25048,16 @@
     "posted": "",
     "start": "2027-09",
     "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
+    "fee_home": 19300,
+    "fee_intl": 44400,
     "fee_v": 2,
     "fees_covered": false,
     "location": "",
     "source": "University website"
    },
    {
-    "title": "Experimental and Translational Immunology MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/experimental-and-translational-immunology-mres",
+    "title": "Clinical Neuroscience (Neuromuscular Disease) MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/clinical-neuroscience-neuromuscular-disease-mres",
     "university": "University College London",
     "department": "",
     "levels": [
@@ -28121,7 +25071,7 @@
     "start": "2027-09",
     "dependants": "",
     "fee_home": 16800,
-    "fee_intl": 48600,
+    "fee_intl": 44400,
     "fee_v": 2,
     "fees_covered": false,
     "location": "",
@@ -28172,50 +25122,6 @@
     "source": "University website"
    },
    {
-    "title": "Clinical Drug Development MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/clinical-drug-development-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 18400,
-    "fee_intl": 40800,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Medical Physics and Biomedical Engineering MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/medical-physics-and-biomedical-engineering-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 18400,
-    "fee_intl": 40800,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
     "title": "Neurosurgery MRes",
     "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/neurosurgery-mres",
     "university": "University College London",
@@ -28232,28 +25138,6 @@
     "dependants": "",
     "fee_home": 16800,
     "fee_intl": 44400,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "The Politics and Economics of Eastern Europe MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/politics-and-economics-eastern-europe-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 11600,
-    "fee_intl": 33300,
     "fee_v": 2,
     "fees_covered": false,
     "location": "",
@@ -28304,8 +25188,8 @@
     "source": "University website"
    },
    {
-    "title": "Urban Spatial Science MRes",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/urban-spatial-science-mres-2026",
+    "title": "Synthetic Biology MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/synthetic-biology-mres",
     "university": "University College London",
     "department": "",
     "levels": [
@@ -28316,10 +25200,124 @@
     "stipend": "",
     "deadline": "",
     "posted": "",
-    "start": "",
-    "dependants": "unlikely",
+    "start": "2027-09",
+    "dependants": "likely",
+    "fee_home": 21500,
+    "fee_intl": 44400,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Urban Sustainability and Resilience MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/urban-sustainability-and-resilience-mres",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
     "fee_home": null,
-    "fee_intl": 39200,
+    "fee_intl": 39800,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Photonic and Electronic Systems MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/photonic-and-electronic-systems-mres",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": 43500,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Financial Economics MRes + MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/financial-economics-mres-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes",
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Management MRes + MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/management-mres-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes",
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "2026-12-01",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Medical Physics and Biomedical Engineering MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/medical-physics-and-biomedical-engineering-mres",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 18400,
+    "fee_intl": 40800,
     "fee_v": 2,
     "fees_covered": false,
     "location": "",
@@ -28348,8 +25346,8 @@
     "source": "University website"
    },
    {
-    "title": "Reproductive Science and Women's Health MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/reproductive-science-and-womens-health-mres",
+    "title": "Social Research MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/social-research-mres",
     "university": "University College London",
     "department": "",
     "levels": [
@@ -28362,7 +25360,29 @@
     "posted": "",
     "start": "2027-09",
     "dependants": "",
-    "fee_home": 19300,
+    "fee_home": 14200,
+    "fee_intl": 30700,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Biodiversity, Evolution and Conservation MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/biodiversity-evolution-and-conservation-mres",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 21500,
     "fee_intl": 44400,
     "fee_v": 2,
     "fees_covered": false,
@@ -28370,46 +25390,66 @@
     "source": "University website"
    },
    {
-    "title": "Institute of Infection, Immunity and Transplantation MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/institute-infection-immunity-and-transplantation-mphil-phd-2026",
+    "title": "Biosciences MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/biosciences-mres",
     "university": "University College London",
     "department": "",
     "levels": [
-     "MPhil",
-     "PhD"
+     "MRes"
     ],
     "kind": "course",
     "funded": null,
     "stipend": "",
     "deadline": "",
     "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 38300,
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 21500,
+    "fee_intl": 44400,
     "fee_v": 2,
     "fees_covered": false,
     "location": "",
     "source": "University website"
    },
    {
-    "title": "Global Healthcare Leadership and Management MPhil/PhD",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/global-healthcare-leadership-and-management-mphil-phd-2026",
+    "title": "Pharmaceutical Research MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/pharmaceutical-research-mres",
     "university": "University College London",
     "department": "",
     "levels": [
-     "MPhil",
-     "PhD"
+     "MRes"
     ],
     "kind": "course",
     "funded": null,
     "stipend": "",
     "deadline": "",
     "posted": "",
-    "start": "",
-    "dependants": "likely",
-    "fee_home": null,
-    "fee_intl": 34700,
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 21500,
+    "fee_intl": 44400,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Drug Design MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/drug-design-mres",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 18400,
+    "fee_intl": 40800,
     "fee_v": 2,
     "fees_covered": false,
     "location": "",
@@ -28432,6 +25472,138 @@
     "dependants": "",
     "fee_home": 18400,
     "fee_intl": 40800,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Experimental and Translational Immunology MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/experimental-and-translational-immunology-mres",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 16800,
+    "fee_intl": 48600,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Clinical Drug Development MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/clinical-drug-development-mres",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 18400,
+    "fee_intl": 40800,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Artificial Intelligence Enabled Healthcare MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/artificial-intelligence-enabled-healthcare-mres",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 16800,
+    "fee_intl": 36800,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Child Health MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/child-health-mres",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Reproductive Science and Women's Health MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/reproductive-science-and-womens-health-mres",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 19300,
+    "fee_intl": 44400,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Anthropology MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/anthropology-mres",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 6700,
+    "fee_intl": 33300,
     "fee_v": 2,
     "fees_covered": false,
     "location": "",
@@ -28793,8 +25965,168 @@
     "source": "University website"
    },
    {
+    "title": "MRes test",
+    "url": "https://www.ucl.ac.uk/drupal-training/mres-test",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
     "title": "Anthropology (Practice-related and Practice-led) MPhil/PhD",
     "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/anthropology-practice-related-and-practice-led-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 32600,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Anthropology MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/anthropology-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 32600,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Architectural and Urban History and Theory MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/architectural-and-urban-history-and-theory-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 32600,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Architectural Design MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/architectural-design-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 32600,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Architectural Practice MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/architectural-practice-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 32600,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Architectural Space and Computation MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/architectural-space-and-computation-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 32600,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Architecture and Digital Theory MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/architecture-and-digital-theory-mphilphd",
     "university": "University College London",
     "department": "",
     "levels": [
@@ -28837,21 +26169,251 @@
     "fees_covered": false,
     "location": "",
     "source": "University website"
+   },
+   {
+    "title": "Behavioural Science and Health MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/behavioural-science-and-health-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 36100,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Biochemical Engineering MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/biochemical-engineering-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 36100,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Cancer Institute MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/cancer-institute-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 39800,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Cardiovascular Science MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/cardiovascular-science-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 36100,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Cell and Developmental Biology MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/cell-and-developmental-biology-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 39800,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Centre for Advanced Spatial Analysis MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/centre-advanced-spatial-analysis-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 32600,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Chemical Engineering MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/chemical-engineering-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 36100,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Chemistry MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/chemistry-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 36100,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Child Health MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/child-health-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 36100,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Civil, Environmental and Geomatic Engineering MPhil/PhD",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/civil-environmental-and-geomatic-engineering-mphilphd",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": 36100,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
    }
   ],
   "status": {
    "ok": true,
    "sitemaps": 60,
-   "urls": 30952,
-   "matched": 241,
+   "urls": 32311,
+   "matched": 88,
    "links_found": 18,
-   "kept": 172
+   "kept": 66
   },
   "v": 3
  },
  "www.uwtsd.ac.uk": {
   "name": "University of Wales Trinity Saint David",
-  "last_crawl": "2026-12-04T20:55:49.315330+00:00",
+  "last_crawl": "2026-12-05T21:55:33.535641+00:00",
   "items": [
    {
     "title": "Master of Philosophy (Full-time and Part-time) (MPhil)",
