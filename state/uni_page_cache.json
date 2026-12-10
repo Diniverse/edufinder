@@ -35778,5 +35778,45 @@
   "source": "University website",
   "_checked": "2026-12-08",
   "_v": 3
+ },
+ "https://www.lboro.ac.uk/schools/business-school/study/phd-mphil/our-research-areas/": {
+  "skip": true,
+  "_checked": "2026-12-10",
+  "_v": 3
+ },
+ "https://www.lboro.ac.uk/services/student-services/topics/academic-changes-int-phd-to-mphil/": {
+  "title": "Doctoral Researchers: Changing from PhD to MPhil",
+  "url": "https://www.lboro.ac.uk/services/student-services/topics/academic-changes-int-phd-to-mphil/",
+  "university": "Loughborough University",
+  "department": "",
+  "levels": [
+   "MPhil",
+   "PhD"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "",
+  "dependants": "likely",
+  "fee_home": null,
+  "fee_intl": null,
+  "fee_v": 2,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-12-10",
+  "_v": 3
+ },
+ "https://www.lboro.ac.uk/schools/business-school/study/phd-mphil/": {
+  "skip": true,
+  "_checked": "2026-12-10",
+  "_v": 3
+ },
+ "https://www.lboro.ac.uk/schools/business-school/study/phd-mphil/our-doctoral-researchers/": {
+  "skip": true,
+  "_checked": "2026-12-10",
+  "_v": 3
  }
 }
