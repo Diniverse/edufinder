@@ -3334,7 +3334,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.chi.ac.uk/health/course/mres-health/": {
@@ -3550,7 +3550,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.chester.ac.uk/study/course-search/modern-languages-mres/": {
@@ -4802,12 +4802,12 @@
   "start": "",
   "dependants": "likely",
   "fee_home": null,
-  "fee_intl": 19070,
+  "fee_intl": null,
   "fee_v": 2,
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gold.ac.uk/pg/mphil-phd-arts-computational-tech/": {
@@ -4925,12 +4925,12 @@
   "start": "",
   "dependants": "likely",
   "fee_home": null,
-  "fee_intl": 19070,
+  "fee_intl": null,
   "fee_v": 2,
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.hull.ac.uk/study/postgraduate-taught/courses/nebosh-occupational-health-and-safety-management-msc-mres-online": {
@@ -5053,12 +5053,12 @@
   "start": "",
   "dependants": "likely",
   "fee_home": null,
-  "fee_intl": 19070,
+  "fee_intl": null,
   "fee_v": 2,
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gold.ac.uk/pg/mres-filmmaking-photography-electronic-arts/": {
@@ -5167,12 +5167,12 @@
   "start": "",
   "dependants": "likely",
   "fee_home": null,
-  "fee_intl": 19070,
+  "fee_intl": null,
   "fee_v": 2,
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gold.ac.uk/pg/mphil-phd-music/": {
@@ -5315,7 +5315,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.harper-adams.ac.uk/courses/course-search.cfm?q=&type=research_degree": {
@@ -5414,27 +5414,8 @@
   "_v": 3
  },
  "https://www.gre.ac.uk/postgraduate-courses/engsci/natural-resources-msc-by-research": {
-  "title": "Natural Resources, MSc (by Research)",
-  "url": "https://www.gre.ac.uk/postgraduate-courses/engsci/natural-resources-msc-by-research",
-  "university": "University of Greenwich",
-  "department": "",
-  "levels": [
-   "MRes"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 12150,
-  "fee_intl": 19750,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
+  "skip": true,
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gold.ac.uk/pg/mphil-phd-psychology/": {
@@ -5469,7 +5450,7 @@
  },
  "https://www.gre.ac.uk/research/study/apply": {
   "skip": true,
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gold.ac.uk/pg/mphil-phd-history/": {
@@ -19067,7 +19048,7 @@
  },
  "https://www.abdn.ac.uk/study/postgraduate-research/explore-masters-by-research/": {
   "skip": true,
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.york.ac.uk/physics-engineering-technology/study/engineering-postgraduate-research/phd-mphil-music-technology/": {
@@ -19101,7 +19082,7 @@
  },
  "https://www.abdn.ac.uk/study/postgraduate-research/finance/": {
   "skip": true,
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.york.ac.uk/sociology/postgraduate/phd-mphil/mphil-phd-sociology/": {
@@ -19136,7 +19117,7 @@
  },
  "https://www.abdn.ac.uk/study/postgraduate-research/offers/": {
   "skip": true,
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.worcester.ac.uk/courses/sociology-mres": {
@@ -19209,7 +19190,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "http://www.ed.ac.uk/studying/postgraduate/applying/research/masters-by-research": {
@@ -19219,7 +19200,7 @@
  },
  "https://warwick.ac.uk/fac/arts/history/prospective/postgraduate/research/mphil-phd/": {
   "skip": true,
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://warwick.ac.uk/study/postgraduate/courses-2026/phd-lifelong-learning": {
@@ -19244,7 +19225,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/linguistics-mphil-2026": {
@@ -19342,7 +19323,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.qmu.ac.uk/study-here/postgraduate-research-study/graduate-school-and-doctoral-research/phd-and-mphil-regulations": {
@@ -19417,7 +19398,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.qmu.ac.uk/study-here/postgraduate-research-study/graduate-school-and-doctoral-research/old-phd-and-mphil-regulations": {
@@ -19492,7 +19473,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.qmu.ac.uk/study-here/student-stories/jordan-phillips-master-of-research-mres": {
@@ -19522,7 +19503,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.qmu.ac.uk/study-here/student-stories/matthew-gibson-mres-psychology": {
@@ -19576,7 +19557,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/architecture-and-digital-theory-mphil-phd-2026": {
@@ -19655,7 +19636,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.qmu.ac.uk/study-here/student-stories/federica-di-pardo-master-of-research-mres": {
@@ -19733,7 +19714,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/american/": {
@@ -19857,7 +19838,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/archaeology/": {
@@ -19957,7 +19938,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/autonomoussystems/": {
@@ -20056,7 +20037,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/biomedicalengineering/": {
@@ -20157,7 +20138,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.st-andrews.ac.uk/international-relations/prospective/pgr/mphil/": {
@@ -20206,7 +20187,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/chemistry/": {
@@ -20355,7 +20336,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/neuroscience-physiology-and-pharmacology-mphil-phd-2026": {
@@ -20429,7 +20410,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/classics/": {
@@ -20529,7 +20510,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.uhi.ac.uk/en/research-enterprise/postgraduate-research/mres/": {
@@ -20634,7 +20615,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.uhi.ac.uk/en/research-enterprise/grad-school/research-degrees/mres/": {
@@ -20714,7 +20695,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/education/": {
@@ -20789,7 +20770,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/pathology-mphil-phd-2026": {
@@ -20838,7 +20819,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/electronicsnanoscale/": {
@@ -20944,7 +20925,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.rgu.ac.uk/research/our-research-degrees/master-of-research-mres": {
@@ -20974,7 +20955,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/englishliterature/": {
@@ -21075,7 +21056,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/environmentalresearch/": {
@@ -21150,7 +21131,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/environmentalsciences/": {
@@ -21250,7 +21231,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/filmtv/": {
@@ -21325,7 +21306,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/french/": {
@@ -21376,7 +21357,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/computer-science-4-year-programme-mphil-phd-2026": {
@@ -21525,7 +21506,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.stir.ac.uk/courses/postgraduate-research-degrees/mphil-human-rights/": {
@@ -21574,7 +21555,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/hispanic/": {
@@ -21680,7 +21661,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/history/": {
@@ -21755,7 +21736,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/dutch-mphil-phd-2026": {
@@ -21878,7 +21859,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/economics-mres-mphil-phd-2026": {
@@ -21979,7 +21960,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/eastman-dental-institute-clinical-experience-mphil-phd-2026": {
@@ -22053,7 +22034,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.strath.ac.uk/courses/research/history/": {
@@ -22186,7 +22167,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/eastman-dental-institute-mphil-phd-2026": {
@@ -22261,7 +22242,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.strath.ac.uk/courses/research/politics/": {
@@ -22415,7 +22396,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/culture-communication-and-media-mphil-phd-2026": {
@@ -22490,7 +22471,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.strath.ac.uk/courses/research/physicsmres/": {
@@ -22643,7 +22624,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/education-practice-and-society-mphil-phd-2026": {
@@ -22741,7 +22722,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.strath.ac.uk/courses/?term=mphil": {
@@ -22840,7 +22821,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/learning-and-leadership-mphil-phd-2026": {
@@ -22945,7 +22926,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://courses.aber.ac.uk/postgraduate/mphil-accounting": {
@@ -23019,7 +23000,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/psychology-and-human-development-mphil-phd-2026": {
@@ -23147,7 +23128,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/electronic-and-electrical-engineering-mphil-phd-2026": {
@@ -23221,7 +23202,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/environmental-design-and-engineering-mphil-phd-2026": {
@@ -23442,7 +23423,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/theologyreligious/": {
@@ -23516,7 +23497,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://courses.aber.ac.uk/postgraduate/mphil-ibers": {
@@ -23620,7 +23601,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://courses.aber.ac.uk/postgraduate/animal-science": {
@@ -23748,7 +23729,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://courses.aber.ac.uk/postgraduate/equine-science": {
@@ -23821,7 +23802,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://courses.aber.ac.uk/postgraduate/parasite-control": {
@@ -23949,7 +23930,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://courses.aber.ac.uk/postgraduate/mphil-art": {
@@ -24070,7 +24051,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://courses.aber.ac.uk/postgraduate/biosciences-masters-research": {
@@ -24192,7 +24173,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://courses.aber.ac.uk/postgraduate/mphil-management-business": {
@@ -24289,7 +24270,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://courses.aber.ac.uk/postgraduate/mphil-computer-science": {
@@ -24461,7 +24442,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.swansea.ac.uk/postgraduate/research/aerospace-civil-electrical-mechanical-engineering/electrical/phd-mphil-nanotechnology/": {
@@ -24560,7 +24541,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/education-practice-and-society-integrated-research-methods-training-mphil-phd-2026": {
@@ -24633,7 +24614,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://courses.aber.ac.uk/postgraduate/mphil-economics": {
@@ -24755,7 +24736,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.swansea.ac.uk/postgraduate/research/aerospace-civil-electrical-mechanical-engineering/electrical/msc-by-research-nanoelectronics/": {
@@ -24803,7 +24784,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-29",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://courses.aber.ac.uk/postgraduate/creative-writing-mphil": {
@@ -34802,12 +34783,12 @@
  },
  "https://www.napier.ac.uk/research-and-innovation/research-search/projects/mres-scholarships-in-digital-health-does-implementation-of-an-electronic-prescribing": {
   "skip": true,
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.napier.ac.uk/research-and-innovation/research-search/projects/mres-with-hibernaian-football-club": {
   "skip": true,
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.wlv.ac.uk/courses/mphil-postgraduate-research-in-biological-sciences-master-of-philosophy/": {
@@ -34823,7 +34804,7 @@
   "stipend": "",
   "deadline": "",
   "posted": "",
-  "start": "",
+  "start": "2027-01",
   "dependants": "likely",
   "fee_home": null,
   "fee_intl": null,
@@ -34831,7 +34812,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.wlv.ac.uk/courses/mphil-postgraduate-research-in-biomedical-sciences-master-of-philosophy/": {
@@ -34847,7 +34828,7 @@
   "stipend": "",
   "deadline": "",
   "posted": "",
-  "start": "",
+  "start": "2027-01",
   "dependants": "likely",
   "fee_home": null,
   "fee_intl": null,
@@ -34855,7 +34836,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.wlv.ac.uk/courses/mphil-postgraduate-research-in-humanities/": {
@@ -34871,7 +34852,7 @@
   "stipend": "",
   "deadline": "",
   "posted": "",
-  "start": "",
+  "start": "2027-01",
   "dependants": "likely",
   "fee_home": null,
   "fee_intl": null,
@@ -34879,7 +34860,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.wlv.ac.uk/courses/mphil-linguistics/": {
@@ -34927,7 +34908,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.wlv.ac.uk/courses/mphil-business/": {
@@ -34951,7 +34932,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.wlv.ac.uk/courses/mres-international-relations/": {
@@ -34967,7 +34948,7 @@
   "stipend": "",
   "deadline": "",
   "posted": "",
-  "start": "",
+  "start": "2027-01",
   "dependants": "",
   "fee_home": null,
   "fee_intl": null,
@@ -34975,7 +34956,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.wlv.ac.uk/courses/mphil-postgraduate-research-in-pharmacy-master-of-philosophy/": {
@@ -34991,7 +34972,7 @@
   "stipend": "",
   "deadline": "",
   "posted": "",
-  "start": "",
+  "start": "2027-01",
   "dependants": "likely",
   "fee_home": null,
   "fee_intl": null,
@@ -34999,7 +34980,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.wlv.ac.uk/courses/mphil-social-sciences/": {
@@ -35015,7 +34996,7 @@
   "stipend": "",
   "deadline": "",
   "posted": "",
-  "start": "",
+  "start": "2027-01",
   "dependants": "",
   "fee_home": null,
   "fee_intl": null,
@@ -35023,7 +35004,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.wlv.ac.uk/courses/mphil-sports-and-recreation/": {
@@ -35047,7 +35028,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.wlv.ac.uk/courses/mres-mechanical-engineering/": {
@@ -35063,7 +35044,7 @@
   "stipend": "",
   "deadline": "",
   "posted": "",
-  "start": "",
+  "start": "2027-09",
   "dependants": "",
   "fee_home": null,
   "fee_intl": null,
@@ -35071,7 +35052,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.wlv.ac.uk/courses/mres-data-science/": {
@@ -35095,7 +35076,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.wlv.ac.uk/courses/mres-artificial-intelligence/": {
@@ -35119,7 +35100,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://www.wlv.ac.uk/courses/mres-cyber-security/": {
@@ -35143,7 +35124,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-15",
   "_v": 3
  },
  "https://aub.ac.uk/apply/research": {
