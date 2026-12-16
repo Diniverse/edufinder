@@ -1,7 +1,7 @@
 {
  "www.beds.ac.uk": {
   "name": "University of Bedfordshire",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -13,7 +13,7 @@
  },
  "www.aston.ac.uk": {
   "name": "Aston University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Biosciences MRes",
@@ -116,7 +116,7 @@
  },
  "www.bournemouth.ac.uk": {
   "name": "Bournemouth University",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -128,12 +128,12 @@
  },
  "www.aru.ac.uk": {
   "name": "Anglia Ruskin University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 8279,
+   "urls": 8289,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -142,12 +142,12 @@
  },
  "www.bathspa.ac.uk": {
   "name": "Bath Spa University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 4195,
+   "urls": 4197,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -156,7 +156,7 @@
  },
  "www.bcu.ac.uk": {
   "name": "Birmingham City University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Masters by Research in Built Environment - MRes",
@@ -426,7 +426,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 19502,
+   "urls": 19506,
    "matched": 17,
    "links_found": 0,
    "kept": 12
@@ -435,7 +435,7 @@
  },
  "www.bolton.ac.uk": {
   "name": "University of Bolton",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -449,7 +449,7 @@
  },
  "www.bbk.ac.uk": {
   "name": "Birkbeck, University of London",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Bioinformatics, MSc, MRes",
@@ -772,184 +772,8 @@
  },
  "www.birmingham.ac.uk": {
   "name": "University of Birmingham",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
-   {
-    "title": "Railway Systems Integration MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/railway-engineering-courses/railway-systems-integration-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Sexuality and Gender Studies MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sexuality-and-gender-courses/sexuality-and-gender-studies-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Exercise and Sport Sciences MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sport-and-exercise-sciences-courses/exercise-and-sport-sciences-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Molecular and Cellular Biology MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-and-cellular-biology-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 8220,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Molecular Mechanistic Toxicology MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-mechanistic-toxicology-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Chemical Engineering Science MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/chemical-engineering-science-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Hydrogen, Fuel Cells and their Applications MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/hydrogen-fuel-cells-applications-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Natural Computation MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/natural-computation-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
    {
     "title": "Cultural Heritage PhD / MA by Research",
     "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/history-and-heritage-courses/cultural-heritage-ma-by-research",
@@ -1119,6 +943,116 @@
     "deadline": "",
     "posted": "",
     "start": "",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Chemical Engineering Science MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/chemical-engineering-science-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Hydrogen, Fuel Cells and their Applications MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/hydrogen-fuel-cells-applications-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Natural Computation MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/natural-computation-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Molecular and Cellular Biology MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-and-cellular-biology-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 8220,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Molecular Mechanistic Toxicology MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-mechanistic-toxicology-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
     "dependants": "",
     "fee_home": 5400,
     "fee_intl": null,
@@ -1346,12 +1280,78 @@
     "fees_covered": false,
     "location": "",
     "source": "University website"
+   },
+   {
+    "title": "Railway Systems Integration MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/railway-engineering-courses/railway-systems-integration-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Sexuality and Gender Studies MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sexuality-and-gender-courses/sexuality-and-gender-studies-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Exercise and Sport Sciences MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sport-and-exercise-sciences-courses/exercise-and-sport-sciences-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
    }
   ],
   "status": {
    "ok": true,
    "sitemaps": 8,
-   "urls": 14068,
+   "urls": 14089,
    "matched": 26,
    "links_found": 0,
    "kept": 26
@@ -1360,7 +1360,7 @@
  },
  "www.bucks.ac.uk": {
   "name": "Buckinghamshire New University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -1374,7 +1374,7 @@
  },
  "www.brunel.ac.uk": {
   "name": "Brunel University of London",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Environmental Management MRes",
@@ -1534,7 +1534,7 @@
   "status": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 10640,
+   "urls": 10646,
    "matched": 7,
    "links_found": 0,
    "kept": 7
@@ -1543,12 +1543,12 @@
  },
  "aub.ac.uk": {
   "name": "Arts University Bournemouth",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
-   "sitemaps": 18,
-   "urls": 1675,
+   "sitemaps": 20,
+   "urls": 1843,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -1557,7 +1557,7 @@
  },
  "www.brighton.ac.uk": {
   "name": "University of Brighton",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Aquatic Environments MRes",
@@ -1938,7 +1938,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 3399,
+   "urls": 3392,
    "matched": 19,
    "links_found": 17,
    "kept": 17
@@ -1947,7 +1947,7 @@
  },
  "www.citystgeorges.ac.uk": {
   "name": "City St George's, University of London",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -1959,7 +1959,7 @@
  },
  "www.buckingham.ac.uk": {
   "name": "University of Buckingham",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MA by Research/Professional Practice in Digital News and Media",
@@ -1987,7 +1987,7 @@
   "status": {
    "ok": true,
    "sitemaps": 2,
-   "urls": 852,
+   "urls": 850,
    "matched": 1,
    "links_found": 1,
    "kept": 1
@@ -1996,7 +1996,7 @@
  },
  "www.canterbury.ac.uk": {
   "name": "Canterbury Christ Church University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -2010,7 +2010,7 @@
  },
  "www.bradford.ac.uk": {
   "name": "University of Bradford",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Archaeology MRes",
@@ -2069,7 +2069,7 @@
  },
  "www.uclan.ac.uk": {
   "name": "University of Central Lancashire",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MSc by Research (Astrophysics) Postgraduate Research",
@@ -2318,7 +2318,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 4504,
+   "urls": 4509,
    "matched": 12,
    "links_found": 0,
    "kept": 11
@@ -2327,7 +2327,7 @@
  },
  "www.bristol.ac.uk": {
   "name": "University of Bristol",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MRes Education",
@@ -2416,21 +2416,87 @@
     "fees_covered": false,
     "location": "",
     "source": "University website"
+   },
+   {
+    "title": "Programme Director - Cabot Institute Masters by Research",
+    "url": "https://www.bristol.ac.uk/cabot/contact-us/programme-director-masters-by-research/",
+    "university": "University of Bristol",
+    "department": "Cabot Institute for the Environment",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MRes Natural Hazards past projects",
+    "url": "https://www.bristol.ac.uk/earthsciences/archive---courses--programmes-old-pages/mres-hazards-pastprojects.html",
+    "university": "University of Bristol",
+    "department": "School of Earth Sciences",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Postgraduate research | Centre for Innovation and Entrepreneurship | University of Bristol",
+    "url": "https://www.bristol.ac.uk/innovation/mphil-phd/",
+    "university": "University of Bristol",
+    "department": "Centre for Innovation and Entrepreneurship",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
    }
   ],
   "status": {
    "ok": true,
-   "sitemaps": 3,
-   "urls": 1744,
-   "matched": 4,
+   "sitemaps": 4,
+   "urls": 45605,
+   "matched": 12,
    "links_found": 0,
-   "kept": 4
+   "kept": 7
   },
   "v": 3
  },
  "www.cranfield.ac.uk": {
   "name": "Cranfield University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MSc by Research in Aerospace",
@@ -2568,7 +2634,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 6135,
+   "urls": 6138,
    "matched": 7,
    "links_found": 0,
    "kept": 6
@@ -2577,7 +2643,7 @@
  },
  "www.durham.ac.uk": {
   "name": "Durham University",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -2589,7 +2655,7 @@
  },
  "www.postgraduate.study.cam.ac.uk": {
   "name": "University of Cambridge",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Master of Philosophy (MPhil)",
@@ -2626,7 +2692,7 @@
  },
  "uel.ac.uk": {
   "name": "University of East London",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -2638,7 +2704,7 @@
  },
  "www.chester.ac.uk": {
   "name": "University of Chester",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Gender Studies MRes",
@@ -2842,7 +2908,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 3964,
+   "urls": 3955,
    "matched": 12,
    "links_found": 3,
    "kept": 9
@@ -2851,7 +2917,7 @@
  },
  "www.chi.ac.uk": {
   "name": "University of Chichester",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MRes Sport, Exercise and Health (Named Routes)",
@@ -3144,7 +3210,7 @@
   "status": {
    "ok": true,
    "sitemaps": 5,
-   "urls": 849,
+   "urls": 850,
    "matched": 15,
    "links_found": 13,
    "kept": 13
@@ -3153,12 +3219,12 @@
  },
  "www.coventry.ac.uk": {
   "name": "Coventry University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 13,
-   "urls": 5519,
+   "urls": 5517,
    "matched": 3,
    "links_found": 0,
    "kept": 0
@@ -3167,7 +3233,7 @@
  },
  "www.falmouth.ac.uk": {
   "name": "Falmouth University",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3179,7 +3245,7 @@
  },
  "www.uea.ac.uk": {
   "name": "University of East Anglia",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Master's by Research in Mathematics (MSc (Res))",
@@ -3326,7 +3392,7 @@
  },
  "www.glos.ac.uk": {
   "name": "University of Gloucestershire",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3338,7 +3404,7 @@
  },
  "www.dmu.ac.uk": {
   "name": "De Montfort University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Design research degree MPhil/PhD",
@@ -3390,7 +3456,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 13230,
+   "urls": 13233,
    "matched": 4,
    "links_found": 0,
    "kept": 2
@@ -3399,7 +3465,7 @@
  },
  "www.essex.ac.uk": {
   "name": "University of Essex",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3411,7 +3477,7 @@
  },
  "www.herts.ac.uk": {
   "name": "University of Hertfordshire",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3423,7 +3489,7 @@
  },
  "www.uca.ac.uk": {
   "name": "University for the Creative Arts",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -3437,12 +3503,12 @@
  },
  "www.cumbria.ac.uk": {
   "name": "University of Cumbria",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 1907,
+   "urls": 1908,
    "matched": 1,
    "links_found": 0,
    "kept": 0
@@ -3451,7 +3517,7 @@
  },
  "www.exeter.ac.uk": {
   "name": "University of Exeter",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MRes Advanced Biological Sciences",
@@ -3601,7 +3667,7 @@
  },
  "www.derby.ac.uk": {
   "name": "University of Derby",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Molecular Medicine MRes - Biomedical Science - University of Derby",
@@ -3827,7 +3893,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 8586,
+   "urls": 8592,
    "matched": 23,
    "links_found": 0,
    "kept": 10
@@ -3836,7 +3902,7 @@
  },
  "www.icr.ac.uk": {
   "name": "Institute of Cancer Research",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3848,7 +3914,7 @@
  },
  "www.hull.ac.uk": {
   "name": "University of Hull",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "NEBOSH MSc/MRes Environmental Management",
@@ -3919,17 +3985,17 @@
   ],
   "status": {
    "ok": true,
-   "sitemaps": 0,
-   "urls": 0,
+   "sitemaps": 1,
+   "urls": 2449,
    "matched": 3,
-   "links_found": 3,
+   "links_found": 0,
    "kept": 3
   },
   "v": 3
  },
  "www.hud.ac.uk": {
   "name": "University of Huddersfield",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3941,7 +4007,7 @@
  },
  "www.harper-adams.ac.uk": {
   "name": "Harper Adams University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -3955,7 +4021,7 @@
  },
  "www.gre.ac.uk": {
   "name": "University of Greenwich",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Education and Training, MPhil/PhD",
@@ -4084,7 +4150,7 @@
  },
  "www.kingston.ac.uk": {
   "name": "Kingston University",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4096,7 +4162,7 @@
  },
  "www.keele.ac.uk": {
   "name": "Keele University",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4108,7 +4174,7 @@
  },
  "le.ac.uk": {
   "name": "University of Leicester",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4120,7 +4186,7 @@
  },
  "www.leeds.ac.uk courses.leeds.ac.uk": {
   "name": "University of Leeds",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Climate and Atmospheric Science MRes",
@@ -4223,7 +4289,7 @@
  },
  "www.gold.ac.uk": {
   "name": "Goldsmiths, University of London",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MPhil/PhD Management",
@@ -5196,7 +5262,7 @@
  },
  "www.ljmu.ac.uk": {
   "name": "Liverpool John Moores University",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -5208,12 +5274,12 @@
  },
  "www.lincoln.ac.uk": {
   "name": "University of Lincoln",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 1256,
+   "urls": 1255,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -5222,7 +5288,7 @@
  },
  "www.imperial.ac.uk": {
   "name": "Imperial College London",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MRes Neurotechnology",
@@ -5558,7 +5624,7 @@
   "status": {
    "ok": true,
    "sitemaps": 2,
-   "urls": 17320,
+   "urls": 17322,
    "matched": 56,
    "links_found": 1,
    "kept": 15
@@ -5567,7 +5633,7 @@
  },
  "www.leedsbeckett.ac.uk": {
   "name": "Leeds Beckett University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Carnegie School of Sport Fees Funded Masters by Research (MRes) A qualitative exploration of the factors that determine progression from Phase III to Phase IV cardiac rehabilitation among underrepresented groups | Leeds Beckett University",
@@ -5991,7 +6057,7 @@
   "status": {
    "ok": true,
    "sitemaps": 4,
-   "urls": 15359,
+   "urls": 15364,
    "matched": 21,
    "links_found": 0,
    "kept": 19
@@ -6000,7 +6066,7 @@
  },
  "www.edgehill.ac.uk": {
   "name": "Edge Hill University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Creating Active Schools: Pennine Lancashire (CAS:PL) MRes Studentship",
@@ -6072,7 +6138,7 @@
   "status": {
    "ok": true,
    "sitemaps": 37,
-   "urls": 7905,
+   "urls": 7913,
    "matched": 6,
    "links_found": 1,
    "kept": 3
@@ -6081,7 +6147,7 @@
  },
  "www.lancaster.ac.uk": {
   "name": "Lancaster University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MRes Programme Content",
@@ -6725,7 +6791,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 4891,
+   "urls": 4890,
    "matched": 41,
    "links_found": 0,
    "kept": 29
@@ -6734,7 +6800,7 @@
  },
  "www.lsbu.ac.uk": {
   "name": "London South Bank University",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -6746,7 +6812,7 @@
  },
  "www.lstmed.ac.uk": {
   "name": "Liverpool School of Tropical Medicine",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MRes Tropical Health and Infectious Disease Research",
@@ -6783,7 +6849,7 @@
  },
  "www.liverpool.ac.uk": {
   "name": "University of Liverpool",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -6795,7 +6861,7 @@
  },
  "www.londonmet.ac.uk": {
   "name": "London Metropolitan University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Master of Philosophy MPhil",
@@ -6845,7 +6911,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 8200,
+   "urls": 8201,
    "matched": 3,
    "links_found": 0,
    "kept": 2
@@ -6854,7 +6920,7 @@
  },
  "www.lshtm.ac.uk": {
   "name": "London School of Hygiene & Tropical Medicine",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -6866,12 +6932,12 @@
  },
  "www.kent.ac.uk": {
   "name": "University of Kent",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 60,
-   "urls": 940,
+   "urls": 932,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -6880,7 +6946,7 @@
  },
  "www.lboro.ac.uk": {
   "name": "Loughborough University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Doctoral Researchers: Changing from PhD to MPhil",
@@ -6909,7 +6975,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 31197,
+   "urls": 28452,
    "matched": 4,
    "links_found": 0,
    "kept": 1
@@ -6918,7 +6984,7 @@
  },
  "www.mdx.ac.uk": {
   "name": "Middlesex University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Oncology MSc by Research",
@@ -7012,7 +7078,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2540,
+   "urls": 2541,
    "matched": 6,
    "links_found": 0,
    "kept": 4
@@ -7021,7 +7087,7 @@
  },
  "www.manchester.ac.uk": {
   "name": "University of Manchester",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "PhD/MPhil projects database",
@@ -7059,7 +7125,7 @@
  },
  "www.ntu.ac.uk": {
   "name": "Nottingham Trent University",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -7071,7 +7137,7 @@
  },
  "www.open.ac.uk": {
   "name": "The Open University",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -7083,7 +7149,7 @@
  },
  "www.ox.ac.uk": {
   "name": "University of Oxford",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -7095,7 +7161,7 @@
  },
  "www.northumbria.ac.uk": {
   "name": "Northumbria University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "English Literature MRes 1 Year Full-Time | September Start",
@@ -7167,7 +7233,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 12424,
+   "urls": 12433,
    "matched": 7,
    "links_found": 3,
    "kept": 3
@@ -7176,12 +7242,12 @@
  },
  "www.london.edu": {
   "name": "London Business School",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 21574,
+   "urls": 21577,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -7190,7 +7256,7 @@
  },
  "www.mmu.ac.uk": {
   "name": "Manchester Metropolitan University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Regulations for postgraduate research degrees - Master of Philosophy (MPhil)",
@@ -7218,7 +7284,7 @@
   "status": {
    "ok": true,
    "sitemaps": 5,
-   "urls": 6149,
+   "urls": 6148,
    "matched": 2,
    "links_found": 0,
    "kept": 1
@@ -7227,7 +7293,7 @@
  },
  "www.northampton.ac.uk": {
   "name": "University of Northampton",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "History MPhil/PhD/PhD by Published works",
@@ -7646,7 +7712,7 @@
   "status": {
    "ok": true,
    "sitemaps": 10,
-   "urls": 1495,
+   "urls": 1496,
    "matched": 19,
    "links_found": 0,
    "kept": 18
@@ -7655,11 +7721,11 @@
  },
  "www.bath.ac.uk": {
   "name": "University of Bath",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
-    "title": "Social Sciences (Advanced Quantitative Methods) MRes",
-    "url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/mres-social-sciences-advanced-quantitative-methods-full-time/",
+    "title": "Social Sciences MRes",
+    "url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/mres-social-sciences-part-time/",
     "university": "University of Bath",
     "department": "",
     "levels": [
@@ -7680,8 +7746,8 @@
     "source": "University website"
    },
    {
-    "title": "Social Sciences MRes",
-    "url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/mres-social-sciences-part-time/",
+    "title": "Social Sciences (Advanced Quantitative Methods) MRes",
+    "url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/mres-social-sciences-advanced-quantitative-methods-full-time/",
     "university": "University of Bath",
     "department": "",
     "levels": [
@@ -8058,7 +8124,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 22711,
+   "urls": 22716,
    "matched": 256,
    "links_found": 0,
    "kept": 18
@@ -8067,7 +8133,7 @@
  },
  "www.lse.ac.uk": {
   "name": "London School of Economics",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MPhil/PhD Computational Social Science",
@@ -8887,7 +8953,7 @@
  },
  "www.nottingham.ac.uk": {
   "name": "University of Nottingham",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Supplementary regulations for the Degree of Master of Research (MRes) in the School of Biosciences",
@@ -9158,7 +9224,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 19431,
+   "urls": 19421,
    "matched": 13,
    "links_found": 0,
    "kept": 12
@@ -9167,7 +9233,7 @@
  },
  "www.rvc.ac.uk": {
   "name": "Royal Veterinary College",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -9179,7 +9245,7 @@
  },
  "www.plymouth.ac.uk": {
   "name": "University of Plymouth",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MRes Applied Marine Science",
@@ -9493,7 +9559,7 @@
   "status": {
    "ok": true,
    "sitemaps": 9,
-   "urls": 9192,
+   "urls": 9194,
    "matched": 14,
    "links_found": 0,
    "kept": 14
@@ -9502,7 +9568,7 @@
  },
  "www.port.ac.uk": {
   "name": "University of Portsmouth",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MPhil (Master of Philosophy)",
@@ -9596,7 +9662,7 @@
   "status": {
    "ok": true,
    "sitemaps": 5,
-   "urls": 7773,
+   "urls": 7782,
    "matched": 7,
    "links_found": 0,
    "kept": 4
@@ -9605,7 +9671,7 @@
  },
  "www.brookes.ac.uk": {
   "name": "Oxford Brookes University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Masters by Research MSc by Research Studentship: Detection and Analysis of Advanced Phishing Attacks (DAAPA)",
@@ -9633,7 +9699,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 1950,
+   "urls": 1938,
    "matched": 1,
    "links_found": 0,
    "kept": 1
@@ -9642,7 +9708,7 @@
  },
  "www.royalholloway.ac.uk": {
   "name": "Royal Holloway, University of London",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Biological Sciences",
@@ -9868,7 +9934,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 8946,
+   "urls": 8962,
    "matched": 11,
    "links_found": 6,
    "kept": 10
@@ -9877,7 +9943,7 @@
  },
  "www.roehampton.ac.uk": {
   "name": "Roehampton University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Choreography and Performance (MRes)",
@@ -9914,12 +9980,12 @@
  },
  "www.salford.ac.uk": {
   "name": "University of Salford",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 5,
-   "urls": 6861,
+   "urls": 6872,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -9928,7 +9994,7 @@
  },
  "www.ncl.ac.uk": {
   "name": "Newcastle University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Ageing and Health, MRes",
@@ -10727,6 +10793,29 @@
    {
     "title": "Education MPhil, PhD",
     "url": "https://www.ncl.ac.uk/postgraduate/degrees/8327f/",
+    "university": "Newcastle University",
+    "department": "",
+    "levels": [
+     "MPhil",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Electrical and Electronic Engineering MPhil, PhD",
+    "url": "https://www.ncl.ac.uk/postgraduate/degrees/8060f-24/",
     "university": "Newcastle University",
     "department": "",
     "levels": [
@@ -11888,15 +11977,15 @@
    "ok": true,
    "sitemaps": 1,
    "urls": 192,
-   "matched": 87,
-   "links_found": 87,
-   "kept": 86
+   "matched": 88,
+   "links_found": 88,
+   "kept": 87
   },
   "v": 3
  },
  "www.rca.ac.uk": {
   "name": "Royal College of Art",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Architecture MPhil/PhD",
@@ -12162,12 +12251,12 @@
  },
  "www.sheffield.ac.uk": {
   "name": "University of Sheffield",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 27422,
+   "urls": 27432,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -12176,12 +12265,12 @@
  },
  "www.stmarys.ac.uk": {
   "name": "St Mary's University, Twickenham",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2950,
+   "urls": 2952,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -12190,7 +12279,7 @@
  },
  "www.shu.ac.uk": {
   "name": "Sheffield Hallam University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MPhil Sport and Physical Activity Full-time 2026",
@@ -13098,7 +13187,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 7895,
+   "urls": 7900,
    "matched": 63,
    "links_found": 0,
    "kept": 41
@@ -13107,7 +13196,7 @@
  },
  "www.southampton.ac.uk": {
   "name": "University of Southampton",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Economics (MRes)",
@@ -13335,7 +13424,7 @@
   "status": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 77730,
+   "urls": 77711,
    "matched": 16,
    "links_found": 10,
    "kept": 10
@@ -13344,7 +13433,7 @@
  },
  "www.soas.ac.uk": {
   "name": "SOAS University of London",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MPhil/PhD in African Languages and Cultures",
@@ -13953,12 +14042,12 @@
  },
  "www.solent.ac.uk": {
   "name": "Solent University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 3519,
+   "urls": 3514,
    "matched": 1,
    "links_found": 1,
    "kept": 0
@@ -13967,12 +14056,12 @@
  },
  "www.uos.ac.uk": {
   "name": "University of Suffolk",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2207,
+   "urls": 2206,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -13981,7 +14070,7 @@
  },
  "www.arts.ac.uk": {
   "name": "University of the Arts London",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -13993,7 +14082,7 @@
  },
  "www.staffs.ac.uk": {
   "name": "Staffordshire University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Evidence Based Practice (Criminology) MRes - University of Staffordshire",
@@ -14118,7 +14207,7 @@
  },
  "www.sunderland.ac.uk": {
   "name": "University of Sunderland",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MPhil Master of Philosophy Full-time",
@@ -14146,7 +14235,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2296,
+   "urls": 2321,
    "matched": 1,
    "links_found": 1,
    "kept": 1
@@ -14155,7 +14244,7 @@
  },
  "www.qmul.ac.uk": {
   "name": "Queen Mary University of London",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "What's special about MRes",
@@ -15812,7 +15901,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 43464,
+   "urls": 43473,
    "matched": 109,
    "links_found": 0,
    "kept": 75
@@ -15821,12 +15910,12 @@
  },
  "www.reading.ac.uk": {
   "name": "University of Reading",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 12,
-   "urls": 788,
+   "urls": 787,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -15835,7 +15924,7 @@
  },
  "www.surrey.ac.uk": {
   "name": "University of Surrey",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Economics MRes — 2027 entry",
@@ -15872,7 +15961,7 @@
  },
  "www.tees.ac.uk": {
   "name": "Teesside University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Social Sciences and Socio-Legal Studies (Online) MRes",
@@ -15931,7 +16020,7 @@
  },
  "www.sussex.ac.uk": {
   "name": "University of Sussex",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Animal Behaviour MRes",
@@ -16056,7 +16145,7 @@
  },
  "www.wlv.ac.uk": {
   "name": "University of Wolverhampton",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MPhil Postgraduate Research in Biological Sciences (Master of Philosophy)",
@@ -16348,7 +16437,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 5702,
+   "urls": 5703,
    "matched": 13,
    "links_found": 0,
    "kept": 13
@@ -16357,12 +16446,12 @@
  },
  "www.kcl.ac.uk": {
   "name": "King's College London",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 12,
-   "urls": 30245,
+   "urls": 30268,
    "matched": 232,
    "links_found": 0,
    "kept": 0
@@ -16371,12 +16460,12 @@
  },
  "www.uwl.ac.uk": {
   "name": "University of West London",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 2545,
+   "urls": 2546,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -16385,7 +16474,7 @@
  },
  "www.uwe.ac.uk": {
   "name": "University of the West of England",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "View our research master's degrees",
@@ -16413,7 +16502,7 @@
   "status": {
    "ok": true,
    "sitemaps": 2,
-   "urls": 4409,
+   "urls": 4413,
    "matched": 1,
    "links_found": 1,
    "kept": 1
@@ -16422,7 +16511,7 @@
  },
  "www.dundee.ac.uk": {
   "name": "University of Dundee",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -16434,7 +16523,7 @@
  },
  "www.winchester.ac.uk": {
   "name": "University of Winchester",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MRes Health Science - University of Winchester",
@@ -16471,7 +16560,7 @@
  },
  "www.westminster.ac.uk": {
   "name": "University of Westminster",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "(SLS1) Investigation of the role of RNA binding protein ZFP36L1 in breast cancer",
@@ -16543,7 +16632,7 @@
   "status": {
    "ok": true,
    "sitemaps": 6,
-   "urls": 9361,
+   "urls": 9376,
    "matched": 22,
    "links_found": 0,
    "kept": 3
@@ -16552,7 +16641,7 @@
  },
  "www.yorksj.ac.uk": {
   "name": "York St John University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Artistic Practice MRes",
@@ -16831,7 +16920,7 @@
  },
  "www.gcu.ac.uk": {
   "name": "Glasgow Caledonian University",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -16843,7 +16932,7 @@
  },
  "www.napier.ac.uk": {
   "name": "Edinburgh Napier University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -16857,7 +16946,7 @@
  },
  "www.abertay.ac.uk": {
   "name": "Abertay University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -16871,7 +16960,7 @@
  },
  "www.york.ac.uk": {
   "name": "University of York",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MSc Chemistry (by research)",
@@ -16930,7 +17019,7 @@
  },
  "www.worcester.ac.uk": {
   "name": "University of Worcester",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Entry qualifications for MPhil and PhD",
@@ -17526,7 +17615,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 1567,
+   "urls": 1571,
    "matched": 34,
    "links_found": 29,
    "kept": 26
@@ -17535,7 +17624,7 @@
  },
  "www.abdn.ac.uk": {
   "name": "University of Aberdeen",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Psychology ( MRes )",
@@ -17572,7 +17661,7 @@
  },
  "www.ed.ac.uk study.ed.ac.uk": {
   "name": "University of Edinburgh",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -17586,12 +17675,12 @@
  },
  "www.hw.ac.uk": {
   "name": "Heriot-Watt University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 5975,
+   "urls": 5977,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -17600,7 +17689,7 @@
  },
  "www.qmu.ac.uk": {
   "name": "Queen Margaret University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "QMU PhD and MPhil Regulations",
@@ -17652,7 +17741,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 4369,
+   "urls": 4333,
    "matched": 5,
    "links_found": 0,
    "kept": 2
@@ -17661,7 +17750,7 @@
  },
  "www.st-andrews.ac.uk": {
   "name": "University of St Andrews",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MPhil in Art History",
@@ -17875,7 +17964,7 @@
  },
  "www.uhi.ac.uk": {
   "name": "University of the Highlands and Islands",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -17889,7 +17978,7 @@
  },
  "www.cardiff.ac.uk": {
   "name": "Cardiff University",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -17901,7 +17990,7 @@
  },
  "www.rgu.ac.uk": {
   "name": "Robert Gordon University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MRes | PhD Professional Doctorate | RGU | Courses | RGU",
@@ -17930,7 +18019,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 1121,
+   "urls": 1123,
    "matched": 3,
    "links_found": 2,
    "kept": 1
@@ -17939,66 +18028,21 @@
  },
  "www.stir.ac.uk": {
   "name": "University of Stirling",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
-  "items": [
-   {
-    "title": "MRes Publishing Studies",
-    "url": "https://www.stir.ac.uk/courses/pg-taught/publishing-studies-mres/",
-    "university": "University of Stirling",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Human Rights",
-    "url": "https://www.stir.ac.uk/courses/postgraduate-research-degrees/mphil-human-rights/",
-    "university": "University of Stirling",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-01",
-    "dependants": "likely",
-    "fee_home": 5238,
-    "fee_intl": 21500,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   }
-  ],
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
+  "items": [],
   "status": {
    "ok": true,
-   "sitemaps": 6,
-   "urls": 19278,
-   "matched": 3,
+   "sitemaps": 0,
+   "urls": 0,
+   "matched": 1,
    "links_found": 1,
-   "kept": 2
+   "kept": 0
   },
   "v": 3
  },
  "www.uws.ac.uk": {
   "name": "University of the West of Scotland",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "different types of research degrees (MRes, MPhil, PhD, DBA, DProf) that we offer",
@@ -18037,7 +18081,7 @@
  },
  "www.southwales.ac.uk": {
   "name": "University of South Wales",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18049,7 +18093,7 @@
  },
  "www.bangor.ac.uk": {
   "name": "Bangor University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -18063,7 +18107,7 @@
  },
  "www.qub.ac.uk": {
   "name": "Queen's University Belfast",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18075,7 +18119,7 @@
  },
  "www.ulster.ac.uk": {
   "name": "Ulster University",
-  "last_crawl": "2026-12-16T06:59:43.521601+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18087,7 +18131,7 @@
  },
  "www.strath.ac.uk": {
   "name": "University of Strathclyde",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MRes Mathematical Sciences",
@@ -18306,7 +18350,7 @@
  },
  "www.cardiffmet.ac.uk": {
   "name": "Cardiff Metropolitan University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Management - Master by Research (MRes)",
@@ -18488,7 +18532,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2532,
+   "urls": 2534,
    "matched": 16,
    "links_found": 0,
    "kept": 8
@@ -18497,7 +18541,7 @@
  },
  "www.gla.ac.uk": {
   "name": "University of Glasgow",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "American Studies PhD/MLitt (Research)/MPhil (Research)/MRes",
@@ -19584,7 +19628,7 @@
  },
  "warwick.ac.uk": {
   "name": "University of Warwick",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Adult Education and Lifelong Learning (MPhil/PhD)",
@@ -20934,7 +20978,7 @@
  },
  "www.aber.ac.uk": {
   "name": "Aberystwyth University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Aberystwyth University - Accounting N4430 MPhil",
@@ -21631,7 +21675,7 @@
  },
  "wrexham.ac.uk": {
   "name": "Wrexham University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "MRes Applied Biomedical Sciences Research",
@@ -21690,7 +21734,7 @@
  },
  "www.swansea.ac.uk": {
   "name": "Swansea University",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Aerospace Engineering, Ph.D. / Ph.D. Distance Learning / M.Phil.",
@@ -24230,7 +24274,7 @@
  },
  "www.ucl.ac.uk": {
   "name": "University College London",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Linguistics MPhil",
@@ -27219,28 +27263,6 @@
     "source": "University website"
    },
    {
-    "title": "Urban Sustainability and Resilience MRes",
-    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/urban-sustainability-and-resilience-mres",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": 39800,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
     "title": "Clinical Neuroscience (Neuromuscular Disease) MRes",
     "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/clinical-neuroscience-neuromuscular-disease-mres",
     "university": "University College London",
@@ -27615,28 +27637,6 @@
     "source": "University website"
    },
    {
-    "title": "Urban Spatial Science MRes",
-    "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/urban-spatial-science-mres-2026",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "unlikely",
-    "fee_home": null,
-    "fee_intl": 39200,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
     "title": "Telecommunications MRes",
     "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/telecommunications-mres",
     "university": "University College London",
@@ -27721,6 +27721,50 @@
     "dependants": "likely",
     "fee_home": null,
     "fee_intl": 34700,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Urban Sustainability and Resilience MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/urban-sustainability-and-resilience-mres",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": 39800,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Artificial Intelligence for Biosciences MRes",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/artificial-intelligence-biosciences-mres",
+    "university": "University College London",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
     "fee_v": 2,
     "fees_covered": false,
     "location": "",
@@ -28153,8 +28197,8 @@
   "status": {
    "ok": true,
    "sitemaps": 60,
-   "urls": 30469,
-   "matched": 241,
+   "urls": 30468,
+   "matched": 240,
    "links_found": 18,
    "kept": 172
   },
@@ -28162,7 +28206,7 @@
  },
  "www.uwtsd.ac.uk": {
   "name": "University of Wales Trinity Saint David",
-  "last_crawl": "2026-12-15T12:44:56.023420+00:00",
+  "last_crawl": "2026-12-16T18:58:06.045102+00:00",
   "items": [
    {
     "title": "Master of Philosophy: Full-time",
@@ -28190,7 +28234,7 @@
   "status": {
    "ok": true,
    "sitemaps": 4,
-   "urls": 5642,
+   "urls": 5644,
    "matched": 1,
    "links_found": 0,
    "kept": 1

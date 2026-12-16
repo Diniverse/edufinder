@@ -1678,7 +1678,7 @@
  },
  "https://www.bristol.ac.uk/biochemistry-biomedical/postgraduate-research/msc-by-research-projects/": {
   "skip": true,
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-16",
   "_v": 3
  },
  "https://www.birmingham.ac.uk/study/postgraduate/subjects/sexuality-and-gender-courses/sexuality-and-gender-studies-mres": {
@@ -1750,7 +1750,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-16",
   "_v": 3
  },
  "https://www.birmingham.ac.uk/study/postgraduate/subjects/sport-and-exercise-sciences-courses/exercise-and-sport-sciences-mres": {
@@ -1875,7 +1875,7 @@
  },
  "https://www.bristol.ac.uk/chemistry/postgraduate/pg-vacancies/msc-by-research/": {
   "skip": true,
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-16",
   "_v": 3
  },
  "https://www.bbk.ac.uk/courses/postgraduate/structural-biology": {
@@ -2043,7 +2043,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-16",
   "_v": 3
  },
  "https://www.brunel.ac.uk/study/courses/environmental-management-mres": {
@@ -2091,7 +2091,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-16",
   "_v": 3
  },
  "https://www.birmingham.ac.uk/study/postgraduate/subjects/geography-earth-and-environmental-sciences-courses/environmental-and-biological-nanoscience-mres": {
@@ -33179,17 +33179,17 @@
  },
  "https://www.bristol.ac.uk/earthsciences/archive---courses--programmes-old-pages/mres-hazards-alumni.html": {
   "skip": true,
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-16",
   "_v": 3
  },
  "https://www.bristol.ac.uk/medical-school/postgraduate-research-programmes/population-health-sciences/postgraduate-research-projects-masters-by-research/": {
   "skip": true,
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-16",
   "_v": 3
  },
  "https://www.bristol.ac.uk/physics/research/astrophysics/postgrad/msc-by-research/": {
   "skip": true,
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-16",
   "_v": 3
  },
  "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mphil-biomolecular-sciences-research-centre/part-time/2027": {
@@ -35832,6 +35832,55 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-14",
+  "_v": 3
+ },
+ "https://www.ncl.ac.uk/postgraduate/degrees/8060f-24/": {
+  "title": "Electrical and Electronic Engineering MPhil, PhD",
+  "url": "https://www.ncl.ac.uk/postgraduate/degrees/8060f-24/",
+  "university": "Newcastle University",
+  "department": "",
+  "levels": [
+   "MPhil",
+   "PhD"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "",
+  "dependants": "likely",
+  "fee_home": null,
+  "fee_intl": null,
+  "fee_v": 2,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-12-16",
+  "_v": 3
+ },
+ "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/artificial-intelligence-biosciences-mres": {
+  "title": "Artificial Intelligence for Biosciences MRes",
+  "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/artificial-intelligence-biosciences-mres",
+  "university": "University College London",
+  "department": "",
+  "levels": [
+   "MRes"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "",
+  "dependants": "",
+  "fee_home": null,
+  "fee_intl": null,
+  "fee_v": 2,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-12-16",
   "_v": 3
  }
 }
