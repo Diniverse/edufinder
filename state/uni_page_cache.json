@@ -35129,7 +35129,7 @@
  },
  "https://aub.ac.uk/apply/research": {
   "skip": true,
-  "_checked": "2026-12-01",
+  "_checked": "2026-12-17",
   "_v": 3
  },
  "https://www.rgu.ac.uk/study/courses//pgcert-pgdip-mres-phd-professional-doctorate": {
@@ -35178,7 +35178,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-12-02",
+  "_checked": "2026-12-17",
   "_v": 3
  },
  "https://lstmed.ac.uk/course/mres-tropical-health-and-infectious-disease-research/": {
@@ -35202,7 +35202,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-12-02",
+  "_checked": "2026-12-17",
   "_v": 3
  },
  "https://www.gla.ac.uk/postgraduate/research/psychology/": {
@@ -35881,6 +35881,46 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-16",
+  "_v": 3
+ },
+ "https://www.westminster.ac.uk/study/postgraduate/research-degrees/studentships/mphil-phd-studentships-in-the-school-of-social-sciences-2027": {
+  "title": "MPhil/PhD studentships in the School of Social Sciences (2027)",
+  "url": "https://www.westminster.ac.uk/study/postgraduate/research-degrees/studentships/mphil-phd-studentships-in-the-school-of-social-sciences-2027",
+  "university": "University of Westminster",
+  "department": "",
+  "levels": [
+   "MPhil",
+   "PhD"
+  ],
+  "kind": "studentship",
+  "funded": true,
+  "stipend": "",
+  "deadline": "2027-02-26",
+  "posted": "",
+  "start": "2027-04",
+  "dependants": "likely",
+  "fee_home": null,
+  "fee_intl": null,
+  "fee_v": 2,
+  "fees_covered": true,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-12-17",
+  "_v": 3
+ },
+ "https://www.ucl.ac.uk/arts-humanities/ssees/study-us/graduate-taught-ma-and-mres/imess-international-masters-economy-state-and-society/imess-fees-and-funding/other-sources-funding": {
+  "skip": true,
+  "_checked": "2026-12-17",
+  "_v": 3
+ },
+ "https://www.ucl.ac.uk/arts-humanities/ssees/study-us/graduate-taught-ma-and-mres/graduate-career-destinations": {
+  "skip": true,
+  "_checked": "2026-12-17",
+  "_v": 3
+ },
+ "https://www.ucl.ac.uk/arts-humanities/ssees/study-us/graduate-taught-ma-and-mres/imess-international-masters-economy-state-and-society/imess-dissertation": {
+  "skip": true,
+  "_checked": "2026-12-17",
   "_v": 3
  }
 }
