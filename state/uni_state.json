@@ -1,7 +1,7 @@
 {
  "www.beds.ac.uk": {
   "name": "University of Bedfordshire",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -13,7 +13,7 @@
  },
  "www.aston.ac.uk": {
   "name": "Aston University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Biosciences MRes",
@@ -116,7 +116,7 @@
  },
  "www.bournemouth.ac.uk": {
   "name": "Bournemouth University",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -128,12 +128,12 @@
  },
  "www.aru.ac.uk": {
   "name": "Anglia Ruskin University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 8263,
+   "urls": 8269,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -142,12 +142,12 @@
  },
  "www.bathspa.ac.uk": {
   "name": "Bath Spa University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 4197,
+   "urls": 4195,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -156,7 +156,7 @@
  },
  "www.bcu.ac.uk": {
   "name": "Birmingham City University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Masters by Research in Built Environment - MRes",
@@ -357,28 +357,6 @@
     "source": "University website"
    },
    {
-    "title": "Creative Arts MRes",
-    "url": "https://www.bcu.ac.uk/student-info/welcome/creative-arts-mres",
-    "university": "Birmingham City University",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
     "title": "Health and Life Sciences MRes",
     "url": "https://www.bcu.ac.uk/student-info/welcome/health-and-life-sciences-mres",
     "university": "Birmingham City University",
@@ -426,16 +404,16 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 19508,
-   "matched": 17,
+   "urls": 19507,
+   "matched": 16,
    "links_found": 0,
-   "kept": 12
+   "kept": 11
   },
   "v": 3
  },
  "www.bolton.ac.uk": {
   "name": "University of Bolton",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -449,7 +427,7 @@
  },
  "www.bbk.ac.uk": {
   "name": "Birkbeck, University of London",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Bioinformatics, MSc, MRes",
@@ -772,11 +750,33 @@
  },
  "www.birmingham.ac.uk": {
   "name": "University of Birmingham",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
-    "title": "Molecular and Cellular Biology MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-and-cellular-biology-mres",
+    "title": "Railway Systems Integration MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/railway-engineering-courses/railway-systems-integration-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Sexuality and Gender Studies MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sexuality-and-gender-courses/sexuality-and-gender-studies-mres",
     "university": "University of Birmingham",
     "department": "",
     "levels": [
@@ -789,7 +789,7 @@
     "posted": "",
     "start": "2027-09",
     "dependants": "",
-    "fee_home": 8220,
+    "fee_home": null,
     "fee_intl": null,
     "fee_v": 2,
     "fees_covered": false,
@@ -797,8 +797,8 @@
     "source": "University website"
    },
    {
-    "title": "Molecular Mechanistic Toxicology MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-mechanistic-toxicology-mres",
+    "title": "Exercise and Sport Sciences MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sport-and-exercise-sciences-courses/exercise-and-sport-sciences-mres",
     "university": "University of Birmingham",
     "department": "",
     "levels": [
@@ -810,72 +810,6 @@
     "deadline": "",
     "posted": "",
     "start": "2027-09",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Chemical Engineering Science MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/chemical-engineering-science-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Hydrogen, Fuel Cells and their Applications MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/hydrogen-fuel-cells-applications-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Natural Computation MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/natural-computation-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
     "dependants": "",
     "fee_home": 5400,
     "fee_intl": null,
@@ -1105,6 +1039,116 @@
     "source": "University website"
    },
    {
+    "title": "Chemical Engineering Science MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/chemical-engineering-science-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Hydrogen, Fuel Cells and their Applications MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/hydrogen-fuel-cells-applications-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Natural Computation MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/natural-computation-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Molecular and Cellular Biology MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-and-cellular-biology-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 8220,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Molecular Mechanistic Toxicology MRes",
+    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/biosciences-courses/molecular-mechanistic-toxicology-mres",
+    "university": "University of Birmingham",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 5400,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
     "title": "Cultural Heritage PhD / MA by Research",
     "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/history-and-heritage-courses/cultural-heritage-ma-by-research",
     "university": "University of Birmingham",
@@ -1280,78 +1324,12 @@
     "fees_covered": false,
     "location": "",
     "source": "University website"
-   },
-   {
-    "title": "Railway Systems Integration MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/railway-engineering-courses/railway-systems-integration-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Sexuality and Gender Studies MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sexuality-and-gender-courses/sexuality-and-gender-studies-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Exercise and Sport Sciences MRes",
-    "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/sport-and-exercise-sciences-courses/exercise-and-sport-sciences-mres",
-    "university": "University of Birmingham",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 5400,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
    }
   ],
   "status": {
    "ok": true,
    "sitemaps": 8,
-   "urls": 14090,
+   "urls": 14033,
    "matched": 26,
    "links_found": 0,
    "kept": 26
@@ -1360,7 +1338,7 @@
  },
  "www.bucks.ac.uk": {
   "name": "Buckinghamshire New University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -1374,7 +1352,7 @@
  },
  "www.brunel.ac.uk": {
   "name": "Brunel University of London",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Environmental Management MRes",
@@ -1534,7 +1512,7 @@
   "status": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 10649,
+   "urls": 10715,
    "matched": 7,
    "links_found": 0,
    "kept": 7
@@ -1543,21 +1521,21 @@
  },
  "aub.ac.uk": {
   "name": "Arts University Bournemouth",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
-   "sitemaps": 26,
-   "urls": 3649,
-   "matched": 1,
-   "links_found": 1,
+   "sitemaps": 23,
+   "urls": 2649,
+   "matched": 0,
+   "links_found": 0,
    "kept": 0
   },
   "v": 3
  },
  "www.brighton.ac.uk": {
   "name": "University of Brighton",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Aquatic Environments MRes",
@@ -1947,7 +1925,7 @@
  },
  "www.citystgeorges.ac.uk": {
   "name": "City St George's, University of London",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -1959,7 +1937,7 @@
  },
  "www.buckingham.ac.uk": {
   "name": "University of Buckingham",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MA by Research/Professional Practice in Digital News and Media",
@@ -1996,12 +1974,12 @@
  },
  "www.canterbury.ac.uk": {
   "name": "Canterbury Christ Church University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 3408,
+   "urls": 3411,
    "matched": 2,
    "links_found": 0,
    "kept": 0
@@ -2010,7 +1988,7 @@
  },
  "www.bradford.ac.uk": {
   "name": "University of Bradford",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Archaeology MRes",
@@ -2060,7 +2038,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 5612,
+   "urls": 5614,
    "matched": 3,
    "links_found": 1,
    "kept": 2
@@ -2069,7 +2047,7 @@
  },
  "www.uclan.ac.uk": {
   "name": "University of Central Lancashire",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MSc by Research (Astrophysics) Postgraduate Research",
@@ -2318,7 +2296,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 4517,
+   "urls": 4526,
    "matched": 12,
    "links_found": 0,
    "kept": 11
@@ -2327,7 +2305,7 @@
  },
  "www.bristol.ac.uk": {
   "name": "University of Bristol",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Programme Director - Cabot Institute Masters by Research",
@@ -2496,7 +2474,7 @@
  },
  "www.cranfield.ac.uk": {
   "name": "Cranfield University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MSc by Research in Aerospace",
@@ -2634,7 +2612,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 6131,
+   "urls": 6133,
    "matched": 7,
    "links_found": 0,
    "kept": 6
@@ -2643,7 +2621,7 @@
  },
  "www.durham.ac.uk": {
   "name": "Durham University",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -2655,7 +2633,7 @@
  },
  "www.postgraduate.study.cam.ac.uk": {
   "name": "University of Cambridge",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Master of Philosophy (MPhil)",
@@ -2692,7 +2670,7 @@
  },
  "uel.ac.uk": {
   "name": "University of East London",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -2704,7 +2682,7 @@
  },
  "www.chester.ac.uk": {
   "name": "University of Chester",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Gender Studies MRes",
@@ -2908,7 +2886,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 3950,
+   "urls": 3941,
    "matched": 12,
    "links_found": 3,
    "kept": 9
@@ -2917,7 +2895,7 @@
  },
  "www.chi.ac.uk": {
   "name": "University of Chichester",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MRes Sport, Exercise and Health (Named Routes)",
@@ -3219,12 +3197,12 @@
  },
  "www.coventry.ac.uk": {
   "name": "Coventry University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 13,
-   "urls": 5519,
+   "urls": 5521,
    "matched": 3,
    "links_found": 0,
    "kept": 0
@@ -3233,7 +3211,7 @@
  },
  "www.falmouth.ac.uk": {
   "name": "Falmouth University",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3245,7 +3223,7 @@
  },
  "www.uea.ac.uk": {
   "name": "University of East Anglia",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Master's by Research in Mathematics (MSc (Res))",
@@ -3392,7 +3370,7 @@
  },
  "www.glos.ac.uk": {
   "name": "University of Gloucestershire",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3404,7 +3382,7 @@
  },
  "www.dmu.ac.uk": {
   "name": "De Montfort University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Design research degree MPhil/PhD",
@@ -3456,7 +3434,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 13239,
+   "urls": 13242,
    "matched": 4,
    "links_found": 0,
    "kept": 2
@@ -3465,7 +3443,7 @@
  },
  "www.essex.ac.uk": {
   "name": "University of Essex",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3477,7 +3455,7 @@
  },
  "www.herts.ac.uk": {
   "name": "University of Hertfordshire",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3489,7 +3467,7 @@
  },
  "www.uca.ac.uk": {
   "name": "University for the Creative Arts",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -3503,12 +3481,12 @@
  },
  "www.cumbria.ac.uk": {
   "name": "University of Cumbria",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 1907,
+   "urls": 1906,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -3517,7 +3495,7 @@
  },
  "www.exeter.ac.uk": {
   "name": "University of Exeter",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MRes Advanced Biological Sciences",
@@ -3667,7 +3645,7 @@
  },
  "www.derby.ac.uk": {
   "name": "University of Derby",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Molecular Medicine MRes - Biomedical Science - University of Derby",
@@ -3893,7 +3871,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 8591,
+   "urls": 8595,
    "matched": 23,
    "links_found": 0,
    "kept": 10
@@ -3902,7 +3880,7 @@
  },
  "www.icr.ac.uk": {
   "name": "Institute of Cancer Research",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -3914,7 +3892,7 @@
  },
  "www.hull.ac.uk": {
   "name": "University of Hull",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "NEBOSH MSc/MRes Environmental Management",
@@ -3986,7 +3964,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2451,
+   "urls": 2454,
    "matched": 3,
    "links_found": 0,
    "kept": 3
@@ -3995,7 +3973,7 @@
  },
  "www.hud.ac.uk": {
   "name": "University of Huddersfield",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4007,7 +3985,7 @@
  },
  "www.harper-adams.ac.uk": {
   "name": "Harper Adams University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -4021,7 +3999,7 @@
  },
  "www.gre.ac.uk": {
   "name": "University of Greenwich",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Education and Training, MPhil/PhD",
@@ -4150,7 +4128,7 @@
  },
  "www.kingston.ac.uk": {
   "name": "Kingston University",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4162,7 +4140,7 @@
  },
  "www.keele.ac.uk": {
   "name": "Keele University",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4174,7 +4152,7 @@
  },
  "le.ac.uk": {
   "name": "University of Leicester",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -4186,7 +4164,7 @@
  },
  "www.leeds.ac.uk courses.leeds.ac.uk": {
   "name": "University of Leeds",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Climate and Atmospheric Science MRes",
@@ -4289,7 +4267,7 @@
  },
  "www.gold.ac.uk": {
   "name": "Goldsmiths, University of London",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MPhil/PhD Management",
@@ -5253,7 +5231,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 6214,
+   "urls": 6217,
    "matched": 47,
    "links_found": 4,
    "kept": 42
@@ -5262,7 +5240,7 @@
  },
  "www.ljmu.ac.uk": {
   "name": "Liverpool John Moores University",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -5274,7 +5252,7 @@
  },
  "www.lincoln.ac.uk": {
   "name": "University of Lincoln",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -5288,7 +5266,7 @@
  },
  "www.imperial.ac.uk": {
   "name": "Imperial College London",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MRes Neurotechnology",
@@ -5624,7 +5602,7 @@
   "status": {
    "ok": true,
    "sitemaps": 2,
-   "urls": 17326,
+   "urls": 17331,
    "matched": 56,
    "links_found": 1,
    "kept": 15
@@ -5633,7 +5611,7 @@
  },
  "www.leedsbeckett.ac.uk": {
   "name": "Leeds Beckett University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Carnegie School of Sport Fees Funded Masters by Research (MRes) A qualitative exploration of the factors that determine progression from Phase III to Phase IV cardiac rehabilitation among underrepresented groups | Leeds Beckett University",
@@ -6066,7 +6044,7 @@
  },
  "www.edgehill.ac.uk": {
   "name": "Edge Hill University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Creating Active Schools: Pennine Lancashire (CAS:PL) MRes Studentship",
@@ -6147,7 +6125,7 @@
  },
  "www.lancaster.ac.uk": {
   "name": "Lancaster University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MRes Programme Content",
@@ -6791,7 +6769,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 4893,
+   "urls": 4891,
    "matched": 41,
    "links_found": 0,
    "kept": 29
@@ -6800,7 +6778,7 @@
  },
  "www.lsbu.ac.uk": {
   "name": "London South Bank University",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -6812,7 +6790,7 @@
  },
  "www.lstmed.ac.uk": {
   "name": "Liverpool School of Tropical Medicine",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MRes Tropical Health and Infectious Disease Research",
@@ -6840,7 +6818,7 @@
   "status": {
    "ok": true,
    "sitemaps": 5,
-   "urls": 340,
+   "urls": 341,
    "matched": 2,
    "links_found": 2,
    "kept": 1
@@ -6849,7 +6827,7 @@
  },
  "www.liverpool.ac.uk": {
   "name": "University of Liverpool",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -6861,7 +6839,7 @@
  },
  "www.londonmet.ac.uk": {
   "name": "London Metropolitan University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Master of Philosophy MPhil",
@@ -6911,7 +6889,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 8203,
+   "urls": 8204,
    "matched": 3,
    "links_found": 0,
    "kept": 2
@@ -6920,7 +6898,7 @@
  },
  "www.lshtm.ac.uk": {
   "name": "London School of Hygiene & Tropical Medicine",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -6932,7 +6910,7 @@
  },
  "www.kent.ac.uk": {
   "name": "University of Kent",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -6946,7 +6924,7 @@
  },
  "www.lboro.ac.uk": {
   "name": "Loughborough University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Doctoral Researchers: Changing from PhD to MPhil",
@@ -6975,7 +6953,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 28351,
+   "urls": 27837,
    "matched": 4,
    "links_found": 0,
    "kept": 1
@@ -6984,7 +6962,7 @@
  },
  "www.mdx.ac.uk": {
   "name": "Middlesex University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Oncology MSc by Research",
@@ -7078,7 +7056,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2543,
+   "urls": 2544,
    "matched": 6,
    "links_found": 0,
    "kept": 4
@@ -7087,7 +7065,7 @@
  },
  "www.manchester.ac.uk": {
   "name": "University of Manchester",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "PhD/MPhil projects database",
@@ -7125,7 +7103,7 @@
  },
  "www.ntu.ac.uk": {
   "name": "Nottingham Trent University",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -7137,7 +7115,7 @@
  },
  "www.open.ac.uk": {
   "name": "The Open University",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -7149,7 +7127,7 @@
  },
  "www.ox.ac.uk": {
   "name": "University of Oxford",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -7161,7 +7139,7 @@
  },
  "www.northumbria.ac.uk": {
   "name": "Northumbria University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "English Literature MRes 1 Year Full-Time | September Start",
@@ -7233,7 +7211,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 12433,
+   "urls": 12453,
    "matched": 7,
    "links_found": 3,
    "kept": 3
@@ -7242,12 +7220,12 @@
  },
  "www.london.edu": {
   "name": "London Business School",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 21598,
+   "urls": 21604,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -7256,7 +7234,7 @@
  },
  "www.mmu.ac.uk": {
   "name": "Manchester Metropolitan University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Regulations for postgraduate research degrees - Master of Philosophy (MPhil)",
@@ -7284,7 +7262,7 @@
   "status": {
    "ok": true,
    "sitemaps": 5,
-   "urls": 6151,
+   "urls": 6153,
    "matched": 2,
    "links_found": 0,
    "kept": 1
@@ -7293,7 +7271,7 @@
  },
  "www.northampton.ac.uk": {
   "name": "University of Northampton",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "History MPhil/PhD/PhD by Published works",
@@ -7721,7 +7699,7 @@
  },
  "www.bath.ac.uk": {
   "name": "University of Bath",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Social Sciences MRes",
@@ -8124,7 +8102,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 22720,
+   "urls": 22733,
    "matched": 256,
    "links_found": 0,
    "kept": 18
@@ -8133,7 +8111,7 @@
  },
  "www.lse.ac.uk": {
   "name": "London School of Economics",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MPhil/PhD Computational Social Science",
@@ -8953,7 +8931,7 @@
  },
  "www.nottingham.ac.uk": {
   "name": "University of Nottingham",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Supplementary regulations for the Degree of Master of Research (MRes) in the School of Biosciences",
@@ -9224,7 +9202,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 19420,
+   "urls": 19419,
    "matched": 13,
    "links_found": 0,
    "kept": 12
@@ -9233,7 +9211,7 @@
  },
  "www.rvc.ac.uk": {
   "name": "Royal Veterinary College",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -9245,7 +9223,7 @@
  },
  "www.plymouth.ac.uk": {
   "name": "University of Plymouth",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MRes Applied Marine Science",
@@ -9559,7 +9537,7 @@
   "status": {
    "ok": true,
    "sitemaps": 9,
-   "urls": 9178,
+   "urls": 9161,
    "matched": 14,
    "links_found": 0,
    "kept": 14
@@ -9568,7 +9546,7 @@
  },
  "www.port.ac.uk": {
   "name": "University of Portsmouth",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MPhil (Master of Philosophy)",
@@ -9662,7 +9640,7 @@
   "status": {
    "ok": true,
    "sitemaps": 5,
-   "urls": 7782,
+   "urls": 7790,
    "matched": 7,
    "links_found": 0,
    "kept": 4
@@ -9671,7 +9649,7 @@
  },
  "www.brookes.ac.uk": {
   "name": "Oxford Brookes University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Masters by Research MSc by Research Studentship: Detection and Analysis of Advanced Phishing Attacks (DAAPA)",
@@ -9699,7 +9677,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 1937,
+   "urls": 1938,
    "matched": 1,
    "links_found": 0,
    "kept": 1
@@ -9708,7 +9686,7 @@
  },
  "www.royalholloway.ac.uk": {
   "name": "Royal Holloway, University of London",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Biological Sciences",
@@ -9934,7 +9912,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 8962,
+   "urls": 8967,
    "matched": 11,
    "links_found": 6,
    "kept": 10
@@ -9943,7 +9921,7 @@
  },
  "www.roehampton.ac.uk": {
   "name": "Roehampton University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Choreography and Performance (MRes)",
@@ -9971,7 +9949,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 1259,
+   "urls": 1261,
    "matched": 1,
    "links_found": 0,
    "kept": 1
@@ -9980,12 +9958,12 @@
  },
  "www.salford.ac.uk": {
   "name": "University of Salford",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 5,
-   "urls": 6892,
+   "urls": 6901,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -9994,7 +9972,7 @@
  },
  "www.ncl.ac.uk": {
   "name": "Newcastle University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Ageing and Health, MRes",
@@ -11985,7 +11963,7 @@
  },
  "www.rca.ac.uk": {
   "name": "Royal College of Art",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Architecture MPhil/PhD",
@@ -12251,12 +12229,12 @@
  },
  "www.sheffield.ac.uk": {
   "name": "University of Sheffield",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 27430,
+   "urls": 27415,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -12265,12 +12243,12 @@
  },
  "www.stmarys.ac.uk": {
   "name": "St Mary's University, Twickenham",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2952,
+   "urls": 2966,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -12279,294 +12257,8 @@
  },
  "www.shu.ac.uk": {
   "name": "Sheffield Hallam University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
-   {
-    "title": "MPhil Materials Science and Engineering Full-time 2026",
-    "url": "https://www.shu.ac.uk/courses/engineering/mphil-materials-science-and-engineering/full-time/2026",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-02",
-    "dependants": "",
-    "fee_home": 5238,
-    "fee_intl": 18600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Materials Science and Engineering Full-time 2027",
-    "url": "https://www.shu.ac.uk/courses/engineering/mphil-materials-science-and-engineering",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "",
-    "fee_home": 5238,
-    "fee_intl": 19530,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Materials Science and Engineering Part-time 2026",
-    "url": "https://www.shu.ac.uk/courses/engineering/mphil-materials-science-and-engineering/part-time/2026",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-02",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Materials Science and Engineering Part-time 2027",
-    "url": "https://www.shu.ac.uk/courses/engineering/mphil-materials-science-and-engineering/part-time/2027",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Health and Social Care Full-time 2026",
-    "url": "https://www.shu.ac.uk/courses/health-and-social-care-management/mphil-health-and-social-care/full-time/2026",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-02",
-    "dependants": "",
-    "fee_home": 5238,
-    "fee_intl": 18600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Health and Social Care Part-time 2026",
-    "url": "https://www.shu.ac.uk/courses/health-and-social-care-management/mphil-health-and-social-care/part-time/2026",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-02",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Ceramics, Glasses and Polymers Part-time 2027",
-    "url": "https://www.shu.ac.uk/courses/engineering/mphil-ceramics-glasses-and-polymers/part-time/2027",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Ceramics, Glasses and Polymers Full-time 2026",
-    "url": "https://www.shu.ac.uk/courses/engineering/mphil-ceramics-glasses-and-polymers/full-time/2026",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-02",
-    "dependants": "",
-    "fee_home": 5238,
-    "fee_intl": 18600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Ceramics, Glasses and Polymers Full-time 2027",
-    "url": "https://www.shu.ac.uk/courses/engineering/mphil-ceramics-glasses-and-polymers",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "",
-    "fee_home": 5238,
-    "fee_intl": 19530,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Ceramics, Glasses and Polymers Part-time 2026",
-    "url": "https://www.shu.ac.uk/courses/engineering/mphil-ceramics-glasses-and-polymers/part-time/2026",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-02",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MRes Pharmacology and Biotechnology Full-time 2027",
-    "url": "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mres-pharmacology-and-biotechnology",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 12540,
-    "fee_intl": 21735,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MRes Pharmaceutical Analysis Full-time 2027",
-    "url": "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mres-pharmaceutical-analysis",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 12540,
-    "fee_intl": 21735,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Biomolecular Sciences Research Centre Part-time 2027",
-    "url": "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mphil-biomolecular-sciences-research-centre/part-time/2027",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
    {
     "title": "MPhil Biomolecular Sciences Research Centre Full-time 2027",
     "url": "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mphil-biomolecular-sciences-research-centre",
@@ -12612,6 +12304,28 @@
     "source": "University website"
    },
    {
+    "title": "MPhil Biomolecular Sciences Research Centre Part-time 2027",
+    "url": "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mphil-biomolecular-sciences-research-centre/part-time/2027",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
     "title": "MRes Biomedical Laboratory Science Full-time 2027",
     "url": "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mres-biomedical-laboratory-science",
     "university": "Sheffield Hallam University",
@@ -12650,6 +12364,512 @@
     "dependants": "",
     "fee_home": 12540,
     "fee_intl": 21735,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Computing and Informatics Part-time 2027",
+    "url": "https://www.shu.ac.uk/courses/computing/mphil-computing-and-informatics/part-time/2027",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Computing and Informatics Part-time 2026",
+    "url": "https://www.shu.ac.uk/courses/computing/mphil-computing-and-informatics/part-time/2026",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-02",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Computing and Informatics Full-time 2027",
+    "url": "https://www.shu.ac.uk/courses/computing/mphil-computing-and-informatics",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "",
+    "fee_home": 5238,
+    "fee_intl": 19530,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Computing and Informatics Full-time 2026",
+    "url": "https://www.shu.ac.uk/courses/computing/mphil-computing-and-informatics/full-time/2026",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-02",
+    "dependants": "",
+    "fee_home": 5238,
+    "fee_intl": 18600,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Health and Social Care Part-time 2026",
+    "url": "https://www.shu.ac.uk/courses/health-and-social-care-management/mphil-health-and-social-care/part-time/2026",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-02",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Health and Social Care Full-time 2026",
+    "url": "https://www.shu.ac.uk/courses/health-and-social-care-management/mphil-health-and-social-care/full-time/2026",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-02",
+    "dependants": "",
+    "fee_home": 5238,
+    "fee_intl": 18600,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MRes Pharmaceutical Analysis Full-time 2027",
+    "url": "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mres-pharmaceutical-analysis",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 12540,
+    "fee_intl": 21735,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MRes Pharmacology and Biotechnology Full-time 2027",
+    "url": "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mres-pharmacology-and-biotechnology",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 12540,
+    "fee_intl": 21735,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MRes Molecular Microbiology Full-time 2027",
+    "url": "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mres-molecular-microbiology",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 12540,
+    "fee_intl": 21735,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MRes Social Research Full-time 2027",
+    "url": "https://www.shu.ac.uk/courses/sociology/mres-social-research",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": 11490,
+    "fee_intl": 19530,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MRes Social Research Part-time 2027",
+    "url": "https://www.shu.ac.uk/courses/sociology/mres-social-research/part-time/2027",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MRes"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-09",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Sport and Physical Activity Full-time 2026",
+    "url": "https://www.shu.ac.uk/courses/sport-and-physical-activity/mphil-sport-and-physical-activity/full-time/2026",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-02",
+    "dependants": "",
+    "fee_home": 5238,
+    "fee_intl": 18600,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Sport and Physical Activity Part-time 2026",
+    "url": "https://www.shu.ac.uk/courses/sport-and-physical-activity/mphil-sport-and-physical-activity/part-time/2026",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-02",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Robotics Part-time 2027",
+    "url": "https://www.shu.ac.uk/courses/engineering/mphil-robotics/part-time/2027",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Robotics Full-time 2027",
+    "url": "https://www.shu.ac.uk/courses/engineering/mphil-robotics",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "",
+    "fee_home": 5238,
+    "fee_intl": 19530,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Ceramics, Glasses and Polymers Part-time 2026",
+    "url": "https://www.shu.ac.uk/courses/engineering/mphil-ceramics-glasses-and-polymers/part-time/2026",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-02",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Ceramics, Glasses and Polymers Part-time 2027",
+    "url": "https://www.shu.ac.uk/courses/engineering/mphil-ceramics-glasses-and-polymers/part-time/2027",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Ceramics, Glasses and Polymers Full-time 2027",
+    "url": "https://www.shu.ac.uk/courses/engineering/mphil-ceramics-glasses-and-polymers",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "",
+    "fee_home": 5238,
+    "fee_intl": 19530,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Ceramics, Glasses and Polymers Full-time 2026",
+    "url": "https://www.shu.ac.uk/courses/engineering/mphil-ceramics-glasses-and-polymers/full-time/2026",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-02",
+    "dependants": "",
+    "fee_home": 5238,
+    "fee_intl": 18600,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Materials Science and Engineering Part-time 2026",
+    "url": "https://www.shu.ac.uk/courses/engineering/mphil-materials-science-and-engineering/part-time/2026",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-02",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Materials Science and Engineering Full-time 2027",
+    "url": "https://www.shu.ac.uk/courses/engineering/mphil-materials-science-and-engineering",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "",
+    "fee_home": 5238,
+    "fee_intl": 19530,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Materials Science and Engineering Full-time 2026",
+    "url": "https://www.shu.ac.uk/courses/engineering/mphil-materials-science-and-engineering/full-time/2026",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-02",
+    "dependants": "",
+    "fee_home": 5238,
+    "fee_intl": 18600,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Materials Science and Engineering Part-time 2027",
+    "url": "https://www.shu.ac.uk/courses/engineering/mphil-materials-science-and-engineering/part-time/2027",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
     "fee_v": 2,
     "fees_covered": false,
     "location": "",
@@ -12744,118 +12964,8 @@
     "source": "University website"
    },
    {
-    "title": "MRes Social Research Part-time 2027",
-    "url": "https://www.shu.ac.uk/courses/sociology/mres-social-research/part-time/2027",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MRes Social Research Full-time 2027",
-    "url": "https://www.shu.ac.uk/courses/sociology/mres-social-research",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 11490,
-    "fee_intl": 19530,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Robotics Full-time 2027",
-    "url": "https://www.shu.ac.uk/courses/engineering/mphil-robotics",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "",
-    "fee_home": 5238,
-    "fee_intl": 19530,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Sport and Physical Activity Part-time 2026",
-    "url": "https://www.shu.ac.uk/courses/sport-and-physical-activity/mphil-sport-and-physical-activity/part-time/2026",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-02",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MRes Molecular Microbiology Full-time 2027",
-    "url": "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mres-molecular-microbiology",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-09",
-    "dependants": "",
-    "fee_home": 12540,
-    "fee_intl": 21735,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Sport and Physical Activity Full-time 2026",
-    "url": "https://www.shu.ac.uk/courses/sport-and-physical-activity/mphil-sport-and-physical-activity/full-time/2026",
+    "title": "MPhil Plasma Surface Engineering Full-time 2026",
+    "url": "https://www.shu.ac.uk/courses/engineering/mphil-plasma-surface-engineering/full-time/2026",
     "university": "Sheffield Hallam University",
     "department": "",
     "levels": [
@@ -12876,28 +12986,6 @@
     "source": "University website"
    },
    {
-    "title": "MPhil Plasma Surface Engineering Part-time 2027",
-    "url": "https://www.shu.ac.uk/courses/engineering/mphil-plasma-surface-engineering/part-time/2027",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
     "title": "MPhil Plasma Surface Engineering Part-time 2026",
     "url": "https://www.shu.ac.uk/courses/engineering/mphil-plasma-surface-engineering/part-time/2026",
     "university": "Sheffield Hallam University",
@@ -12911,6 +12999,28 @@
     "deadline": "",
     "posted": "",
     "start": "2027-02",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "MPhil Plasma Surface Engineering Part-time 2027",
+    "url": "https://www.shu.ac.uk/courses/engineering/mphil-plasma-surface-engineering/part-time/2027",
+    "university": "Sheffield Hallam University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "2027-10",
     "dependants": "",
     "fee_home": null,
     "fee_intl": null,
@@ -12942,138 +13052,6 @@
     "source": "University website"
    },
    {
-    "title": "MPhil Plasma Surface Engineering Full-time 2026",
-    "url": "https://www.shu.ac.uk/courses/engineering/mphil-plasma-surface-engineering/full-time/2026",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-02",
-    "dependants": "",
-    "fee_home": 5238,
-    "fee_intl": 18600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Robotics Part-time 2027",
-    "url": "https://www.shu.ac.uk/courses/engineering/mphil-robotics/part-time/2027",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Computing and Informatics Full-time 2027",
-    "url": "https://www.shu.ac.uk/courses/computing/mphil-computing-and-informatics",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "",
-    "fee_home": 5238,
-    "fee_intl": 19530,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Computing and Informatics Part-time 2026",
-    "url": "https://www.shu.ac.uk/courses/computing/mphil-computing-and-informatics/part-time/2026",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-02",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Computing and Informatics Part-time 2027",
-    "url": "https://www.shu.ac.uk/courses/computing/mphil-computing-and-informatics/part-time/2027",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-10",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "MPhil Computing and Informatics Full-time 2026",
-    "url": "https://www.shu.ac.uk/courses/computing/mphil-computing-and-informatics/full-time/2026",
-    "university": "Sheffield Hallam University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "2027-02",
-    "dependants": "",
-    "fee_home": 5238,
-    "fee_intl": 18600,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
     "title": "MRes Cancer and Cell Biology Full-time 2027",
     "url": "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mres-cancer-and-cell-biology",
     "university": "Sheffield Hallam University",
@@ -13096,8 +13074,8 @@
     "source": "University website"
    },
    {
-    "title": "MPhil Media and Communications Full-time 2027",
-    "url": "https://www.shu.ac.uk/courses/media-pr-and-journalism/mphil-media-and-communications",
+    "title": "MPhil Health and Social Care Full-time 2027",
+    "url": "https://www.shu.ac.uk/courses/health-and-social-care-management/mphil-health-and-social-care",
     "university": "Sheffield Hallam University",
     "department": "",
     "levels": [
@@ -13118,8 +13096,8 @@
     "source": "University website"
    },
    {
-    "title": "MPhil Health and Social Care Full-time 2027",
-    "url": "https://www.shu.ac.uk/courses/health-and-social-care-management/mphil-health-and-social-care",
+    "title": "MPhil Media and Communications Full-time 2027",
+    "url": "https://www.shu.ac.uk/courses/media-pr-and-journalism/mphil-media-and-communications",
     "university": "Sheffield Hallam University",
     "department": "",
     "levels": [
@@ -13196,7 +13174,7 @@
  },
  "www.southampton.ac.uk": {
   "name": "University of Southampton",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Economics (MRes)",
@@ -13424,7 +13402,7 @@
   "status": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 77708,
+   "urls": 77705,
    "matched": 16,
    "links_found": 10,
    "kept": 10
@@ -13433,7 +13411,7 @@
  },
  "www.soas.ac.uk": {
   "name": "SOAS University of London",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MPhil/PhD in African Languages and Cultures",
@@ -14042,12 +14020,12 @@
  },
  "www.solent.ac.uk": {
   "name": "Solent University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 3516,
+   "urls": 3517,
    "matched": 1,
    "links_found": 1,
    "kept": 0
@@ -14056,12 +14034,12 @@
  },
  "www.uos.ac.uk": {
   "name": "University of Suffolk",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2206,
+   "urls": 2207,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -14070,7 +14048,7 @@
  },
  "www.arts.ac.uk": {
   "name": "University of the Arts London",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -14082,7 +14060,7 @@
  },
  "www.staffs.ac.uk": {
   "name": "Staffordshire University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Evidence Based Practice (Criminology) MRes - University of Staffordshire",
@@ -14207,7 +14185,7 @@
  },
  "www.sunderland.ac.uk": {
   "name": "University of Sunderland",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MPhil Master of Philosophy Full-time",
@@ -14235,7 +14213,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 2553,
+   "urls": 2314,
    "matched": 1,
    "links_found": 1,
    "kept": 1
@@ -14244,7 +14222,7 @@
  },
  "www.qmul.ac.uk": {
   "name": "Queen Mary University of London",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "What's special about MRes",
@@ -15901,7 +15879,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 43568,
+   "urls": 43612,
    "matched": 109,
    "links_found": 0,
    "kept": 75
@@ -15910,12 +15888,12 @@
  },
  "www.reading.ac.uk": {
   "name": "University of Reading",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 12,
-   "urls": 787,
+   "urls": 789,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -15924,7 +15902,7 @@
  },
  "www.surrey.ac.uk": {
   "name": "University of Surrey",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Economics MRes — 2027 entry",
@@ -15961,7 +15939,7 @@
  },
  "www.tees.ac.uk": {
   "name": "Teesside University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Social Sciences and Socio-Legal Studies (Online) MRes",
@@ -16020,7 +15998,7 @@
  },
  "www.sussex.ac.uk": {
   "name": "University of Sussex",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Animal Behaviour MRes",
@@ -16145,7 +16123,7 @@
  },
  "www.wlv.ac.uk": {
   "name": "University of Wolverhampton",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MPhil Postgraduate Research in Biological Sciences (Master of Philosophy)",
@@ -16437,7 +16415,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 5705,
+   "urls": 5706,
    "matched": 13,
    "links_found": 0,
    "kept": 13
@@ -16446,13 +16424,13 @@
  },
  "www.kcl.ac.uk": {
   "name": "King's College London",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 12,
-   "urls": 30276,
-   "matched": 232,
+   "urls": 30310,
+   "matched": 241,
    "links_found": 0,
    "kept": 0
   },
@@ -16460,12 +16438,12 @@
  },
  "www.uwl.ac.uk": {
   "name": "University of West London",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 2546,
+   "urls": 2553,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -16474,7 +16452,7 @@
  },
  "www.uwe.ac.uk": {
   "name": "University of the West of England",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "View our research master's degrees",
@@ -16502,7 +16480,7 @@
   "status": {
    "ok": true,
    "sitemaps": 2,
-   "urls": 4414,
+   "urls": 4416,
    "matched": 1,
    "links_found": 1,
    "kept": 1
@@ -16511,7 +16489,7 @@
  },
  "www.dundee.ac.uk": {
   "name": "University of Dundee",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -16523,7 +16501,7 @@
  },
  "www.winchester.ac.uk": {
   "name": "University of Winchester",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MRes Health Science - University of Winchester",
@@ -16560,7 +16538,7 @@
  },
  "www.westminster.ac.uk": {
   "name": "University of Westminster",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "(SLS1) Investigation of the role of RNA binding protein ZFP36L1 in breast cancer",
@@ -16655,7 +16633,7 @@
   "status": {
    "ok": true,
    "sitemaps": 6,
-   "urls": 9386,
+   "urls": 9387,
    "matched": 23,
    "links_found": 0,
    "kept": 4
@@ -16664,7 +16642,7 @@
  },
  "www.yorksj.ac.uk": {
   "name": "York St John University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Artistic Practice MRes",
@@ -16943,7 +16921,7 @@
  },
  "www.gcu.ac.uk": {
   "name": "Glasgow Caledonian University",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -16955,12 +16933,12 @@
  },
  "www.napier.ac.uk": {
   "name": "Edinburgh Napier University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 3,
-   "urls": 35378,
+   "urls": 35379,
    "matched": 5,
    "links_found": 0,
    "kept": 0
@@ -16969,7 +16947,7 @@
  },
  "www.abertay.ac.uk": {
   "name": "Abertay University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -16983,7 +16961,7 @@
  },
  "www.york.ac.uk": {
   "name": "University of York",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MSc Chemistry (by research)",
@@ -17042,7 +17020,7 @@
  },
  "www.worcester.ac.uk": {
   "name": "University of Worcester",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Entry qualifications for MPhil and PhD",
@@ -17638,7 +17616,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 1572,
+   "urls": 1569,
    "matched": 34,
    "links_found": 29,
    "kept": 26
@@ -17647,7 +17625,7 @@
  },
  "www.abdn.ac.uk": {
   "name": "University of Aberdeen",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Psychology ( MRes )",
@@ -17684,7 +17662,7 @@
  },
  "www.ed.ac.uk study.ed.ac.uk": {
   "name": "University of Edinburgh",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -17698,12 +17676,12 @@
  },
  "www.hw.ac.uk": {
   "name": "Heriot-Watt University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 5977,
+   "urls": 5978,
    "matched": 0,
    "links_found": 0,
    "kept": 0
@@ -17712,7 +17690,7 @@
  },
  "www.qmu.ac.uk": {
   "name": "Queen Margaret University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "QMU PhD and MPhil Regulations",
@@ -17764,7 +17742,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 4335,
+   "urls": 4336,
    "matched": 5,
    "links_found": 0,
    "kept": 2
@@ -17773,7 +17751,7 @@
  },
  "www.st-andrews.ac.uk": {
   "name": "University of St Andrews",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MPhil in Art History",
@@ -17987,7 +17965,7 @@
  },
  "www.uhi.ac.uk": {
   "name": "University of the Highlands and Islands",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -18001,7 +17979,7 @@
  },
  "www.cardiff.ac.uk": {
   "name": "Cardiff University",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18013,7 +17991,7 @@
  },
  "www.rgu.ac.uk": {
   "name": "Robert Gordon University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MRes | PhD Professional Doctorate | RGU | Courses | RGU",
@@ -18051,7 +18029,7 @@
  },
  "www.stir.ac.uk": {
   "name": "University of Stirling",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MRes Publishing Studies",
@@ -18110,7 +18088,7 @@
  },
  "www.uws.ac.uk": {
   "name": "University of the West of Scotland",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "different types of research degrees (MRes, MPhil, PhD, DBA, DProf) that we offer",
@@ -18140,7 +18118,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 1293,
+   "urls": 1295,
    "matched": 1,
    "links_found": 1,
    "kept": 1
@@ -18149,7 +18127,7 @@
  },
  "www.southwales.ac.uk": {
   "name": "University of South Wales",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18161,7 +18139,7 @@
  },
  "www.bangor.ac.uk": {
   "name": "Bangor University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [],
   "status": {
    "ok": true,
@@ -18175,7 +18153,7 @@
  },
  "www.qub.ac.uk": {
   "name": "Queen's University Belfast",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18187,7 +18165,7 @@
  },
  "www.ulster.ac.uk": {
   "name": "Ulster University",
-  "last_crawl": "2026-12-18T08:22:53.780821+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "status": {
    "ok": false,
    "sitemaps": 0,
@@ -18199,7 +18177,7 @@
  },
  "www.strath.ac.uk": {
   "name": "University of Strathclyde",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MRes Mathematical Sciences",
@@ -18418,7 +18396,7 @@
  },
  "www.cardiffmet.ac.uk": {
   "name": "Cardiff Metropolitan University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Management - Master by Research (MRes)",
@@ -18609,7 +18587,7 @@
  },
  "www.gla.ac.uk": {
   "name": "University of Glasgow",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "American Studies PhD/MLitt (Research)/MPhil (Research)/MRes",
@@ -19696,7 +19674,7 @@
  },
  "warwick.ac.uk": {
   "name": "University of Warwick",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Adult Education and Lifelong Learning (MPhil/PhD)",
@@ -21037,7 +21015,7 @@
   "status": {
    "ok": true,
    "sitemaps": 60,
-   "urls": 2795,
+   "urls": 2798,
    "matched": 60,
    "links_found": 59,
    "kept": 59
@@ -21046,11 +21024,55 @@
  },
  "www.aber.ac.uk": {
   "name": "Aberystwyth University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Aberystwyth University - Accounting N4430 MPhil",
     "url": "https://courses.aber.ac.uk/postgraduate/mphil-accounting",
+    "university": "Aberystwyth University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Aberystwyth University - Agriculture D4200 MPhil",
+    "url": "https://courses.aber.ac.uk/postgraduate/mphil-agriculture",
+    "university": "Aberystwyth University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Aberystwyth University - Art V3730 MPhil",
+    "url": "https://courses.aber.ac.uk/postgraduate/mphil-art",
     "university": "Aberystwyth University",
     "department": "",
     "levels": [
@@ -21137,50 +21159,6 @@
     "source": "University website"
    },
    {
-    "title": "Aberystwyth University - Agriculture D4200 MPhil",
-    "url": "https://courses.aber.ac.uk/postgraduate/mphil-agriculture",
-    "university": "Aberystwyth University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Aberystwyth University - Biological Sciences C1250 MPhil",
-    "url": "https://courses.aber.ac.uk/postgraduate/mphil-ibers",
-    "university": "Aberystwyth University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
     "title": "Aberystwyth University - Animal Science D311 MRes",
     "url": "https://courses.aber.ac.uk/postgraduate/animal-science",
     "university": "Aberystwyth University",
@@ -21203,52 +21181,8 @@
     "source": "University website"
    },
    {
-    "title": "Aberystwyth University - Equine Science D393 MRes",
-    "url": "https://courses.aber.ac.uk/postgraduate/equine-science",
-    "university": "Aberystwyth University",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Aberystwyth University - Parasite Control C111 MRes",
-    "url": "https://courses.aber.ac.uk/postgraduate/parasite-control",
-    "university": "Aberystwyth University",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Aberystwyth University - Art V3730 MPhil",
-    "url": "https://courses.aber.ac.uk/postgraduate/mphil-art",
+    "title": "Aberystwyth University - Biological Sciences C1250 MPhil",
+    "url": "https://courses.aber.ac.uk/postgraduate/mphil-ibers",
     "university": "Aberystwyth University",
     "department": "",
     "levels": [
@@ -21291,28 +21225,6 @@
     "source": "University website"
    },
    {
-    "title": "Aberystwyth University - Management and Business N1832 MPhil",
-    "url": "https://courses.aber.ac.uk/postgraduate/mphil-management-business",
-    "university": "Aberystwyth University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
     "title": "Aberystwyth University - Computer Science G4313 MPhil",
     "url": "https://courses.aber.ac.uk/postgraduate/mphil-computer-science",
     "university": "Aberystwyth University",
@@ -21335,8 +21247,8 @@
     "source": "University website"
    },
    {
-    "title": "Aberystwyth University - Criminology M9001 MPhil",
-    "url": "https://courses.aber.ac.uk/postgraduate/criminology-mphil",
+    "title": "Aberystwyth University - Creative Writing W800 MPhil",
+    "url": "https://courses.aber.ac.uk/postgraduate/creative-writing-mphil",
     "university": "Aberystwyth University",
     "department": "",
     "levels": [
@@ -21357,8 +21269,8 @@
     "source": "University website"
    },
    {
-    "title": "Aberystwyth University - Theatre, Film and Television Studies W4740 MPhil",
-    "url": "https://courses.aber.ac.uk/postgraduate/W4740-TFTS-MPhil",
+    "title": "Aberystwyth University - Criminology M9001 MPhil",
+    "url": "https://courses.aber.ac.uk/postgraduate/criminology-mphil",
     "university": "Aberystwyth University",
     "department": "",
     "levels": [
@@ -21423,8 +21335,8 @@
     "source": "University website"
    },
    {
-    "title": "Aberystwyth University - Creative Writing W800 MPhil",
-    "url": "https://courses.aber.ac.uk/postgraduate/creative-writing-mphil",
+    "title": "Aberystwyth University - English Q3550 MPhil",
+    "url": "https://courses.aber.ac.uk/postgraduate/literature-mphil",
     "university": "Aberystwyth University",
     "department": "",
     "levels": [
@@ -21445,12 +21357,34 @@
     "source": "University website"
    },
    {
-    "title": "Aberystwyth University - English Q3550 MPhil",
-    "url": "https://courses.aber.ac.uk/postgraduate/literature-mphil",
+    "title": "Aberystwyth University - European Languages R9575 MPhil",
+    "url": "https://courses.aber.ac.uk/postgraduate/modernlangs/mphil",
     "university": "Aberystwyth University",
     "department": "",
     "levels": [
      "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Aberystwyth University - Equine Science D393 MRes",
+    "url": "https://courses.aber.ac.uk/postgraduate/equine-science",
+    "university": "Aberystwyth University",
+    "department": "",
+    "levels": [
+     "MRes"
     ],
     "kind": "course",
     "funded": null,
@@ -21533,8 +21467,74 @@
     "source": "University website"
    },
    {
+    "title": "Aberystwyth University - International Politics L2442 MPhil",
+    "url": "https://courses.aber.ac.uk/postgraduate/international-politics-mphil",
+    "university": "Aberystwyth University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
     "title": "Aberystwyth University - Law M1450 MPhil",
     "url": "https://courses.aber.ac.uk/postgraduate/M1450-law-mphil",
+    "university": "Aberystwyth University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Aberystwyth University - Librarianship P1540 MPhil",
+    "url": "https://courses.aber.ac.uk/postgraduate/mphil-librarianship",
+    "university": "Aberystwyth University",
+    "department": "",
+    "levels": [
+     "MPhil"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
+    "title": "Aberystwyth University - Management and Business N1832 MPhil",
+    "url": "https://courses.aber.ac.uk/postgraduate/mphil-management-business",
     "university": "Aberystwyth University",
     "department": "",
     "levels": [
@@ -21577,12 +21577,12 @@
     "source": "University website"
    },
    {
-    "title": "Aberystwyth University - European Languages R9575 MPhil",
-    "url": "https://courses.aber.ac.uk/postgraduate/modernlangs/mphil",
+    "title": "Aberystwyth University - Parasite Control C111 MRes",
+    "url": "https://courses.aber.ac.uk/postgraduate/parasite-control",
     "university": "Aberystwyth University",
     "department": "",
     "levels": [
-     "MPhil"
+     "MRes"
     ],
     "kind": "course",
     "funded": null,
@@ -21601,28 +21601,6 @@
    {
     "title": "Aberystwyth University - Physics F3330 MPhil",
     "url": "https://courses.aber.ac.uk/postgraduate/mphil-physics",
-    "university": "Aberystwyth University",
-    "department": "",
-    "levels": [
-     "MPhil"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
-    "title": "Aberystwyth University - International Politics L2442 MPhil",
-    "url": "https://courses.aber.ac.uk/postgraduate/international-politics-mphil",
     "university": "Aberystwyth University",
     "department": "",
     "levels": [
@@ -21687,8 +21665,8 @@
     "source": "University website"
    },
    {
-    "title": "Aberystwyth University - Welsh Q5562 MPhil",
-    "url": "https://courses.aber.ac.uk/postgraduate/welsh-mphil",
+    "title": "Aberystwyth University - Theatre, Film and Television Studies W4740 MPhil",
+    "url": "https://courses.aber.ac.uk/postgraduate/W4740-TFTS-MPhil",
     "university": "Aberystwyth University",
     "department": "",
     "levels": [
@@ -21709,8 +21687,8 @@
     "source": "University website"
    },
    {
-    "title": "Aberystwyth University - Librarianship P1540 MPhil",
-    "url": "https://courses.aber.ac.uk/postgraduate/mphil-librarianship",
+    "title": "Aberystwyth University - Welsh Q5562 MPhil",
+    "url": "https://courses.aber.ac.uk/postgraduate/welsh-mphil",
     "university": "Aberystwyth University",
     "department": "",
     "levels": [
@@ -21743,7 +21721,7 @@
  },
  "wrexham.ac.uk": {
   "name": "Wrexham University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "MRes Applied Biomedical Sciences Research",
@@ -21802,7 +21780,7 @@
  },
  "www.swansea.ac.uk": {
   "name": "Swansea University",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Aerospace Engineering, Ph.D. / Ph.D. Distance Learning / M.Phil.",
@@ -24333,7 +24311,7 @@
   "status": {
    "ok": true,
    "sitemaps": 1,
-   "urls": 5195,
+   "urls": 5200,
    "matched": 216,
    "links_found": 116,
    "kept": 112
@@ -24342,7 +24320,7 @@
  },
  "www.ucl.ac.uk": {
   "name": "University College London",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Linguistics MPhil",
@@ -28039,6 +28017,29 @@
     "source": "University website"
    },
    {
+    "title": "Irene Manzini: From Master of Research to PhD",
+    "url": "https://www.ucl.ac.uk/bartlett/irene-manzini-master-research-phd",
+    "university": "University College London",
+    "department": "UCL Bartlett Faculty of the Built Environment",
+    "levels": [
+     "MRes",
+     "PhD"
+    ],
+    "kind": "course",
+    "funded": null,
+    "stipend": "",
+    "deadline": "",
+    "posted": "",
+    "start": "",
+    "dependants": "likely",
+    "fee_home": null,
+    "fee_intl": null,
+    "fee_v": 2,
+    "fees_covered": false,
+    "location": "",
+    "source": "University website"
+   },
+   {
     "title": "Marina Rodriguez Lopez, Cognitive Neuroscience MRes",
     "url": "https://www.ucl.ac.uk/brain-sciences/icn/study/student-testimonials/marina-rodriguez-lopez-cognitive-neuroscience-mres",
     "university": "University College London",
@@ -28149,28 +28150,6 @@
     "source": "University website"
    },
    {
-    "title": "MRes test",
-    "url": "https://www.ucl.ac.uk/drupal-training/mres-test",
-    "university": "University College London",
-    "department": "",
-    "levels": [
-     "MRes"
-    ],
-    "kind": "course",
-    "funded": null,
-    "stipend": "",
-    "deadline": "",
-    "posted": "",
-    "start": "",
-    "dependants": "",
-    "fee_home": null,
-    "fee_intl": null,
-    "fee_v": 2,
-    "fees_covered": false,
-    "location": "",
-    "source": "University website"
-   },
-   {
     "title": "Anthropology (Practice-related and Practice-led) MPhil/PhD",
     "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/anthropology-practice-related-and-practice-led-mphilphd",
     "university": "University College London",
@@ -28220,7 +28199,7 @@
   "status": {
    "ok": true,
    "sitemaps": 60,
-   "urls": 18038,
+   "urls": 29962,
    "matched": 216,
    "links_found": 18,
    "kept": 170
@@ -28229,7 +28208,7 @@
  },
  "www.uwtsd.ac.uk": {
   "name": "University of Wales Trinity Saint David",
-  "last_crawl": "2026-12-17T16:38:57.006553+00:00",
+  "last_crawl": "2026-12-18T16:18:21.078284+00:00",
   "items": [
    {
     "title": "Master of Philosophy: Full-time",
