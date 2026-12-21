@@ -34653,7 +34653,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-21",
   "_v": 3
  },
  "https://www.uea.ac.uk/course/phd-doctorate/masters-and-phd-masters-by-research-in-engineering-msc-res": {
@@ -34677,7 +34677,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-21",
   "_v": 3
  },
  "https://www.uea.ac.uk/course/phd-doctorate/masters-by-research-in-mathematics": {
@@ -34701,7 +34701,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-21",
   "_v": 3
  },
  "https://www.uea.ac.uk/course/postgraduate/mres-clinical-science": {
@@ -34725,7 +34725,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-21",
   "_v": 3
  },
  "https://www.uea.ac.uk/course/postgraduate/mres-philosophy": {
@@ -34749,7 +34749,7 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-21",
   "_v": 3
  },
  "https://www.uea.ac.uk/course/postgraduate/mres-social-science-research-methods": {
@@ -34773,12 +34773,12 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-21",
   "_v": 3
  },
  "https://www.uea.ac.uk/research/research-with-us/postgraduate-research/postgraduate-qualifications-explained/masters-by-research": {
   "skip": true,
-  "_checked": "2026-11-30",
+  "_checked": "2026-12-21",
   "_v": 3
  },
  "https://www.napier.ac.uk/research-and-innovation/research-search/projects/mres-scholarships-in-digital-health-does-implementation-of-an-electronic-prescribing": {
@@ -35921,6 +35921,54 @@
  "https://www.ucl.ac.uk/arts-humanities/ssees/study-us/graduate-taught-ma-and-mres/imess-international-masters-economy-state-and-society/imess-dissertation": {
   "skip": true,
   "_checked": "2026-12-17",
+  "_v": 3
+ },
+ "https://www.birmingham.ac.uk/postgraduate/courses/combined/arts-law-inter/gender-studies.aspx": {
+  "title": "Sexuality and Gender Studies MRes",
+  "url": "https://www.birmingham.ac.uk/postgraduate/courses/combined/arts-law-inter/gender-studies.aspx",
+  "university": "University of Birmingham",
+  "department": "",
+  "levels": [
+   "MRes"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "2027-09",
+  "dependants": "",
+  "fee_home": null,
+  "fee_intl": null,
+  "fee_v": 2,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-12-21",
+  "_v": 3
+ },
+ "https://www.birmingham.ac.uk/study/postgraduate/subjects/african-studies-and-anthropology-courses/african-studies-mres": {
+  "title": "MRes African Studies",
+  "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/african-studies-and-anthropology-courses/african-studies-mres",
+  "university": "University of Birmingham",
+  "department": "",
+  "levels": [
+   "MRes"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "",
+  "dependants": "",
+  "fee_home": null,
+  "fee_intl": null,
+  "fee_v": 2,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-12-21",
   "_v": 3
  }
 }
