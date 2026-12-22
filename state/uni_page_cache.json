@@ -35970,5 +35970,80 @@
   "source": "University website",
   "_checked": "2026-12-21",
   "_v": 3
+ },
+ "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/astrophysics-and-atmospheric-physics-mphilphd": {
+  "title": "Astrophysics and Atmospheric Physics MPhil/PhD",
+  "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/astrophysics-and-atmospheric-physics-mphilphd",
+  "university": "University College London",
+  "department": "",
+  "levels": [
+   "MPhil",
+   "PhD"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "2027-10",
+  "dependants": "likely",
+  "fee_home": null,
+  "fee_intl": null,
+  "fee_v": 2,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-12-22",
+  "_v": 3
+ },
+ "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/atomic-molecular-optical-and-positron-physics-mphilphd": {
+  "title": "Atomic, Molecular, Optical and Positron Physics MPhil/PhD",
+  "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/atomic-molecular-optical-and-positron-physics-mphilphd",
+  "university": "University College London",
+  "department": "",
+  "levels": [
+   "MPhil",
+   "PhD"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "2027-10",
+  "dependants": "likely",
+  "fee_home": null,
+  "fee_intl": null,
+  "fee_v": 2,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-12-22",
+  "_v": 3
+ },
+ "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/biological-physics-mphilphd": {
+  "title": "Biological Physics MPhil/PhD",
+  "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/biological-physics-mphilphd",
+  "university": "University College London",
+  "department": "",
+  "levels": [
+   "MPhil",
+   "PhD"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "2027-10",
+  "dependants": "likely",
+  "fee_home": null,
+  "fee_intl": null,
+  "fee_v": 2,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-12-22",
+  "_v": 3
  }
 }
