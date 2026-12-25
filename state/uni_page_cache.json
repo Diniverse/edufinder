@@ -35743,7 +35743,7 @@
  },
  "https://www.lboro.ac.uk/schools/business-school/study/phd-mphil/our-research-areas/": {
   "skip": true,
-  "_checked": "2026-12-10",
+  "_checked": "2026-12-25",
   "_v": 3
  },
  "https://www.lboro.ac.uk/services/student-services/topics/academic-changes-int-phd-to-mphil/": {
@@ -35768,17 +35768,17 @@
   "fees_covered": false,
   "location": "",
   "source": "University website",
-  "_checked": "2026-12-10",
+  "_checked": "2026-12-25",
   "_v": 3
  },
  "https://www.lboro.ac.uk/schools/business-school/study/phd-mphil/": {
   "skip": true,
-  "_checked": "2026-12-10",
+  "_checked": "2026-12-25",
   "_v": 3
  },
  "https://www.lboro.ac.uk/schools/business-school/study/phd-mphil/our-doctoral-researchers/": {
   "skip": true,
-  "_checked": "2026-12-10",
+  "_checked": "2026-12-25",
   "_v": 3
  },
  "https://www.uca.ac.uk/study/courses/mphil-phd/": {
@@ -36044,6 +36044,31 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-22",
+  "_v": 3
+ },
+ "https://rgu.ac.uk/study/courses/pgcert-pgdip-mres-phd-professional-doctorate": {
+  "title": "MRes | PhD Professional Doctorate | RGU | Courses | RGU",
+  "url": "https://rgu.ac.uk/study/courses/pgcert-pgdip-mres-phd-professional-doctorate",
+  "university": "Robert Gordon University",
+  "department": "",
+  "levels": [
+   "MRes",
+   "PhD"
+  ],
+  "kind": "course",
+  "funded": null,
+  "stipend": "",
+  "deadline": "",
+  "posted": "",
+  "start": "2027-09",
+  "dependants": "likely",
+  "fee_home": null,
+  "fee_intl": null,
+  "fee_v": 2,
+  "fees_covered": false,
+  "location": "",
+  "source": "University website",
+  "_checked": "2026-12-25",
   "_v": 3
  }
 }
