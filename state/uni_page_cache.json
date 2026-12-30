@@ -1,28 +1,4 @@
 {
- "https://www.aston.ac.uk/study/courses/biosciences-mres/september-2027": {
-  "title": "Biosciences MRes",
-  "url": "https://www.aston.ac.uk/study/courses/biosciences-mres/september-2027",
-  "university": "Aston University",
-  "department": "",
-  "levels": [
-   "MRes"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "2027-09",
-  "dependants": "likely",
-  "fee_home": 11200,
-  "fee_intl": 24800,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.bcu.ac.uk/courses/mres-built-environment-2026-27": {
   "title": "Masters by Research in Built Environment - MRes",
   "url": "https://www.bcu.ac.uk/courses/mres-built-environment-2026-27",
@@ -45,30 +21,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.aston.ac.uk/study/courses/neuropharmacology-mres/september-2027": {
-  "title": "Neuropharmacology MRes - Postgraduate MA/MSc courses ( September 2027 )",
-  "url": "https://www.aston.ac.uk/study/courses/neuropharmacology-mres/september-2027",
-  "university": "Aston University",
-  "department": "",
-  "levels": [
-   "MRes"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "2027-09",
-  "dependants": "",
-  "fee_home": 12500,
-  "fee_intl": 24800,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.bcu.ac.uk/courses/mres-built-environment-2027-28": {
@@ -119,30 +71,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.aston.ac.uk/study/courses/clinical-and-health-research-mres/september-2027": {
-  "title": "Clinical and Health Research MRes",
-  "url": "https://www.aston.ac.uk/study/courses/clinical-and-health-research-mres/september-2027",
-  "university": "Aston University",
-  "department": "",
-  "levels": [
-   "MRes"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "2027-09",
-  "dependants": "",
-  "fee_home": null,
-  "fee_intl": 24800,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.bcu.ac.uk/courses/mres-business-and-management-2026-27": {
   "title": "Masters by Research in Business and Management - MRes",
   "url": "https://www.bcu.ac.uk/courses/mres-business-and-management-2026-27",
@@ -165,30 +93,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.aston.ac.uk/study/courses/bioinformatics-and-genomic-medicine-mres/september-2027": {
-  "title": "Bioinformatics and Genomic Medicine MRes - Postgraduate MA/MSc courses ( September 2027 )",
-  "url": "https://www.aston.ac.uk/study/courses/bioinformatics-and-genomic-medicine-mres/september-2027",
-  "university": "Aston University",
-  "department": "",
-  "levels": [
-   "MRes"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "2027-09",
-  "dependants": "likely",
-  "fee_home": 11200,
-  "fee_intl": 24800,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/mres-social-sciences-advanced-quantitative-methods-full-time/": {
@@ -287,16 +191,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.aston.ac.uk/study/courses/biosciences-mres/apply": {
-  "skip": true,
-  "_checked": "2026-11-29",
-  "_v": 3
- },
- "https://www.aston.ac.uk/study/courses/neuropharmacology-mres/application": {
-  "skip": true,
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.bcu.ac.uk/courses/mres-computing-2027-28": {
   "title": "Masters by Research in Computing - MRes",
   "url": "https://www.bcu.ac.uk/courses/mres-computing-2027-28",
@@ -345,30 +239,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.bcu.ac.uk/courses/mres-creative-arts-2026-27": {
-  "title": "Masters by Research in Creative Arts - MRes",
-  "url": "https://www.bcu.ac.uk/courses/mres-creative-arts-2026-27",
-  "university": "Birmingham City University",
-  "department": "",
-  "levels": [
-   "MRes"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "2026-12-05",
-  "posted": "",
-  "start": "2027-01",
-  "dependants": "likely",
-  "fee_home": null,
-  "fee_intl": null,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/mres-social-sciences-full-time/": {
   "title": "Social Sciences MRes",
   "url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/mres-social-sciences-full-time/",
@@ -415,30 +285,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.bcu.ac.uk/courses/mres-creative-arts-2027-28": {
-  "title": "Masters by Research in Creative Arts - MRes",
-  "url": "https://www.bcu.ac.uk/courses/mres-creative-arts-2027-28",
-  "university": "Birmingham City University",
-  "department": "",
-  "levels": [
-   "MRes"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "2027-09",
-  "dependants": "likely",
-  "fee_home": null,
-  "fee_intl": null,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.bcu.ac.uk/courses/mres-health-sciences-2026-27": {
@@ -2092,30 +1938,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-16",
-  "_v": 3
- },
- "https://www.birmingham.ac.uk/study/postgraduate/subjects/geography-earth-and-environmental-sciences-courses/environmental-and-biological-nanoscience-mres": {
-  "title": "Environmental and Biological Nanoscience MRes",
-  "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/geography-earth-and-environmental-sciences-courses/environmental-and-biological-nanoscience-mres",
-  "university": "University of Birmingham",
-  "department": "",
-  "levels": [
-   "MRes"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "",
-  "fee_home": 5400,
-  "fee_intl": null,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.brighton.ac.uk/courses/study/gis-and-remote-sensing-mres.aspx": {
@@ -8250,46 +8072,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://lboro.ac.uk/schools/business-school/study/phd-mphil/our-research-areas/": {
-  "skip": true,
-  "_checked": "2026-11-29",
-  "_v": 3
- },
- "https://lboro.ac.uk/services/student-services/topics/academic-changes-int-phd-to-mphil/": {
-  "title": "Doctoral Researchers: Changing from PhD to MPhil",
-  "url": "https://lboro.ac.uk/services/student-services/topics/academic-changes-int-phd-to-mphil/",
-  "university": "Loughborough University",
-  "department": "",
-  "levels": [
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": null,
-  "fee_intl": null,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
- "https://lboro.ac.uk/schools/business-school/study/phd-mphil/": {
-  "skip": true,
-  "_checked": "2026-11-29",
-  "_v": 3
- },
- "https://lboro.ac.uk/schools/business-school/study/phd-mphil/our-doctoral-researchers/": {
-  "skip": true,
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.mdx.ac.uk/courses/postgraduate/oncology-msc-by-research/": {
   "title": "Oncology MSc by Research",
   "url": "https://www.mdx.ac.uk/courses/postgraduate/oncology-msc-by-research/",
@@ -11182,31 +10964,6 @@
   "_checked": "2026-12-14",
   "_v": 3
  },
- "https://www.brookes.ac.uk/courses/research/architecture": {
-  "title": "Architecture (MPhil, PhD, or Research Degree involving Creative Work)",
-  "url": "https://www.brookes.ac.uk/courses/research/architecture",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.plymouth.ac.uk/courses/postgraduate/mres-scientific-diving": {
   "title": "MRes Scientific Diving",
   "url": "https://www.plymouth.ac.uk/courses/postgraduate/mres-scientific-diving",
@@ -11258,31 +11015,6 @@
  "https://www.nottingham.ac.uk/careers/students/career-insights/following-my-spider-senses-why-i-chose-an-mres.aspx": {
   "skip": true,
   "_checked": "2026-12-14",
-  "_v": 3
- },
- "https://www.brookes.ac.uk/courses/research/built-environment": {
-  "title": "Built Environment (MPhil or PhD)",
-  "url": "https://www.brookes.ac.uk/courses/research/built-environment",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.plymouth.ac.uk/courses/postgraduate/mphil-computing": {
@@ -11380,31 +11112,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.brookes.ac.uk/courses/research/business-and-management": {
-  "title": "Business and Management (MPhil or PhD)",
-  "url": "https://www.brookes.ac.uk/courses/research/business-and-management",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.plymouth.ac.uk/courses/postgraduate/mres-island-studies": {
@@ -11505,31 +11212,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.brookes.ac.uk/courses/research/hospitality-tourism-and-events-management": {
-  "title": "Hospitality, Tourism and Events Management (MPhil or PhD)",
-  "url": "https://www.brookes.ac.uk/courses/research/hospitality-tourism-and-events-management",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.plymouth.ac.uk/research/nihr-insight-south-west-peninsula/research-masters-studentships": {
   "title": "NIHR INSIGHT SW Peninsula Research Masters studentships",
   "url": "https://www.plymouth.ac.uk/research/nihr-insight-south-west-peninsula/research-masters-studentships",
@@ -11608,31 +11290,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.brookes.ac.uk/courses/research/marketing": {
-  "title": "Marketing (MPhil or PhD)",
-  "url": "https://www.brookes.ac.uk/courses/research/marketing",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.qmul.ac.uk/pgt-hub/engineering-and-materials-science/mres-materials-research-/index.html": {
   "skip": true,
   "_checked": "2026-12-29",
@@ -11684,32 +11341,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.brookes.ac.uk/courses/research/biological-and-medical-sciences": {
-  "title": "Biological and Medical Sciences (MPhil, PhD or Masters by Research)",
-  "url": "https://www.brookes.ac.uk/courses/research/biological-and-medical-sciences",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.qmul.ac.uk/master-course-assets/pgt-redesign/about-the-school/sef-mres/index.html": {
@@ -11789,31 +11420,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.brookes.ac.uk/courses/research/education": {
-  "title": "Education (PhD or MA by Research)",
-  "url": "https://www.brookes.ac.uk/courses/research/education",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/international-relations-mres/index.html": {
   "title": "International Relations MRes",
   "url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/international-relations-mres/index.html",
@@ -11861,31 +11467,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.brookes.ac.uk/courses/research/english": {
-  "title": "English (PhD or MA by Research)",
-  "url": "https://www.brookes.ac.uk/courses/research/english",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/economics-2-years-mres/index.html": {
@@ -11966,30 +11547,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.brookes.ac.uk/courses/research/japanese": {
-  "title": "MA by Research Japanese Studies",
-  "url": "https://www.brookes.ac.uk/courses/research/japanese",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.ncl.ac.uk/postgraduate/degrees/8010f-71/": {
   "title": "Food and Society MPhil, PhD",
   "url": "https://www.ncl.ac.uk/postgraduate/degrees/8010f-71/",
@@ -12037,31 +11594,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.brookes.ac.uk/courses/research/history": {
-  "title": "History (PhD or MA by Research)",
-  "url": "https://www.brookes.ac.uk/courses/research/history",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/clinical-research-mres/index.html": {
@@ -12137,31 +11669,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.brookes.ac.uk/courses/research/history-of-art": {
-  "title": "History of Art (PhD or MA by Research)",
-  "url": "https://www.brookes.ac.uk/courses/research/history-of-art",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.ncl.ac.uk/postgraduate/degrees/8314f/": {
   "title": "Geosciences MPhil, PhD",
   "url": "https://www.ncl.ac.uk/postgraduate/degrees/8314f/",
@@ -12209,31 +11716,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.brookes.ac.uk/courses/research/philosophy": {
-  "title": "Philosophy (PhD or MA by Research)",
-  "url": "https://www.brookes.ac.uk/courses/research/philosophy",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.port.ac.uk/study/courses/postgraduate-taught/mres-science-and-health": {
@@ -12309,31 +11791,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.brookes.ac.uk/courses/research/communication-media-and-culture": {
-  "title": "Communication, Media and Culture (PhD or MA by Research)",
-  "url": "https://www.brookes.ac.uk/courses/research/communication-media-and-culture",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": null,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/regenerative-medicine-mres/index.html": {
   "title": "Regenerative Medicine MRes",
   "url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/regenerative-medicine-mres/index.html",
@@ -12381,32 +11838,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.brookes.ac.uk/courses/research/computing": {
-  "title": "Computing (MPhil, PhD or Masters by Research)",
-  "url": "https://www.brookes.ac.uk/courses/research/computing",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18500,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/public-policy-mres/index.html": {
@@ -12457,32 +11888,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.brookes.ac.uk/courses/research/engineering": {
-  "title": "Engineering (MPhil, PhD or Masters by Research)",
-  "url": "https://www.brookes.ac.uk/courses/research/engineering",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.ncl.ac.uk/postgraduate/degrees/4813f/": {
   "title": "Immunobiology MRes",
   "url": "https://www.ncl.ac.uk/postgraduate/degrees/4813f/",
@@ -12529,31 +11934,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.brookes.ac.uk/courses/research/criminology": {
-  "title": "Criminology (PhD or MSc by Research)",
-  "url": "https://www.brookes.ac.uk/courses/research/criminology",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/global-public-health-and-policy-mres/index.html": {
@@ -12605,31 +11985,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.brookes.ac.uk/courses/research/nursing-and-midwifery": {
-  "title": "Nursing and Midwifery (MPhil or PhD)",
-  "url": "https://www.brookes.ac.uk/courses/research/nursing-and-midwifery",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/public-international-law-mres/index.html": {
   "title": "Public International Law MRes",
   "url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/public-international-law-mres/index.html",
@@ -12677,31 +12032,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.brookes.ac.uk/courses/research/psychology": {
-  "title": "Psychology (MPhil or PhD)",
-  "url": "https://www.brookes.ac.uk/courses/research/psychology",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 19900,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/human-rights-law-mres/index.html": {
@@ -12752,31 +12082,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.brookes.ac.uk/courses/research/social-work": {
-  "title": "Social Work (MPhil or PhD)",
-  "url": "https://www.brookes.ac.uk/courses/research/social-work",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/international-trade-and-economic-law-mres/index.html": {
   "title": "International Trade and Economic Law MRes",
   "url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/international-trade-and-economic-law-mres/index.html",
@@ -12824,32 +12129,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.brookes.ac.uk/courses/research/nutrition": {
-  "title": "Nutrition (MPhil, PhD or Masters by Research)",
-  "url": "https://www.brookes.ac.uk/courses/research/nutrition",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.qmul.ac.uk/sef/postgraduate/phd/induction/mres-induction/index.html": {
@@ -12930,32 +12209,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.brookes.ac.uk/courses/research/physiotherapy-occupational-therapy-rehabilitation": {
-  "title": "Physiotherapy, Occupational Therapy, and Rehabilitation (MPhil, PhD or Masters by Research)",
-  "url": "https://www.brookes.ac.uk/courses/research/physiotherapy-occupational-therapy-rehabilitation",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 18300,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.royalholloway.ac.uk/studying-here/postgraduate/drama-and-theatre/drama-theatre-and-dance-ma-by-research": {
   "title": "Drama, Theatre and Dance MA by Research",
   "url": "https://www.royalholloway.ac.uk/studying-here/postgraduate/drama-and-theatre/drama-theatre-and-dance-ma-by-research",
@@ -13003,32 +12256,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.brookes.ac.uk/courses/research/sport-and-coaching-sciences": {
-  "title": "Sport and Coaching Sciences (MPhil, PhD or Masters by Research)",
-  "url": "https://www.brookes.ac.uk/courses/research/sport-and-coaching-sciences",
-  "university": "Oxford Brookes University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5338,
-  "fee_intl": 19900,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.qmul.ac.uk/law/postgraduate/programmes/mres-modules/index.html": {
@@ -14448,31 +13675,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.salford.ac.uk/courses/postgraduate-researchdoctorate/acoustics-audio-postgraduate-research": {
-  "title": "PhD/MPhil Acoustics and Audio Postgraduate Research",
-  "url": "https://www.salford.ac.uk/courses/postgraduate-researchdoctorate/acoustics-audio-postgraduate-research",
-  "university": "University of Salford",
-  "department": "",
-  "levels": [
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": null,
-  "fee_intl": null,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.qmul.ac.uk/law/postgraduate/programmes/mres-modules/items/index.html": {
@@ -19506,11 +18708,6 @@
   "_checked": "2026-12-15",
   "_v": 3
  },
- "https://www.qmu.ac.uk/study-here/student-stories/matthew-gibson-mres-psychology": {
-  "skip": true,
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/architectural-design-mphil-phd-2026": {
   "title": "Architectural Design MPhil/PhD",
   "url": "https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/architectural-design-mphil-phd-2026",
@@ -20646,31 +19843,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.gla.ac.uk/postgraduate/research/criminology/": {
-  "title": "Criminology PhD/MRes",
-  "url": "https://www.gla.ac.uk/postgraduate/research/criminology/",
-  "university": "University of Glasgow",
-  "department": "",
-  "levels": [
-   "MRes",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "",
-  "dependants": "likely",
-  "fee_home": 5238,
-  "fee_intl": 28275,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://warwick.ac.uk/study/postgraduate/courses-2026/mphil-phd-engineering": {
@@ -28863,31 +28035,6 @@
   "_checked": "2026-12-14",
   "_v": 3
  },
- "https://www.swansea.ac.uk/postgraduate/research/social-sciences/economics/phd-mphil-economics/": {
-  "title": "Economics, Ph.D. / Ph.D. Distance Learning / M.Phil.",
-  "url": "https://www.swansea.ac.uk/postgraduate/research/social-sciences/economics/phd-mphil-economics/",
-  "university": "Swansea University",
-  "department": "",
-  "levels": [
-   "MPhil",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "2027-04",
-  "dependants": "likely",
-  "fee_home": 5238,
-  "fee_intl": 20000,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/clinical-neuroscience-neuromuscular-disease-mres-2026": {
   "title": "Clinical Neuroscience: Neuromuscular Disease MRes",
   "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/clinical-neuroscience-neuromuscular-disease-mres-2026",
@@ -30468,11 +29615,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.swansea.ac.uk/cy/ol-raddedig/ymchwil/gwyddorau-cymdeithasol/economeg/phd-mphil-economeg/": {
-  "skip": true,
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/child-health-mres": {
@@ -33360,30 +32502,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mres-cancer-and-cell-biology/full-time/2027": {
-  "title": "MRes Cancer and Cell Biology Full-time 2027",
-  "url": "https://www.shu.ac.uk/courses/biosciences-and-chemistry/mres-cancer-and-cell-biology/full-time/2027",
-  "university": "Sheffield Hallam University",
-  "department": "",
-  "levels": [
-   "MRes"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "2027-09",
-  "dependants": "",
-  "fee_home": null,
-  "fee_intl": null,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.shu.ac.uk/courses/engineering/mphil-ceramics-glasses-and-polymers/full-time/2027": {
   "title": "MPhil Ceramics, Glasses and Polymers Full-time 2027",
   "url": "https://www.shu.ac.uk/courses/engineering/mphil-ceramics-glasses-and-polymers/full-time/2027",
@@ -33768,30 +32886,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.shu.ac.uk/courses/health-and-social-care-management/mphil-health-and-social-care/part-time/2027": {
-  "title": "MPhil Health and Social Care Part-time 2027",
-  "url": "https://www.shu.ac.uk/courses/health-and-social-care-management/mphil-health-and-social-care/part-time/2027",
-  "university": "Sheffield Hallam University",
-  "department": "",
-  "levels": [
-   "MPhil"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "2027-10",
-  "dependants": "",
-  "fee_home": null,
-  "fee_intl": null,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.shu.ac.uk/courses/health-and-social-care-management/mphil-health-and-social-care/full-time/2026": {
   "title": "MPhil Health and Social Care Full-time 2026",
   "url": "https://www.shu.ac.uk/courses/health-and-social-care-management/mphil-health-and-social-care/full-time/2026",
@@ -33838,30 +32932,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.shu.ac.uk/courses/health-and-social-care-management/mphil-health-and-social-care/full-time/2027": {
-  "title": "MPhil Health and Social Care Full-time 2027",
-  "url": "https://www.shu.ac.uk/courses/health-and-social-care-management/mphil-health-and-social-care/full-time/2027",
-  "university": "Sheffield Hallam University",
-  "department": "",
-  "levels": [
-   "MPhil"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "2027-10",
-  "dependants": "",
-  "fee_home": 5238,
-  "fee_intl": 19530,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.shu.ac.uk/courses/computing/mphil-computing-and-informatics/full-time/2026": {
@@ -34104,30 +33174,6 @@
   "_checked": "2026-12-29",
   "_v": 3
  },
- "https://www.shu.ac.uk/courses/sport-and-physical-activity/mphil-sport-and-physical-activity/full-time/2027": {
-  "title": "MPhil Sport and Physical Activity Full-time 2027",
-  "url": "https://www.shu.ac.uk/courses/sport-and-physical-activity/mphil-sport-and-physical-activity/full-time/2027",
-  "university": "Sheffield Hallam University",
-  "department": "",
-  "levels": [
-   "MPhil"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "2027-10",
-  "dependants": "",
-  "fee_home": 5238,
-  "fee_intl": 19530,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
-  "_v": 3
- },
  "https://www.shu.ac.uk/courses/sport-and-physical-activity/mphil-sport-and-physical-activity/part-time/2026": {
   "title": "MPhil Sport and Physical Activity Part-time 2026",
   "url": "https://www.shu.ac.uk/courses/sport-and-physical-activity/mphil-sport-and-physical-activity/part-time/2026",
@@ -34150,30 +33196,6 @@
   "location": "",
   "source": "University website",
   "_checked": "2026-12-29",
-  "_v": 3
- },
- "https://www.shu.ac.uk/courses/sport-and-physical-activity/mphil-sport-and-physical-activity/part-time/2027": {
-  "title": "MPhil Sport and Physical Activity Part-time 2027",
-  "url": "https://www.shu.ac.uk/courses/sport-and-physical-activity/mphil-sport-and-physical-activity/part-time/2027",
-  "university": "Sheffield Hallam University",
-  "department": "",
-  "levels": [
-   "MPhil"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "2027-10",
-  "dependants": "",
-  "fee_home": null,
-  "fee_intl": null,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-11-29",
   "_v": 3
  },
  "https://www.shu.ac.uk/courses/sport-and-physical-activity/mphil-sport-and-physical-activity": {
