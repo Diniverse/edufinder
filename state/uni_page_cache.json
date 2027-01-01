@@ -34130,31 +34130,6 @@
   "_checked": "2026-12-17",
   "_v": 3
  },
- "https://www.rgu.ac.uk/study/courses//pgcert-pgdip-mres-phd-professional-doctorate": {
-  "title": "MRes | PhD Professional Doctorate | RGU | Courses | RGU",
-  "url": "https://www.rgu.ac.uk/study/courses//pgcert-pgdip-mres-phd-professional-doctorate",
-  "university": "Robert Gordon University",
-  "department": "",
-  "levels": [
-   "MRes",
-   "PhD"
-  ],
-  "kind": "course",
-  "funded": null,
-  "stipend": "",
-  "deadline": "",
-  "posted": "",
-  "start": "2027-09",
-  "dependants": "likely",
-  "fee_home": null,
-  "fee_intl": null,
-  "fee_v": 2,
-  "fees_covered": false,
-  "location": "",
-  "source": "University website",
-  "_checked": "2026-12-01",
-  "_v": 3
- },
  "https://www.chi.ac.uk/research/phd-and-mphil-degrees/engineering-computing-and-mathematics-research-degrees/": {
   "title": "Engineering, Computing and Mathematics research degrees",
   "url": "https://www.chi.ac.uk/research/phd-and-mphil-degrees/engineering-computing-and-mathematics-research-degrees/",
